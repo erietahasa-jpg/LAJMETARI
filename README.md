@@ -21,11 +21,22 @@ data/lajme.json + horoskopi.json + lojera.json  ──►  index.html + assets/j
 | Përmbledhja | E rishkruar nga AI | **Ekstraktive**: 1–2 fjalitë më përfaqësuese të vetë artikullit (frekuenca e fjalëve) |
 | Rubrika | Gjykimi i AI | Fjalë kyçe në titull, në kategoritë e RSS-së dhe në tekst (`config/rubrikat.json`) |
 | Rozë (VIP) dhe Horoskopi | Përjashtoheshin | Rubrika të veçanta me skedën e tyre dhe kuotë më vete |
-| Dublikatat | Gjykimi i AI | I njëjti URL, ngjashmëri titujsh (`difflib`) ose fjalë kyçe të përbashkëta |
-| Max 2 lajme nga një media | Rregull në prompt | Përzgjedhje me radhë mes mediave (round-robin) |
+| Dublikatat | Gjykimi i AI | **Grupim ngjarjesh**: i njëjti URL, ngjashmëri titujsh (`difflib`), fjalë kyçe ose "rrënjë" fjalësh të përbashkëta. Kopjet bashkohen në një lajm |
+| Burimi i parë | — | Brenda grupit, artikulli me `pubDate` më të hershme është "E para"; të tjerët shfaqen me orën dhe vonesën |
+| Sa lajme publikohen | Rregull në prompt | `menyra: "plote"` = të gjitha ngjarjet e të gjitha mediave; `"perzgjedhur"` = kuotat e vjetra |
 | Orari | Detyrë e planifikuar | `cron` në GitHub Actions |
 
 Titulli i lajmit mbetet ai i medias, dhe përmbledhja përbëhet vetëm nga fjali të marra nga artikulli. Skripti nuk shpik as rishkruan asgjë.
+
+## Çfarë u shtua (dhjetor 2026)
+
+- **Të gjitha lajmet, pa dublikata.** Çdo ngjarje shfaqet një herë; karta tregon "E para: Media · ora" dhe "Edhe te N media" me orën dhe vonesën e secilës.
+- **Tema e ditës.** Ballina hapet me ngjarjen që e raportuan më shumë media. Ngjarjet me 3+ media kanë shenjën ● N media.
+- **Live sot.** `data/sot.json` rindërtohet në çdo ekzekutim (çdo 3 orë), ndaj faqja tregon lajmet e ditës që po vazhdon.
+- **Arkiva mujore.** `data/arkiva/2026-10.json`… ngarkohen vetëm kur lexuesi kërkon, shtyp "Shfaq më shumë ditë" ose filtron. Filtër i ri sipas medias dhe "Vetëm ngjarjet e mëdha".
+- **Statistikat** (gara e mediave, rubrikat, orët, ngjarjet më të mëdha) llogariten në `data/statistika.json` dhe mbahen në një dokument më vete, jo në faqe.
+- **Rubrika e re "Botë"** për lajmet ndërkombëtare.
+- **Plotësimi i arkivës nga 10 tetori:** `scripts/mbush_arkiven.py` + workflow "Mbush arkivën" (lexon WordPress REST API ose RSS të faqosur `?paged=N`). Niset vetë kur ndryshon `config/mbush_arkiven.json`, ose me dorë te Actions.
 
 ## Skedarët
 
@@ -39,6 +50,10 @@ Titulli i lajmit mbetet ai i medias, dhe përmbledhja përbëhet vetëm nga fjal
 | `data/horoskopi.json` | Horoskopët e gjeneruar, që i lexon faqja |
 | `data/lajme.json` | Lajmet e publikuara, që i lexon faqja |
 | `data/meta.json` | `aktiv` (çelësi ndez/fik) dhe `fundit` (dita e fundit e publikuar) |
+| `data/arkiva/` | Të gjitha lajmet, një skedar për muaj, plus `index.json` |
+| `data/sot.json` | Lajmet "Live" të ditës që po vazhdon |
+| `data/statistika.json` | Gara e mediave dhe shifrat për dokumentin e statistikave (nuk shfaqen në faqe) |
+| `scripts/mbush_arkiven.py` | Plotëson ditët e kaluara (WordPress API / RSS i faqosur) |
 | `data/kandidatet.json` | Pishina e artikujve të mbledhur, që nuk humbet asnjë lajm ndërmjet ekzekutimeve |
 | `data/lojera.json` | Gjëegjëzat, pyetjet e kuizit dhe temat e fjalëkërkimit |
 | `index.html` | Skeleti: koka e gazetës, menuja, shiriti "Të fundit" |
@@ -120,7 +135,8 @@ Faqja **Horoskopi** shfaq çdo ditë parashikimin për të 12 shenjat. Për seci
 ## Kufizime
 
 - **Mediat pa RSS ose që bllokojnë robotët** nuk mund të lexohen. Gjatë testimit u verifikuan RSS-të e BalkanWeb, Euronews Albania, Vizion Plus, RTSH, Reporter.al, ABC News, Kosova.info dhe Bota Sot. Top Channel, Report TV, Koha dhe Telegrafi janë në listë, por me `aktiv: false`: provoji vetë.
-- **Ditët e kaluara** nuk mund të plotësohen nëse skripti s'ka punuar atëherë, sepse RSS-ja mban vetëm artikujt e fundit.
+- **Ditët e kaluara** nuk dalin nga RSS-ja e zakonshme (mban vetëm artikujt e fundit); për to përdoret `mbush_arkiven.py`. Mediat që s'janë WordPress dhe s'kanë RSS të faqosur nuk plotësohen dot prapa në kohë.
+- **"E para"** bazohet te ora që media deklaron në RSS. Nëse një media e ndryshon orën e artikullit pas publikimit, rezultati mund të anojë.
 - **Rubrikat me fjalë kyçe** gabojnë herë pas here. Shqipëria dhe Kosova përcaktohen sipas vendit të medias.
 - **Përmbledhja** varet nga sa tekst jep feed-i. Disa media japin vetëm një fjali, ndaj përmbledhja është po aq e shkurtër.
 - **Të drejtat e autorit:** shfaqen vetëm titulli dhe 1–2 fjali, gjithmonë me link te burimi, njësoj si agregatorët e lajmeve. Mos e rrit shumë `max_karaktere_permbledhje`.

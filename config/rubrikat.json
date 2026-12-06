@@ -4,6 +4,7 @@
   "parazgjedhur": "Kronikë",
 
   "rubrikat": {
+    "Botë":       ["trump", "putin", "zelensk", "ukrain", "rusi", "ruse", "rusë", "kremlin", "izrael", "gaza", "hamas", "iran", "pekin", "shba", "uashington", "moske", "kiev", "bruksel", "kombet e bashkuara", "ojkb", "papa ", "vatikan", "macron", "merz", "netanyahu", "lufta ne", "sulm ajror", "dron"],
     "Politikë":    ["kuvend", "parlament", "deputet", "ministr", "kryeministr", "president", "qeveri", "opozit", "zgjedhje", "partia", "protest", "ambasador", "diplomaci", "integrim", "bashkimi evropian", "politik", "pd-", "ps ", "vetevendosje", "ldk", "pdk", "aak"],
     "Ekonomi":     ["ekonomi", "biznes", "buxhet", "taks", "tatim", "tvsh", "cmim", "inflacion", "eksport", "import", "investim", "bank", "leke", "milione euro", "mije euro", "page", "pension", "turizem", "bujqesi", "fermer", "energji", "karburant", "punesim", "treg"],
     "Sport":       ["sport", "futboll", "kombetarja", "ndeshje", "gol", "superliga", "kampionat", "lojtar", "trajner", "basketboll", "volejboll", "olimpi", "medalje", "champions league", "stadium", "futsall"],
@@ -21,6 +22,6 @@
 
   "perjashto": {
     "_shpjegim": "Lajmet që përmbajnë këto fjalë në titull nuk shtohen fare (moti, kursi i këmbimit, programet televizive, kuizet). Horoskopi dhe VIP-at tani kanë rubrikën e tyre më lart.",
-    "fjalet": ["parashikimi i motit", "moti sot", "kembimi valutor", "edicioni i lajmeve", "edicioni i mesdites", "kuiz"]
+    "fjalet": ["parashikimi i motit", "parashikimi per motin", "parashikimi i motit per", "moti per neser", "edicioni informativ", "moti sot", "kembimi valutor", "edicioni i lajmeve", "edicioni i mesdites", "kuiz"]
   }
 }

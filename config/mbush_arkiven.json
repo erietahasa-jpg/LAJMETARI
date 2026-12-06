@@ -1,0 +1,5 @@
+{
+  "_shpjegim": "Kur ky skedar ndryshon dhe ngarkohet në GitHub, workflow-i 'Mbush arkivën' nis vetë dhe plotëson lajmet e periudhës 'nga' → 'deri' nga WordPress API / RSS i faqosur. 'deri' bosh = deri dje. Mund ta nisësh edhe me dorë te Actions → Mbush arkivën → Run workflow.",
+  "nga": "2026-10-10",
+  "deri": ""
+}

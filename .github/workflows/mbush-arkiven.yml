@@ -1,0 +1,68 @@
+# =========================================================================
+# mbush-arkiven.yml — PLOTËSIMI I ARKIVËS (njëherësh, jo çdo ditë)
+# RSS i zakonshëm mban vetëm artikujt e fundit, ndaj për ditët e kaluara (p.sh. nga 10 tetori)
+# përdoret scripts/mbush_arkiven.py, që lexon WordPress REST API ose RSS-në e faqosur (?paged=N).
+# Niset: (1) me dorë nga skeda Actions, ose (2) vetë, kur ndryshon config/mbush_arkiven.json.
+# =========================================================================
+name: Mbush arkivën
+
+on:
+  workflow_dispatch:
+    inputs:
+      nga:
+        description: "Data e parë (YYYY-MM-DD)"
+        required: true
+        default: "2026-10-10"
+      deri:
+        description: "Data e fundit (bosh = dje)"
+        required: false
+        default: ""
+  push:
+    branches: [main]
+    paths: [config/mbush_arkiven.json]
+
+permissions:
+  contents: write
+
+concurrency:                    # nuk punon njëkohësisht me gjenerimin ditor (do përplaseshin commit-et)
+  group: gjenerimi-ditor
+  cancel-in-progress: false
+
+jobs:
+  mbush:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      - name: Mbush arkivën
+        run: |
+          NGA="${{ github.event.inputs.nga }}"
+          DERI="${{ github.event.inputs.deri }}"
+          if [ -z "$NGA" ]; then
+            NGA=$(python -c "import json;print(json.load(open('config/mbush_arkiven.json'))['nga'])")
+            DERI=$(python -c "import json;print(json.load(open('config/mbush_arkiven.json')).get('deri',''))")
+          fi
+          if [ -n "$DERI" ]; then
+            python scripts/mbush_arkiven.py --nga "$NGA" --deri "$DERI"
+          else
+            python scripts/mbush_arkiven.py --nga "$NGA"
+          fi
+
+      - name: Ruaj ndryshimet
+        run: |
+          git config user.name  "lajmetari-bot"
+          git config user.email "lajmetari-bot@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "Asnjë ndryshim."
+          else
+            git commit -m "Arkiva: plotësim automatik $(date -u +'%Y-%m-%d %H:%M') UTC"
+            git pull --rebase -X theirs origin main || true
+            git push
+          fi

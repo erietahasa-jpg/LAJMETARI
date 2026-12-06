@@ -1,0 +1,392 @@
+{
+  "perditesuar": "2026-12-06T18:41:41Z",
+  "gjithsej_lajme": 1358,
+  "gjithsej_artikuj": 1495,
+  "nga": "2026-10-07",
+  "deri": "2026-12-05",
+  "media": [
+    {
+      "emri": "Bota Sot",
+      "artikuj": 292,
+      "e_para": 5,
+      "gara": 27,
+      "vonesa_mesatare_min": 123,
+      "perqindja_e_para": 19
+    },
+    {
+      "emri": "Vizion Plus",
+      "artikuj": 195,
+      "e_para": 11,
+      "gara": 38,
+      "vonesa_mesatare_min": 91,
+      "perqindja_e_para": 29
+    },
+    {
+      "emri": "Kosova.info",
+      "artikuj": 194,
+      "e_para": 7,
+      "gara": 15,
+      "vonesa_mesatare_min": 212,
+      "perqindja_e_para": 47
+    },
+    {
+      "emri": "BalkanWeb",
+      "artikuj": 183,
+      "e_para": 25,
+      "gara": 42,
+      "vonesa_mesatare_min": 80,
+      "perqindja_e_para": 60
+    },
+    {
+      "emri": "ABC News",
+      "artikuj": 174,
+      "e_para": 13,
+      "gara": 31,
+      "vonesa_mesatare_min": 228,
+      "perqindja_e_para": 42
+    },
+    {
+      "emri": "RTSH",
+      "artikuj": 169,
+      "e_para": 13,
+      "gara": 32,
+      "vonesa_mesatare_min": 126,
+      "perqindja_e_para": 41
+    },
+    {
+      "emri": "Euronews Albania",
+      "artikuj": 150,
+      "e_para": 13,
+      "gara": 37,
+      "vonesa_mesatare_min": 81,
+      "perqindja_e_para": 35
+    },
+    {
+      "emri": "Top Channel",
+      "artikuj": 72,
+      "e_para": 0,
+      "gara": 0,
+      "vonesa_mesatare_min": null,
+      "perqindja_e_para": 0
+    },
+    {
+      "emri": "Reporter.al",
+      "artikuj": 47,
+      "e_para": 2,
+      "gara": 4,
+      "vonesa_mesatare_min": 100,
+      "perqindja_e_para": 50
+    },
+    {
+      "emri": "Koha.net",
+      "artikuj": 17,
+      "e_para": 0,
+      "gara": 0,
+      "vonesa_mesatare_min": null,
+      "perqindja_e_para": 0
+    },
+    {
+      "emri": "Noa.al",
+      "artikuj": 13,
+      "e_para": 0,
+      "gara": 0,
+      "vonesa_mesatare_min": null,
+      "perqindja_e_para": 0
+    },
+    {
+      "emri": "Shqiptarja",
+      "artikuj": 8,
+      "e_para": 0,
+      "gara": 0,
+      "vonesa_mesatare_min": null,
+      "perqindja_e_para": 0
+    },
+    {
+      "emri": "Report TV",
+      "artikuj": 6,
+      "e_para": 0,
+      "gara": 0,
+      "vonesa_mesatare_min": null,
+      "perqindja_e_para": 0
+    },
+    {
+      "emri": "Al Jazeera",
+      "artikuj": 5,
+      "e_para": 0,
+      "gara": 0,
+      "vonesa_mesatare_min": null,
+      "perqindja_e_para": 0
+    },
+    {
+      "emri": "Ilirianews",
+      "artikuj": 5,
+      "e_para": 0,
+      "gara": 0,
+      "vonesa_mesatare_min": null,
+      "perqindja_e_para": 0
+    },
+    {
+      "emri": "Iliria News",
+      "artikuj": 4,
+      "e_para": 0,
+      "gara": 0,
+      "vonesa_mesatare_min": null,
+      "perqindja_e_para": 0
+    },
+    {
+      "emri": "Evropa e Lirë",
+      "artikuj": 1,
+      "e_para": 0,
+      "gara": 0,
+      "vonesa_mesatare_min": null,
+      "perqindja_e_para": 0
+    },
+    {
+      "emri": "Exit News",
+      "artikuj": 1,
+      "e_para": 0,
+      "gara": 0,
+      "vonesa_mesatare_min": null,
+      "perqindja_e_para": 0
+    },
+    {
+      "emri": "Gazeta Express",
+      "artikuj": 1,
+      "e_para": 0,
+      "gara": 0,
+      "vonesa_mesatare_min": null,
+      "perqindja_e_para": 0
+    },
+    {
+      "emri": "FSHF",
+      "artikuj": 1,
+      "e_para": 0,
+      "gara": 0,
+      "vonesa_mesatare_min": null,
+      "perqindja_e_para": 0
+    },
+    {
+      "emri": "Euronews",
+      "artikuj": 1,
+      "e_para": 0,
+      "gara": 0,
+      "vonesa_mesatare_min": null,
+      "perqindja_e_para": 0
+    },
+    {
+      "emri": "The Star / Reuters",
+      "artikuj": 1,
+      "e_para": 0,
+      "gara": 0,
+      "vonesa_mesatare_min": null,
+      "perqindja_e_para": 0
+    },
+    {
+      "emri": "The Times of Israel",
+      "artikuj": 1,
+      "e_para": 0,
+      "gara": 0,
+      "vonesa_mesatare_min": null,
+      "perqindja_e_para": 0
+    }
+  ],
+  "rubrikat": {
+    "Politikë": 308,
+    "Kronikë": 238,
+    "Sport": 217,
+    "Ekonomi": 167,
+    "Botë": 102,
+    "Rozë": 90,
+    "Kulturë": 77,
+    "Shëndetësi": 70,
+    "Teknologji": 64,
+    "Horoskop": 25
+  },
+  "ditet": {
+    "2026-10-07": 5,
+    "2026-10-09": 1,
+    "2026-10-11": 3,
+    "2026-10-12": 4,
+    "2026-10-13": 1,
+    "2026-10-14": 3,
+    "2026-10-15": 3,
+    "2026-10-17": 1,
+    "2026-10-18": 3,
+    "2026-10-19": 2,
+    "2026-10-20": 12,
+    "2026-10-21": 4,
+    "2026-10-22": 12,
+    "2026-10-23": 12,
+    "2026-10-24": 12,
+    "2026-10-25": 11,
+    "2026-10-26": 12,
+    "2026-10-27": 11,
+    "2026-10-28": 11,
+    "2026-10-29": 12,
+    "2026-10-30": 11,
+    "2026-10-31": 18,
+    "2026-11-01": 17,
+    "2026-11-02": 15,
+    "2026-11-03": 17,
+    "2026-11-04": 18,
+    "2026-11-05": 17,
+    "2026-11-06": 17,
+    "2026-11-07": 14,
+    "2026-11-08": 16,
+    "2026-11-09": 19,
+    "2026-11-10": 19,
+    "2026-11-11": 19,
+    "2026-11-12": 19,
+    "2026-11-13": 19,
+    "2026-11-14": 19,
+    "2026-11-15": 19,
+    "2026-11-16": 19,
+    "2026-11-17": 19,
+    "2026-11-18": 19,
+    "2026-11-19": 18,
+    "2026-11-20": 19,
+    "2026-11-21": 19,
+    "2026-11-22": 19,
+    "2026-11-23": 19,
+    "2026-11-24": 17,
+    "2026-11-25": 19,
+    "2026-11-26": 19,
+    "2026-11-27": 17,
+    "2026-11-28": 15,
+    "2026-11-29": 113,
+    "2026-11-30": 106,
+    "2026-12-01": 66,
+    "2026-12-02": 77,
+    "2026-12-03": 57,
+    "2026-12-04": 133,
+    "2026-12-05": 140
+  },
+  "oret": {
+    "0": 17,
+    "1": 4,
+    "2": 4,
+    "3": 3,
+    "4": 2,
+    "5": 3,
+    "6": 2,
+    "7": 9,
+    "8": 35,
+    "9": 0,
+    "10": 5,
+    "11": 7,
+    "12": 17,
+    "13": 29,
+    "14": 52,
+    "15": 30,
+    "16": 20,
+    "17": 21,
+    "18": 44,
+    "19": 14,
+    "20": 57,
+    "21": 113,
+    "22": 113,
+    "23": 71
+  },
+  "ngjarjet_kryesore": [
+    {
+      "id": "2026-11-29-al-01",
+      "titulli": "29 nëntori, përkujtohet 82-vjetori i Çlirimit të vendit",
+      "data": "2026-11-29",
+      "burimi": "ABC News",
+      "ora": "07:15",
+      "url": "https://abcnews.al/29-nentori-perkujtohet-82-vjetori-i-clirimit-te-vendit/",
+      "mbulimi": 5,
+      "rubrika": "Politikë"
+    },
+    {
+      "id": "2026-12-05-al-02",
+      "titulli": "Ekzekutohet me skuadër pushkatimi ushtaraku që vrau 13 ushtarë amerikanë në Fort Hood",
+      "data": "2026-12-05",
+      "burimi": "BalkanWeb",
+      "ora": "20:37",
+      "url": "https://www.balkanweb.com/ekzekutohet-me-skuader-pushkatimi-ushtaraku-qe-vrau-13-ushtare-amerikane-ne-fort-hood/",
+      "mbulimi": 5,
+      "rubrika": "Botë"
+    },
+    {
+      "id": "2026-12-05-al-01",
+      "titulli": "Aksident tragjik në aksin Lezhë-Milot, gruaja përplaset për vdekje sapo zbret nga makina",
+      "data": "2026-12-05",
+      "burimi": "Vizion Plus",
+      "ora": "18:47",
+      "url": "https://www.vizionplus.tv/aksident-tragjik-ne-aksin-lezhe-milot-gruaja-perplaset-per-vdekje-sapo-zbret-nga-makina/",
+      "mbulimi": 5,
+      "rubrika": "Kronikë"
+    },
+    {
+      "id": "2026-11-29-al-04",
+      "titulli": "Aksident me vdekje në Berat/ I riu përplas 55 vjeçarin me biçiklete",
+      "data": "2026-11-29",
+      "burimi": "ABC News",
+      "ora": "22:04",
+      "url": "https://abcnews.al/aksident-me-vdekje-ne-berat-i-riu-perplas-55-vjecarin-me-biciklete/",
+      "mbulimi": 4,
+      "rubrika": "Kronikë"
+    },
+    {
+      "id": "2026-11-29-al-03",
+      "titulli": "Sondazhet parashikojnë humbjen e socialistëve të Pedro Sanchez: E djathta spanjolle drejt pushtetit",
+      "data": "2026-11-29",
+      "burimi": "Euronews Albania",
+      "ora": "20:52",
+      "url": "https://euronews.al/sondazhet-parashikojne-humbjen-e-socialisteve-te-pedro-sanchez-e-djathta-spanjolle-drejt-pushtetit/",
+      "mbulimi": 4,
+      "rubrika": "Politikë"
+    },
+    {
+      "id": "2026-11-29-al-02",
+      "titulli": "Zgjedhjet në Spanjë, rritet ndjeshëm pjesëmarrja në votime, Sánchez dhe Feijóo përballen me mesazhe të forta",
+      "data": "2026-11-29",
+      "burimi": "RTSH",
+      "ora": "16:39",
+      "url": "https://rtsh.al/zgjedhjet-ne-spanje-rritet-ndjeshem-pjesemarrja-ne-votime-sanchez-dhe-feijoo-perballen-me-mesazhe-te-forta/",
+      "mbulimi": 4,
+      "rubrika": "Politikë"
+    },
+    {
+      "id": "2026-11-30-ks-01",
+      "titulli": "Milan fiton në Cagliari, Rabiot vendos ndeshjen",
+      "data": "2026-11-30",
+      "burimi": "Bota Sot",
+      "ora": "22:43",
+      "url": "http://botasot.info/futboll-sporti/2555614/milan-fiton-ne-cagliari-rabiot-vendos-ndeshjen/",
+      "mbulimi": 4,
+      "rubrika": "Sport"
+    },
+    {
+      "id": "2026-11-30-al-03",
+      "titulli": "Reforma Zgjedhore, mbyllet pa konsensus Komisioni i Posaçëm Parlamentar",
+      "data": "2026-11-30",
+      "burimi": "RTSH",
+      "ora": "14:19",
+      "url": "https://rtsh.al/reforma-zgjedhore-mbyllet-pa-konsensus-komisioni-i-posacem-parlamentar/",
+      "mbulimi": 4,
+      "rubrika": "Politikë"
+    },
+    {
+      "id": "2026-11-30-al-02",
+      "titulli": "Berisha udhëton drejt SHBA-së, merr pjesë në forumin politik të IDU-së në Washington",
+      "data": "2026-11-30",
+      "burimi": "RTSH",
+      "ora": "12:39",
+      "url": "https://rtsh.al/berisha-udheton-drejt-shba-se-merr-pjese-ne-forumin-politik-te-idu-se-ne-washington/",
+      "mbulimi": 4,
+      "rubrika": "Botë"
+    },
+    {
+      "id": "2026-11-30-al-01",
+      "titulli": "Trump reagon pas rezulatit të zgjedhjeve në Spanjë: Sánchez e meritonte humbjen",
+      "data": "2026-11-30",
+      "burimi": "Euronews Albania",
+      "ora": "00:26",
+      "url": "https://euronews.al/trump-reagon-pas-rezulatit-te-zgjedhjeve-ne-spanje-sanchez-e-meritonte-te-humbiste/",
+      "mbulimi": 4,
+      "rubrika": "Politikë"
+    }
+  ]
+}
