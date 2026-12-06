@@ -31,12 +31,17 @@ function kokaEBllokut(titulli, linku, tekstiLinkut = "Shih të gjitha →") {
  */
 export function vizatoBallinen(pamja, { lajmet, horoskopi, lojera, data }) {
   const teZakonshme = lajmet.filter(eshteLajmIZakonshem);
-  const ditaEFundit = teZakonshme[0]?.data;
+  // Dita e ballinës: sot ("Live") vetëm kur ka të paktën 10 ngjarje; herët në mëngjes shfaqet dje.
+  const ditet = [...new Set(teZakonshme.map((l) => l.data))];
+  const teSotme = teZakonshme.filter((l) => l.live);
+  const ditaEFundit = teSotme.length >= 10 || ditet.length < 2 ? ditet[0] : ditet.find((d) => d !== teSotme[0]?.data);
   const teDites = teZakonshme.filter((l) => l.data === ditaEFundit);
 
   // --- 1. Lajmi kryesor dhe të theksuarat ---
   // Kryesori: lajmi i parë i Shqipërisë (ose i pari që kemi); pastaj 4 të tjerë, të përzier mes vendeve
-  const kryesori = teDites.find((l) => l.vendi === "Shqipëri") ?? teDites[0];
+  // Tema e ditës: ngjarja që e raportuan më shumë media (lista vjen e renditur sipas mbulimit)
+  const kryesori = teDites[0];
+  const eshteLive = kryesori?.live;
   const teTjeret = teDites.filter((l) => l !== kryesori);
   const theksuarat = nderthur(
     teTjeret.filter((l) => l.vendi === "Shqipëri"),
@@ -49,7 +54,11 @@ export function vizatoBallinen(pamja, { lajmet, horoskopi, lojera, data }) {
       klasa: "faqja-pare",
       atribute: { "aria-label": "Lajmet kryesore" },
       femijet: [
-        elem("p", { klasa: "faqja-pare__data", teksti: `Lajmet kryesore · ${dataNeShqip(ditaEFundit)}` }),
+        elem("p", { klasa: "faqja-pare__data", femijet: [
+          eshteLive ? elem("span", { klasa: "lajm__live", teksti: "Live" }) : null,
+          document.createTextNode(`${eshteLive ? "Sot deri tani" : "Lajmet kryesore"} · ${dataNeShqip(ditaEFundit)}`),
+          kryesori.mbulimi >= 2 ? elem("span", { klasa: "faqja-pare__mbulimi", teksti: ` · Tema e ditës: e raportuan ${kryesori.mbulimi} media` }) : null,
+        ] }),
         elem("div", {
           klasa: "faqja-pare__rrjeta",
           femijet: [
@@ -69,7 +78,7 @@ export function vizatoBallinen(pamja, { lajmet, horoskopi, lojera, data }) {
     if (!lista.length) return null;
     return elem("section", {
       klasa: `kolona kolona--${vendi === "Shqipëri" ? "al" : "ks"}`,
-      femijet: [kokaEBllokut(vendi, "#lajmet"), ...lista.map((l) => kartaELajmit(l, "kompakte"))],
+      femijet: [kokaEBllokut(vendi, "#lajmet"), ...lista.slice(0, 12).map((l) => kartaELajmit(l, "kompakte"))],
     });
   };
   const kolonat = [kolona("Shqipëri"), kolona("Kosovë")].filter(Boolean);

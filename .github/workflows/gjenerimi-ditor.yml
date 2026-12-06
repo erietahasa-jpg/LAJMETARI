@@ -43,7 +43,8 @@ jobs:
       - name: Instalo varësitë
         run: pip install -r requirements.txt
 
-      # 4. Ekzekuton redaktorin: mbledh RSS-të dhe përditëson data/
+      # 4. Ekzekuton redaktorin: mbledh RSS-të, grupon ngjarjet (burimi i parë), shkruan
+      #    data/lajme.json, data/arkiva/*.json, data/sot.json (Live) dhe data/statistika.json
       - name: Mblidh lajmet
         run: python scripts/mbledh_lajmet.py
 
@@ -62,5 +63,6 @@ jobs:
             echo "Asnjë ndryshim në data/."
           else
             git commit -m "Lajmet: përditësim automatik $(date -u +'%Y-%m-%d %H:%M') UTC"
+            git pull --rebase -X theirs origin main || true
             git push
           fi

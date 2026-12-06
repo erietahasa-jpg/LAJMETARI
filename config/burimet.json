@@ -3,12 +3,15 @@
 
   "rregullat": {
     "_shpjegim": "Kufijtë e përzgjedhjes për çdo ditë, njësoj si në detyrën e mëparshme me AI.",
+    "menyra": "plote",
+    "_menyra": "'plote' = publikohen TË GJITHA ngjarjet e ditës nga të gjitha mediat (dublikatat bashkohen në një lajm me burimin e parë dhe mediat e tjera). 'perzgjedhur' = zbatohen kuotat më poshtë (max për vend dhe për media).",
     "max_nga_nje_media_ne_dite": 2,
     "max_shqiperi_ne_dite": 10,
     "max_kosove_ne_dite": 6,
     "max_dite_per_ekzekutim": 5,
     "data_me_e_hershme": "2026-10-07",
-    "mbaj_lajme_per_dite": 60,
+    "mbaj_lajme_per_dite": 120,
+    "dite_ne_skedarin_kryesor": 7,
     "fjali_ne_permbledhje": 2,
     "max_karaktere_permbledhje": 320,
 

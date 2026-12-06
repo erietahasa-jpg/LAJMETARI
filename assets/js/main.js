@@ -28,7 +28,7 @@ const el = {
 };
 
 // Të dhënat e ngarkuara; mbushen te nis()
-const te_dhenat = { lajmet: [], meta: null, horoskopi: null, lojera: null };
+const te_dhenat = { lajmet: [], meta: null, horoskopi: null, lojera: null, sot: null };
 let pastroPamjen = () => {};                    // funksioni i pastrimit të faqes aktuale
 
 // ---------------------------------------------------------------------------
@@ -45,12 +45,30 @@ async function merrJson(shtegu) {
   }
 }
 
-/** Rendit lajmet: data më e re sipër; brenda ditës Shqipëria para Kosovës, pastaj sipas id-së. */
+/**
+ * Rendit lajmet: data më e re sipër; brenda ditës ngjarjet që i raportuan më shumë media
+ * ("mbulimi") dalin të parat, pastaj më të rejat sipas orës.
+ */
 function renditLajmet(lajmet) {
   return [...lajmet].sort((a, b) =>
     b.data.localeCompare(a.data) ||
-    (a.vendi === b.vendi ? 0 : a.vendi === "Shqipëri" ? -1 : 1) ||
+    (b.mbulimi ?? 1) - (a.mbulimi ?? 1) ||
+    (b.ora ?? "").localeCompare(a.ora ?? "") ||
     a.id.localeCompare(b.id));
+}
+
+/**
+ * Arkiva mujore (data/arkiva/2026-10.json …) ngarkohet vetëm kur lexuesi e kërkon
+ * (kërkim, "Shfaq më shumë ditë"), që hapja e faqes të mbetet e shpejtë.
+ */
+let premtimiArkives = null;
+function ngarkoArkiven() {
+  premtimiArkives ??= (async () => {
+    const indeksi = (await merrJson("data/arkiva/index.json")) ?? [];
+    const muajt = await Promise.all(indeksi.map((m) => merrJson(`data/arkiva/${m.muaji}.json`)));
+    return renditLajmet(muajt.flat().filter(Boolean));
+  })();
+  return premtimiArkives;
 }
 
 // ---------------------------------------------------------------------------
@@ -61,7 +79,9 @@ function plotesoKoken() {
   const sot = sotNeTirane();
   el.dataSot.textContent = dataNeShqip(sot);
   el.botimi.textContent = `Botimi nr. ${diteMes(DATA_E_BOTIMIT_TE_PARE, sot) + 1}`;
-  if (te_dhenat.meta?.perditesuar) el.perditesuar.textContent = `Përditësuar ${oraNeShqip(te_dhenat.meta.perditesuar)}`;
+  const kohaEFundit = te_dhenat.sot?.perditesuar ?? te_dhenat.meta?.perditesuar;
+  if (kohaEFundit) el.perditesuar.textContent = `Përditësuar ${oraNeShqip(kohaEFundit)}`;
+  else if (te_dhenat.meta?.perditesuar) el.perditesuar.textContent = `Përditësuar ${oraNeShqip(te_dhenat.meta.perditesuar)}`;
   plotesoShiritin();
 }
 
@@ -110,8 +130,8 @@ function lexoAdresen() {
 
 const FAQET = {
   ballina: { titulli: null, vizato: (p) => vizatoBallinen(p, { ...te_dhenat, data: sotNeTirane() }) },
-  lajmet: { titulli: "Lajmet", vizato: (p, a) => vizatoLajmet(p, { lajmet: te_dhenat.lajmet, seksioni: "", parametrat: a.parametrat }) },
-  roze: { titulli: "Rozë · VIP", vizato: (p, a) => vizatoLajmet(p, { lajmet: te_dhenat.lajmet, seksioni: "Rozë", parametrat: a.parametrat }) },
+  lajmet: { titulli: "Lajmet", vizato: (p, a) => vizatoLajmet(p, { lajmet: te_dhenat.lajmet, seksioni: "", parametrat: a.parametrat, arkiva: ngarkoArkiven }) },
+  roze: { titulli: "Rozë · VIP", vizato: (p, a) => vizatoLajmet(p, { lajmet: te_dhenat.lajmet, seksioni: "Rozë", parametrat: a.parametrat, arkiva: ngarkoArkiven }) },
   horoskopi: { titulli: "Horoskopi", vizato: (p, a) => vizatoHoroskopin(p, { horoskopi: te_dhenat.horoskopi, lajmet: te_dhenat.lajmet, parametrat: a.parametrat }) },
   lojera: { titulli: "Lojëra", vizato: (p, a) => vizatoLojerat(p, { data: sotNeTirane(), lojera: te_dhenat.lojera, idLojes: a.nen }) },
 };
@@ -176,11 +196,12 @@ async function nis() {
     ruaj("tema", eRe);
   });
 
-  const [lajmet, meta, horoskopi, lojera] = await Promise.all([
+  const [lajmet, meta, horoskopi, lojera, sot] = await Promise.all([
     merrJson("data/lajme.json"),
     merrJson("data/meta.json"),
     merrJson("data/horoskopi.json"),
     merrJson("data/lojera.json"),
+    merrJson("data/sot.json"),
   ]);
 
   if (!lajmet) {
@@ -191,7 +212,9 @@ async function nis() {
     return;
   }
 
-  Object.assign(te_dhenat, { lajmet: renditLajmet(lajmet), meta, horoskopi, lojera });
+  // "Live": lajmet e ditës që po vazhdon (sot.json) shtohen sipër, vetëm nëse janë vërtet të sotme
+  const teSotme = sot?.data === sotNeTirane() ? sot.lajmet : [];
+  Object.assign(te_dhenat, { lajmet: renditLajmet([...teSotme, ...lajmet]), meta, horoskopi, lojera, sot });
   plotesoKoken();
   window.addEventListener("hashchange", shfaqFaqen);
   shfaqFaqen();

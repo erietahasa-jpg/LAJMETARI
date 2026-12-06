@@ -64,6 +64,7 @@
 
 /* Ngjyra për çdo rubrikë (etiketat mbi tituj, kartat e rubrikave) */
 [data-rubrika="Politikë"]   { --rubrika: var(--kuqe); }
+[data-rubrika="Botë"]       { --rubrika: #b4541a; }
 [data-rubrika="Ekonomi"]    { --rubrika: var(--jeshile); }
 [data-rubrika="Sport"]      { --rubrika: var(--blu); }
 [data-rubrika="Shëndetësi"] { --rubrika: #0f8b8d; }
@@ -564,6 +565,40 @@ body.gati .shiriti { animation: ngritje .7s .5s ease both; }
 @keyframes vije { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 @keyframes vale { 50% { background: color-mix(in srgb, var(--ari) 45%, var(--letra-2)); } }
 @keyframes dridhje { 20%, 60% { transform: translateX(-6px); } 40%, 80% { transform: translateX(6px); } }
+
+/* -------------------------------------------------------------------------
+   GRUPIMI I NGJARJEVE: burimi i parë, mbulimi, live
+   ------------------------------------------------------------------------- */
+.lajm__live {
+  display: inline-flex; align-items: center; gap: 5px; color: #fff; background: var(--kuqe);
+  padding: 1px 7px; border-radius: 999px; letter-spacing: .06em;
+}
+.lajm__live::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: #fff; animation: pulso 1.4s ease-in-out infinite; }
+@keyframes pulso { 50% { opacity: .25; } }
+.lajm__nxehte { color: var(--ari); }
+.lajm__nxehte::before { content: "● "; }
+.lajm__e-para { font-weight: 500; color: var(--boja-2); }
+.lajm__ora { font-weight: 500; }
+.lajm__te-tjeret { font-size: .8rem; color: var(--boja-2); border-top: 1px dashed var(--vija); padding-top: 6px; }
+.lajm__te-tjeret summary { cursor: pointer; font-weight: 600; list-style: none; }
+.lajm__te-tjeret summary::-webkit-details-marker { display: none; }
+.lajm__te-tjeret summary::before { content: "▸ "; }
+.lajm__te-tjeret[open] summary::before { content: "▾ "; }
+.lajm__te-tjeret ul { margin: 6px 0 0; padding-left: 16px; }
+.lajm__te-tjeret li { margin: 2px 0; }
+.lajm__te-tjeret a { color: var(--boja); }
+.lajm__vonesa { font-variant-numeric: tabular-nums; }
+.faqja-pare__data .lajm__live { margin-right: 8px; font-size: .7rem; }
+.faqja-pare__mbulimi { color: var(--boja-2); text-transform: none; letter-spacing: 0; font-weight: 500; }
+
+.filtrat__cek { display: flex; align-items: center; gap: 6px; font-size: .82rem; font-weight: 600; color: var(--boja-2); cursor: pointer; }
+.filtrat__cek input { width: 16px; height: 16px; accent-color: var(--kuqe); }
+.arkiva-gjendja { margin: 10px 0 0; font-size: .82rem; color: var(--boja-2); text-align: center; min-height: 1em; }
+.buton-me-shume {
+  display: block; margin: 30px auto 0; padding: 10px 22px; border-radius: 999px; cursor: pointer;
+  border: 2px solid var(--boja); background: none; color: var(--boja); font: 700 .9rem var(--shkronja-tekst);
+}
+.buton-me-shume:hover { background: var(--boja); color: var(--letra); }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
