@@ -1,71 +1,71 @@
 {
-  "perditesuar": "2026-12-07T13:41:11Z",
-  "gjithsej_lajme": 20308,
-  "gjithsej_artikuj": 29042,
+  "perditesuar": "2026-12-08T04:27:43Z",
+  "gjithsej_lajme": 20659,
+  "gjithsej_artikuj": 29517,
   "nga": "2026-10-07",
-  "deri": "2026-12-06",
+  "deri": "2026-12-07",
   "media": [
     {
       "emri": "BalkanWeb",
-      "artikuj": 8081,
-      "e_para": 1435,
-      "gara": 2909,
+      "artikuj": 8174,
+      "e_para": 1443,
+      "gara": 2941,
       "vonesa_mesatare_min": 165,
       "perqindja_e_para": 49
     },
     {
       "emri": "Euronews Albania",
-      "artikuj": 6312,
-      "e_para": 1164,
-      "gara": 3042,
+      "artikuj": 6431,
+      "e_para": 1190,
+      "gara": 3089,
       "vonesa_mesatare_min": 169,
-      "perqindja_e_para": 38
+      "perqindja_e_para": 39
     },
     {
       "emri": "ABC News",
-      "artikuj": 5271,
-      "e_para": 607,
-      "gara": 2108,
+      "artikuj": 5352,
+      "e_para": 618,
+      "gara": 2138,
       "vonesa_mesatare_min": 193,
       "perqindja_e_para": 29
     },
     {
       "emri": "Vizion Plus",
-      "artikuj": 4770,
-      "e_para": 551,
-      "gara": 2435,
+      "artikuj": 4863,
+      "e_para": 560,
+      "gara": 2471,
       "vonesa_mesatare_min": 144,
       "perqindja_e_para": 23
     },
     {
       "emri": "RTSH",
-      "artikuj": 4605,
-      "e_para": 719,
-      "gara": 2094,
+      "artikuj": 4680,
+      "e_para": 729,
+      "gara": 2124,
       "vonesa_mesatare_min": 166,
       "perqindja_e_para": 34
     },
     {
       "emri": "Kosova.info",
-      "artikuj": 3699,
-      "e_para": 385,
-      "gara": 791,
-      "vonesa_mesatare_min": 234,
+      "artikuj": 3771,
+      "e_para": 396,
+      "gara": 809,
+      "vonesa_mesatare_min": 237,
       "perqindja_e_para": 49
     },
     {
       "emri": "Bota Sot",
-      "artikuj": 350,
-      "e_para": 10,
-      "gara": 98,
-      "vonesa_mesatare_min": 225,
-      "perqindja_e_para": 10
+      "artikuj": 370,
+      "e_para": 12,
+      "gara": 106,
+      "vonesa_mesatare_min": 218,
+      "perqindja_e_para": 11
     },
     {
       "emri": "Reporter.al",
-      "artikuj": 272,
-      "e_para": 58,
-      "gara": 163,
+      "artikuj": 274,
+      "e_para": 59,
+      "gara": 164,
       "vonesa_mesatare_min": 256,
       "perqindja_e_para": 36
     },
@@ -191,16 +191,16 @@
     }
   ],
   "rubrikat": {
-    "Politikë": 6144,
-    "Kronikë": 3583,
-    "Sport": 3366,
-    "Botë": 2772,
-    "Ekonomi": 2196,
-    "Kulturë": 635,
-    "Shëndetësi": 616,
-    "Rozë": 491,
-    "Teknologji": 427,
-    "Horoskop": 78
+    "Politikë": 6212,
+    "Kronikë": 3657,
+    "Sport": 3427,
+    "Botë": 2826,
+    "Ekonomi": 2239,
+    "Kulturë": 648,
+    "Shëndetësi": 629,
+    "Rozë": 506,
+    "Teknologji": 436,
+    "Horoskop": 79
   },
   "ditet": {
     "2026-10-07": 5,
@@ -262,7 +262,8 @@
     "2026-12-03": 400,
     "2026-12-04": 356,
     "2026-12-05": 324,
-    "2026-12-06": 246
+    "2026-12-06": 246,
+    "2026-12-07": 351
   },
   "oret": {
     "0": 73,
@@ -272,23 +273,23 @@
     "4": 10,
     "5": 12,
     "6": 84,
-    "7": 746,
-    "8": 1153,
-    "9": 1442,
-    "10": 1406,
-    "11": 1384,
-    "12": 1505,
-    "13": 1375,
-    "14": 1277,
-    "15": 1259,
-    "16": 1168,
-    "17": 1261,
-    "18": 1196,
-    "19": 1057,
-    "20": 1195,
-    "21": 1068,
-    "22": 891,
-    "23": 315
+    "7": 756,
+    "8": 1168,
+    "9": 1459,
+    "10": 1429,
+    "11": 1407,
+    "12": 1527,
+    "13": 1403,
+    "14": 1315,
+    "15": 1279,
+    "16": 1190,
+    "17": 1286,
+    "18": 1224,
+    "19": 1072,
+    "20": 1216,
+    "21": 1087,
+    "22": 910,
+    "23": 321
   },
   "ngjarjet_kryesore": [
     {
@@ -299,16 +300,6 @@
       "ora": "13:26",
       "url": "https://www.balkanweb.com/euro2028-ne-ethet-e-shortit-shqiperia-njeh-sot-rivalet-shmanget-derbi-me-kosoven-por-goglat-projektojne-rivale-big/",
       "mbulimi": 7,
-      "rubrika": "Sport"
-    },
-    {
-      "id": "2026-11-30-al-01",
-      "titulli": "Tragjedi në sportin kosovar, vdes në moshë të re hendbollistja Yllka Shatri",
-      "data": "2026-11-30",
-      "burimi": "Euronews Albania",
-      "ora": "10:36",
-      "url": "https://euronews.al/tragjedi-ne-sportin-kosovar-vdes-ne-moshe-te-re-hendbollistja-yllka-shatri/",
-      "mbulimi": 6,
       "rubrika": "Sport"
     },
     {
@@ -390,6 +381,16 @@
       "url": "https://rtsh.al/114-vite-nga-krijimi-i-forcave-te-armatosura-nufi-betimi-per-ti-sherbyer-shqiperise-mbetet-i-pandryshuar/",
       "mbulimi": 6,
       "rubrika": "Politikë"
+    },
+    {
+      "id": "2026-12-05-al-01",
+      "titulli": "Rrëzohet një avion amerikan F-16 pranë Ngushticës së Hormuzit, reagon Trump (VIDEO)",
+      "data": "2026-12-05",
+      "burimi": "Euronews Albania",
+      "ora": "08:23",
+      "url": "https://euronews.al/rrezohet-nje-avion-amerikan-f-16-prane-ngushtices-se-hormuzit-reagon-trump-video/",
+      "mbulimi": 6,
+      "rubrika": "Botë"
     }
   ]
 }
