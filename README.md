@@ -1,6 +1,6 @@
-# Lajmëtari AL·KS: versioni pa AI
+# Lajmëtari AL·KS
 
-Ky është një portal lajmesh statik. Lajmet e ditës mblidhen nga feed-et **RSS** të mediave të Shqipërisë dhe Kosovës dhe shfaqen me **përmbledhje të shkurtër në tekst** dhe **link te artikulli origjinal**. Gjenerimi ditor bëhet me kod të zakonshëm, pa AI, dhe mund të funksionojë falas në GitHub.
+Ky është një portal lajmesh statik. Lajmet e ditës mblidhen nga feed-et **RSS** të mediave të Shqipërisë dhe Kosovës dhe shfaqen me **përmbledhje të shkurtër në tekst** dhe **link te artikulli origjinal**. Lajmet përpunohen me kod të zakonshëm, pa AI, dhe gjithçka funksionon falas në GitHub. E vetmja pjesë me **Generative AI** është loja **Kuizi i lajmeve** (shih më poshtë), e shënuar qartë me ✦ AI.
 
 ## Si funksionon
 
@@ -53,6 +53,8 @@ Titulli i lajmit mbetet ai i medias, dhe përmbledhja përbëhet vetëm nga fjal
 | `data/arkiva/` | Të gjitha lajmet, një skedar për muaj, plus `index.json` |
 | `data/sot.json` | Lajmet "Live" të ditës që po vazhdon |
 | `data/statistika.json` | Gara e mediave dhe shifrat për dokumentin e statistikave (nuk shfaqen në faqe) |
+| `scripts/gjenero_kuizin_ai.py` | Krijon Kuizin e lajmeve me AI (GitHub Models) |
+| `data/kuizi_ai.json` | Pyetjet e kuizit të lajmeve për 14 ditët e fundit |
 | `scripts/mbush_arkiven.py` | Plotëson ditët e kaluara (WordPress API / RSS i faqosur) |
 | `data/kandidatet.json` | Pishina e artikujve të mbledhur, që nuk humbet asnjë lajm ndërmjet ekzekutimeve |
 | `data/lojera.json` | Gjëegjëzat, pyetjet e kuizit dhe temat e fjalëkërkimit |
@@ -92,7 +94,7 @@ Faqja ndërtohet si një gazetë klasike: emri i madh në krye me vijë të dyfi
 
 ## Lojërat e ditës
 
-Katër lojëra, të reja çdo ditë dhe **të njëjtat për të gjithë lexuesit**, pa server dhe pa AI. Çdo lojë përdor një gjenerator numrash me farë (data e sotme), ndaj e njëjta datë jep gjithmonë të njëjtën lojë. Progresi ruhet në shfletuesin e lexuesit.
+Katër lojëra, të reja çdo ditë dhe **të njëjtat për të gjithë lexuesit**, pa server dhe pa AI, plus **Kuizi i lajmeve** me AI. Çdo lojë përdor një gjenerator numrash me farë (data e sotme), ndaj e njëjta datë jep gjithmonë të njëjtën lojë. Progresi ruhet në shfletuesin e lexuesit.
 
 | Loja | Si krijohet |
 |---|---|
@@ -102,6 +104,23 @@ Katër lojëra, të reja çdo ditë dhe **të njëjtat për të gjithë lexuesit
 | **Kuizi AL·KS** | 5 pyetje për historinë, gjeografinë dhe kulturën, me opsione të përziera. |
 
 Për më shumë larmi, shto gjëegjëza, pyetje ose tema te `data/lojera.json`. Për një lojë krejt të re, krijo një skedar te `assets/js/lojera/` dhe shtoje te lista `LOJERAT` në `index.js`.
+
+## Kuizi i lajmeve (Generative AI)
+
+Çdo ditë, një model gjuhësor krijon **5 pyetje me 4 opsione nga lajmet e djeshme**. Loja shfaqet te Lojëra dhe në Ballinë me etiketën **✦ AI**.
+
+```
+data/lajme.json (dita e fundit, 18 ngjarjet më të mbuluara, pa Rozë/Horoskop)
+   │  scripts/gjenero_kuizin_ai.py  (një herë në ditë, në GitHub Actions)
+   ▼
+GitHub Models (openai/gpt-4.1, rezervë gpt-4.1-mini)  ──►  kontrolli automatik  ──►  data/kuizi_ai.json
+```
+
+- **Falas, pa çelës API:** workflow-i përdor `GITHUB_TOKEN` me lejen `models: read`. Thirret vetëm një herë në ditë, larg kufijve të kuotës falas.
+- **Kundër gabimeve të AI-së:** modeli merr vetëm titujt dhe përmbledhjet; çdo pyetje tregon nga cili lajm vjen; skripti hedh poshtë pyetjet me formë të gabuar, me lajme të përsëritura, ose kur përgjigja e saktë nuk gjendet në tekstin e lajmit. Linku "Lexo lajmin" merret nga të dhënat tona, jo nga AI.
+- **Nëse AI dështon** (kuota, rrjeti), hapi nuk e ndal workflow-in dhe loja thjesht nuk shfaqet atë ditë.
+- **Provë:** `python scripts/gjenero_kuizin_ai.py --prove` tregon prompt-in pa thirrur AI-në. Me një PAT që ka lejen `models`: `GITHUB_TOKEN=... python scripts/gjenero_kuizin_ai.py`.
+- Modeli ndryshohet me variablin `MODELI` (p.sh. `MODELI=openai/gpt-4o`).
 
 ## Rozë (VIP) dhe Horoskopi
 

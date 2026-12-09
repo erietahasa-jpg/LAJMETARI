@@ -3,9 +3,10 @@
  *
  * Çdo lojë përshkruhet një herë në listën LOJERAT (emri, ikona, si montohet,
  * si dihet nëse është zgjidhur). Për të shtuar një lojë të re, mjafton ta shtosh këtu.
+ * Një lojë me "gati" shfaqet vetëm kur ka të dhëna për sot (p.sh. Kuizi i lajmeve me AI).
  */
 
-import { elem, dataNeShqip } from "../utils.js";
+import { elem, dataNeShqip, dataEShkurter } from "../utils.js";
 import { montoSudoku, eshteZgjidhurSudoku } from "./sudoku.js";
 import { montoFjalekerkim, eshteZgjidhurFjalekerkimi } from "./fjalekerkim.js";
 import { montoGjeegjezat, eshteZgjidhurGjeegjeza } from "./gjeegjeza.js";
@@ -44,7 +45,40 @@ export const LOJERAT = [
     monto: (k, d, lojera) => montoKuizin(k, { data: d, konfig: lojera.kuizi }),
     zgjidhur: (d, lojera) => eshteZgjidhurKuizi(d, lojera.kuizi),
   },
+  {
+    id: "kuizi-lajmeve",
+    emri: "Kuizi i lajmeve",
+    ikona: "✦",
+    etiketa: "✦ AI",
+    pershkrimi: "Sa i ndoqe lajmet e djeshme? Pyetje të krijuara nga AI.",
+    gati: (d, lojera) => Boolean(kuiziAI(d, lojera)),
+    monto: (k, d, lojera) => {
+      const dita = kuiziAI(d, lojera);
+      return montoKuizin(k, {
+        data: d,
+        emri: "kuizi-lajmeve",
+        konfig: { lista: dita.pyetjet, ne_dite: dita.pyetjet.length },
+        shenim: `✦ Pyetjet u krijuan nga AI nga lajmet e datës ${dataEShkurter(dita.data_e_lajmeve)}. ` +
+          "AI mund të gabojë: çdo pyetje ka linkun e lajmit origjinal.",
+      });
+    },
+    zgjidhur: (d, lojera) => {
+      const dita = kuiziAI(d, lojera);
+      return dita ? eshteZgjidhurKuizi(d, { ne_dite: dita.pyetjet.length }, "kuizi-lajmeve") : false;
+    },
+  },
 ];
+
+/** Kuizi i lajmeve për ditën "d" (nga data/kuizi_ai.json), ose null. */
+function kuiziAI(d, lojera) {
+  const dita = lojera?.kuiziAI?.ditet?.[d];
+  return dita?.pyetjet?.length ? dita : null;
+}
+
+/** Lojërat që mund të luhen sot (heq ato që s'kanë ende të dhëna). */
+export function lojeratESotme(data, lojera) {
+  return LOJERAT.filter((l) => !l.gati || (lojera && l.gati(data, lojera)));
+}
 
 /**
  * Karta e vogël e një loje (përdoret te faqja e lojërave dhe te Ballina).
@@ -57,6 +91,7 @@ export function kartaELojes(loja, data, lojera) {
     atribute: { href: `#lojera/${loja.id}` },
     femijet: [
       elem("span", { klasa: "loje-karta__ikona", teksti: loja.ikona, atribute: { "aria-hidden": "true" } }),
+      loja.etiketa && elem("span", { klasa: "loje-karta__etiketa", teksti: loja.etiketa }),
       elem("span", { klasa: "loje-karta__emri", teksti: loja.emri }),
       elem("span", { klasa: "loje-karta__pershkrimi", teksti: loja.pershkrimi }),
       elem("span", { klasa: "loje-karta__statusi", teksti: zgjidhur ? "✓ E zgjidhur sot" : "Luaj tani →" }),
@@ -71,7 +106,8 @@ export function kartaELojes(loja, data, lojera) {
  * @returns {() => void} pastrimi i lojës së hapur
  */
 export function vizatoLojerat(pamja, { data, lojera, idLojes }) {
-  const loja = LOJERAT.find((l) => l.id === idLojes);
+  const lojerat = lojeratESotme(data, lojera);
+  const loja = lojerat.find((l) => l.id === idLojes);
 
   pamja.append(
     elem("header", {
@@ -89,7 +125,7 @@ export function vizatoLojerat(pamja, { data, lojera, idLojes }) {
 
   // Pa lojë të zgjedhur: rrjeta e kartave
   if (!loja) {
-    pamja.append(elem("div", { klasa: "lojera-rrjeta", femijet: LOJERAT.map((l) => kartaELojes(l, data, lojera)) }));
+    pamja.append(elem("div", { klasa: "lojera-rrjeta", femijet: lojerat.map((l) => kartaELojes(l, data, lojera)) }));
     return () => {};
   }
 
@@ -99,7 +135,7 @@ export function vizatoLojerat(pamja, { data, lojera, idLojes }) {
     atribute: { "aria-label": "Lojërat" },
     femijet: [
       elem("a", { teksti: "← Të gjitha", atribute: { href: "#lojera" } }),
-      ...LOJERAT.map((l) => elem("a", {
+      ...lojerat.map((l) => elem("a", {
         teksti: l.emri,
         atribute: { href: `#lojera/${l.id}`, ...(l.id === loja.id ? { "aria-current": "page" } : {}) },
       })),

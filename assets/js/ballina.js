@@ -12,7 +12,7 @@
 import { elem, dataNeShqip } from "./utils.js";
 import { kartaELajmit, eshteLajmIZakonshem } from "./lajmet.js";
 import { simboliSiTekst, ditaParazgjedhur } from "./horoskopi.js";
-import { LOJERAT, kartaELojes } from "./lojera/index.js";
+import { lojeratESotme, kartaELojes } from "./lojera/index.js";
 
 /** Titulli i një blloku të Ballinës, me link "Shih të gjitha" sipas nevojës. */
 function kokaEBllokut(titulli, linku, tekstiLinkut = "Shih të gjitha →") {
@@ -90,7 +90,7 @@ export function vizatoBallinen(pamja, { lajmet, horoskopi, lojera, data }) {
       klasa: "blloku blloku--lojera",
       femijet: [
         kokaEBllokut("Lojërat e ditës", "#lojera"),
-        elem("div", { klasa: "lojera-rrjeta", femijet: LOJERAT.map((l) => kartaELojes(l, data, lojera)) }),
+        elem("div", { klasa: "lojera-rrjeta", femijet: lojeratESotme(data, lojera).map((l) => kartaELojes(l, data, lojera)) }),
       ],
     }));
   }
