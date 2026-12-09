@@ -18,6 +18,7 @@ on:
 
 permissions:
   contents: write                       # i lejon workflow-it të bëjë commit të data/*.json
+  models: read                          # i lejon GITHUB_TOKEN të thërrasë GitHub Models (AI, falas)
 
 concurrency:                            # nëse një ekzekutim është ende në punë, i riu pret
   group: gjenerimi-ditor
@@ -53,7 +54,16 @@ jobs:
       - name: Gjenero horoskopin
         run: python scripts/gjenero_horoskopin.py
 
-      # 6. Ruan ndryshimet vetëm nëse ka ndryshime (përndryshe nuk bën asgjë)
+      # 6. KUIZI I LAJMEVE (Generative AI): një herë në ditë, AI krijon 5 pyetje nga lajmet
+      #    e djeshme me GitHub Models. Token-i GITHUB_TOKEN jepet vetë nga GitHub, pa çelës API.
+      #    Nëse AI dështon, ky hap nuk e ndal publikimin e lajmeve (continue-on-error).
+      - name: Gjenero kuizin e lajmeve (AI)
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/gjenero_kuizin_ai.py
+
+      # 7. Ruan ndryshimet vetëm nëse ka ndryshime (përndryshe nuk bën asgjë)
       - name: Ruaj ndryshimet
         run: |
           git config user.name  "lajmetari-bot"
