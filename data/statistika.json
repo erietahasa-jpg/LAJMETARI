@@ -1,72 +1,72 @@
 {
-  "perditesuar": "2026-12-09T21:14:04Z",
-  "gjithsej_lajme": 21023,
-  "gjithsej_artikuj": 30005,
+  "perditesuar": "2026-12-10T09:47:14Z",
+  "gjithsej_lajme": 21283,
+  "gjithsej_artikuj": 30320,
   "nga": "2026-10-07",
-  "deri": "2026-12-08",
+  "deri": "2026-12-09",
   "media": [
     {
       "emri": "BalkanWeb",
-      "artikuj": 8301,
-      "e_para": 1468,
-      "gara": 2992,
+      "artikuj": 8423,
+      "e_para": 1482,
+      "gara": 3028,
       "vonesa_mesatare_min": 165,
       "perqindja_e_para": 49
     },
     {
       "emri": "Euronews Albania",
-      "artikuj": 6561,
-      "e_para": 1218,
-      "gara": 3135,
+      "artikuj": 6593,
+      "e_para": 1225,
+      "gara": 3145,
       "vonesa_mesatare_min": 169,
       "perqindja_e_para": 39
     },
     {
       "emri": "ABC News",
-      "artikuj": 5438,
-      "e_para": 624,
-      "gara": 2167,
+      "artikuj": 5478,
+      "e_para": 625,
+      "gara": 2176,
       "vonesa_mesatare_min": 192,
       "perqindja_e_para": 29
     },
     {
       "emri": "Vizion Plus",
-      "artikuj": 4959,
+      "artikuj": 4966,
       "e_para": 566,
-      "gara": 2509,
-      "vonesa_mesatare_min": 144,
+      "gara": 2511,
+      "vonesa_mesatare_min": 143,
       "perqindja_e_para": 23
     },
     {
       "emri": "RTSH",
-      "artikuj": 4739,
-      "e_para": 742,
-      "gara": 2153,
-      "vonesa_mesatare_min": 166,
-      "perqindja_e_para": 34
+      "artikuj": 4819,
+      "e_para": 755,
+      "gara": 2177,
+      "vonesa_mesatare_min": 165,
+      "perqindja_e_para": 35
     },
     {
       "emri": "Kosova.info",
-      "artikuj": 3812,
-      "e_para": 398,
-      "gara": 817,
+      "artikuj": 3848,
+      "e_para": 402,
+      "gara": 822,
       "vonesa_mesatare_min": 236,
       "perqindja_e_para": 49
     },
     {
       "emri": "Bota Sot",
-      "artikuj": 387,
+      "artikuj": 410,
       "e_para": 13,
-      "gara": 108,
-      "vonesa_mesatare_min": 212,
-      "perqindja_e_para": 12
+      "gara": 114,
+      "vonesa_mesatare_min": 217,
+      "perqindja_e_para": 11
     },
     {
       "emri": "Reporter.al",
-      "artikuj": 278,
-      "e_para": 59,
-      "gara": 166,
-      "vonesa_mesatare_min": 258,
+      "artikuj": 283,
+      "e_para": 62,
+      "gara": 171,
+      "vonesa_mesatare_min": 255,
       "perqindja_e_para": 36
     },
     {
@@ -191,16 +191,16 @@
     }
   ],
   "rubrikat": {
-    "Politikë": 6312,
-    "Kronikë": 3704,
-    "Sport": 3493,
-    "Botë": 2886,
-    "Ekonomi": 2281,
-    "Kulturë": 657,
-    "Shëndetësi": 643,
-    "Rozë": 516,
-    "Teknologji": 451,
-    "Horoskop": 80
+    "Politikë": 6379,
+    "Kronikë": 3754,
+    "Sport": 3540,
+    "Botë": 2924,
+    "Ekonomi": 2311,
+    "Kulturë": 660,
+    "Shëndetësi": 652,
+    "Rozë": 521,
+    "Teknologji": 461,
+    "Horoskop": 81
   },
   "ditet": {
     "2026-10-07": 5,
@@ -264,33 +264,34 @@
     "2026-12-05": 324,
     "2026-12-06": 246,
     "2026-12-07": 351,
-    "2026-12-08": 364
+    "2026-12-08": 364,
+    "2026-12-09": 260
   },
   "oret": {
-    "0": 75,
+    "0": 78,
     "1": 32,
     "2": 25,
     "3": 17,
     "4": 11,
-    "5": 14,
-    "6": 86,
-    "7": 770,
-    "8": 1186,
-    "9": 1480,
-    "10": 1447,
-    "11": 1427,
-    "12": 1550,
-    "13": 1444,
-    "14": 1330,
-    "15": 1298,
-    "16": 1213,
-    "17": 1310,
-    "18": 1245,
-    "19": 1093,
-    "20": 1235,
-    "21": 1106,
-    "22": 934,
-    "23": 335
+    "5": 15,
+    "6": 89,
+    "7": 780,
+    "8": 1220,
+    "9": 1516,
+    "10": 1457,
+    "11": 1434,
+    "12": 1560,
+    "13": 1451,
+    "14": 1339,
+    "15": 1310,
+    "16": 1222,
+    "17": 1326,
+    "18": 1265,
+    "19": 1112,
+    "20": 1253,
+    "21": 1128,
+    "22": 943,
+    "23": 340
   },
   "ngjarjet_kryesore": [
     {
@@ -302,36 +303,6 @@
       "url": "https://www.balkanweb.com/euro2028-ne-ethet-e-shortit-shqiperia-njeh-sot-rivalet-shmanget-derbi-me-kosoven-por-goglat-projektojne-rivale-big/",
       "mbulimi": 7,
       "rubrika": "Sport"
-    },
-    {
-      "id": "2026-12-02-al-03",
-      "titulli": "Rusia thërret ambasadorin shqiptar në Moskë: Dronët që goditën anijet në Libi u nisën nga Shqipëria",
-      "data": "2026-12-02",
-      "burimi": "Euronews Albania",
-      "ora": "15:31",
-      "url": "https://euronews.al/rusia-therret-ambasadorin-shqiptar-ne-moske-dronet-qe-goditen-anijet-ne-libi-u-nisen-nga-shqiperia/",
-      "mbulimi": 6,
-      "rubrika": "Botë"
-    },
-    {
-      "id": "2026-12-02-al-02",
-      "titulli": "Radev: Shqipëria po shënon përparim të jashtëzakonshëm drejt BE-së, Bullgaria do të vijojë ta mbështesë",
-      "data": "2026-12-02",
-      "burimi": "Vizion Plus",
-      "ora": "14:03",
-      "url": "https://www.vizionplus.tv/radev-shqiperia-po-shenon-perparim-te-jashtezakonshem-drejt-be-se-bullgaria-do-te-vijoje-ta-mbeshtese/",
-      "mbulimi": 6,
-      "rubrika": "Politikë"
-    },
-    {
-      "id": "2026-12-02-al-01",
-      "titulli": "Ndahet nga jeta miliarderi Warren Buffett, një nga investitorët më të suksesshëm të të gjitha kohërave",
-      "data": "2026-12-02",
-      "burimi": "Euronews Albania",
-      "ora": "00:31",
-      "url": "https://euronews.al/ndahet-nga-jeta-miliarderi-warren-buffett-nje-nga-investitoret-me-te-suksesshem-te-te-gjitha-koherave/",
-      "mbulimi": 6,
-      "rubrika": "Ekonomi"
     },
     {
       "id": "2026-12-03-al-02",
@@ -392,6 +363,36 @@
       "url": "https://www.balkanweb.com/gaci-dhe-xhacka-njihen-sot-me-masen-e-sigurise-mberrin-ne-gjkko-edhe-biznesmeni-idlir-lopci-video/",
       "mbulimi": 6,
       "rubrika": "Kronikë"
+    },
+    {
+      "id": "2026-12-07-al-01",
+      "titulli": "Marta Kos viziton sot Kosovën, në fokus reformat dhe Plani i Rritjes i BE-së",
+      "data": "2026-12-07",
+      "burimi": "Euronews Albania",
+      "ora": "08:03",
+      "url": "https://euronews.al/marta-kos-viziton-sot-kosoven-ne-fokus-reformat-dhe-plani-i-rritjes-i-be-se/",
+      "mbulimi": 6,
+      "rubrika": "Politikë"
+    },
+    {
+      "id": "2026-12-08-al-01",
+      "titulli": "“Tërmet politik” në Gjermani, AfD merr pushtetin në Saxony-Anhalt për herë të parë pas 81 vitesh",
+      "data": "2026-12-08",
+      "burimi": "Euronews Albania",
+      "ora": "13:47",
+      "url": "https://euronews.al/termet-politik-ne-gjermani-afd-merr-pushtetin-ne-saxony-anhalt-per-here-te-pare-pas-81-vitesh/",
+      "mbulimi": 6,
+      "rubrika": "Politikë"
+    },
+    {
+      "id": "2026-12-09-al-01",
+      "titulli": "Rreth 30 të shoqëruar pas protestës së 8 Dhjetorit, tre persona përfundojnë në pranga",
+      "data": "2026-12-09",
+      "burimi": "Euronews Albania",
+      "ora": "08:09",
+      "url": "https://euronews.al/rreth-30-te-shoqeruar-pas-protestes-se-8-dhjetorit-tre-persona-perfundojne-ne-pranga/",
+      "mbulimi": 6,
+      "rubrika": "Politikë"
     }
   ]
 }
