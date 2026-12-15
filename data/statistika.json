@@ -1,72 +1,72 @@
 {
-  "perditesuar": "2026-12-14T14:22:07Z",
-  "gjithsej_lajme": 22536,
-  "gjithsej_artikuj": 32116,
+  "perditesuar": "2026-12-15T12:04:04Z",
+  "gjithsej_lajme": 22817,
+  "gjithsej_artikuj": 32577,
   "nga": "2026-10-07",
-  "deri": "2026-12-13",
+  "deri": "2026-12-14",
   "media": [
     {
       "emri": "BalkanWeb",
-      "artikuj": 8902,
-      "e_para": 1581,
-      "gara": 3209,
-      "vonesa_mesatare_min": 166,
+      "artikuj": 9041,
+      "e_para": 1616,
+      "gara": 3273,
+      "vonesa_mesatare_min": 165,
       "perqindja_e_para": 49
     },
     {
       "emri": "Euronews Albania",
-      "artikuj": 7006,
-      "e_para": 1302,
-      "gara": 3335,
+      "artikuj": 7135,
+      "e_para": 1328,
+      "gara": 3403,
       "vonesa_mesatare_min": 168,
       "perqindja_e_para": 39
     },
     {
       "emri": "ABC News",
-      "artikuj": 5770,
-      "e_para": 657,
-      "gara": 2307,
-      "vonesa_mesatare_min": 192,
-      "perqindja_e_para": 28
+      "artikuj": 5832,
+      "e_para": 670,
+      "gara": 2342,
+      "vonesa_mesatare_min": 191,
+      "perqindja_e_para": 29
     },
     {
       "emri": "Vizion Plus",
-      "artikuj": 5272,
-      "e_para": 602,
-      "gara": 2672,
+      "artikuj": 5358,
+      "e_para": 609,
+      "gara": 2725,
       "vonesa_mesatare_min": 143,
-      "perqindja_e_para": 23
+      "perqindja_e_para": 22
     },
     {
       "emri": "RTSH",
-      "artikuj": 5089,
-      "e_para": 800,
-      "gara": 2309,
+      "artikuj": 5182,
+      "e_para": 816,
+      "gara": 2360,
       "vonesa_mesatare_min": 165,
       "perqindja_e_para": 35
     },
     {
       "emri": "Kosova.info",
-      "artikuj": 4034,
-      "e_para": 422,
-      "gara": 865,
-      "vonesa_mesatare_min": 236,
+      "artikuj": 4055,
+      "e_para": 425,
+      "gara": 869,
+      "vonesa_mesatare_min": 235,
       "perqindja_e_para": 49
     },
     {
       "emri": "Bota Sot",
-      "artikuj": 471,
-      "e_para": 17,
-      "gara": 128,
-      "vonesa_mesatare_min": 202,
-      "perqindja_e_para": 13
+      "artikuj": 482,
+      "e_para": 18,
+      "gara": 132,
+      "vonesa_mesatare_min": 201,
+      "perqindja_e_para": 14
     },
     {
       "emri": "Reporter.al",
-      "artikuj": 298,
-      "e_para": 63,
-      "gara": 176,
-      "vonesa_mesatare_min": 257,
+      "artikuj": 302,
+      "e_para": 64,
+      "gara": 179,
+      "vonesa_mesatare_min": 261,
       "perqindja_e_para": 36
     },
     {
@@ -191,16 +191,16 @@
     }
   ],
   "rubrikat": {
-    "Politikë": 6675,
-    "Kronikë": 3981,
-    "Sport": 3781,
-    "Botë": 3117,
-    "Ekonomi": 2463,
-    "Kulturë": 714,
-    "Shëndetësi": 686,
-    "Rozë": 549,
-    "Teknologji": 485,
-    "Horoskop": 85
+    "Politikë": 6743,
+    "Kronikë": 4042,
+    "Sport": 3829,
+    "Botë": 3159,
+    "Ekonomi": 2498,
+    "Kulturë": 721,
+    "Shëndetësi": 692,
+    "Rozë": 557,
+    "Teknologji": 490,
+    "Horoskop": 86
   },
   "ditet": {
     "2026-10-07": 5,
@@ -269,7 +269,8 @@
     "2026-12-10": 418,
     "2026-12-11": 339,
     "2026-12-12": 265,
-    "2026-12-13": 231
+    "2026-12-13": 231,
+    "2026-12-14": 281
   },
   "oret": {
     "0": 89,
@@ -278,24 +279,24 @@
     "3": 21,
     "4": 13,
     "5": 16,
-    "6": 96,
-    "7": 816,
-    "8": 1294,
-    "9": 1617,
-    "10": 1541,
-    "11": 1512,
-    "12": 1647,
-    "13": 1529,
-    "14": 1405,
-    "15": 1397,
-    "16": 1291,
-    "17": 1410,
-    "18": 1340,
-    "19": 1166,
-    "20": 1333,
-    "21": 1202,
-    "22": 1011,
-    "23": 368
+    "6": 97,
+    "7": 826,
+    "8": 1316,
+    "9": 1637,
+    "10": 1561,
+    "11": 1536,
+    "12": 1676,
+    "13": 1540,
+    "14": 1436,
+    "15": 1409,
+    "16": 1302,
+    "17": 1429,
+    "18": 1359,
+    "19": 1178,
+    "20": 1347,
+    "21": 1214,
+    "22": 1024,
+    "23": 369
   },
   "ngjarjet_kryesore": [
     {
@@ -307,16 +308,6 @@
       "url": "http://botasot.info/aktuale-lajme/2559284/serbia-nis-tri-dite-zie-pas-shperthimit-ne-fabriken-e-eksploziveve-11-te-vdekur-mbi-1-700-te-plagosur/",
       "mbulimi": 7,
       "rubrika": "Kronikë"
-    },
-    {
-      "id": "2026-12-07-al-01",
-      "titulli": "Marta Kos viziton sot Kosovën, në fokus reformat dhe Plani i Rritjes i BE-së",
-      "data": "2026-12-07",
-      "burimi": "Euronews Albania",
-      "ora": "08:03",
-      "url": "https://euronews.al/marta-kos-viziton-sot-kosoven-ne-fokus-reformat-dhe-plani-i-rritjes-i-be-se/",
-      "mbulimi": 6,
-      "rubrika": "Politikë"
     },
     {
       "id": "2026-12-08-al-01",
@@ -389,14 +380,24 @@
       "rubrika": "Kronikë"
     },
     {
-      "id": "2026-12-07-al-04",
-      "titulli": "Trump paralajmëron: SHBA do tërheqin trupat amerikane nga Evropa, Azia dhe Afrika në rast të mbylljes së qeverisë",
-      "data": "2026-12-07",
-      "burimi": "Euronews Albania",
-      "ora": "20:22",
-      "url": "https://euronews.al/trump-paralajmeron-shba-do-terheqin-trupat-amerikane-nga-evropa-azia-dhe-afrika-ne-rast-te-mbylljes-se-qeverise/",
-      "mbulimi": 5,
-      "rubrika": "Botë"
+      "id": "2026-12-14-ks-01",
+      "titulli": "Shiroka Pula në vizitë dyditore në Shqipëri, në agjendë takime me krerët e shtetit",
+      "data": "2026-12-14",
+      "burimi": "Kosova.info",
+      "ora": "08:52",
+      "url": "https://kosova.info/shiroka-pula-ne-vizite-dyditore-ne-shqiperi-ne-agjende-takime-me-kreret-e-shtetit/",
+      "mbulimi": 6,
+      "rubrika": "Politikë"
+    },
+    {
+      "id": "2026-12-14-al-01",
+      "titulli": "Vrasje, drogë dhe pastrim parash/ Operacioni i SPAK, zbardhen 20 ngjarje kriminale, lëshohen 44 masa sigurie",
+      "data": "2026-12-14",
+      "burimi": "BalkanWeb",
+      "ora": "08:14",
+      "url": "https://www.balkanweb.com/vrasje-droge-dhe-pastrim-parash-operacioni-i-spak-zbardhen-20-ngjarje-kriminale-leshohen-44-masa-sigurie/",
+      "mbulimi": 6,
+      "rubrika": "Kronikë"
     }
   ]
 }
