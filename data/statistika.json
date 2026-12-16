@@ -1,72 +1,72 @@
 {
-  "perditesuar": "2026-12-15T12:04:04Z",
-  "gjithsej_lajme": 22817,
-  "gjithsej_artikuj": 32577,
+  "perditesuar": "2026-12-16T05:59:58Z",
+  "gjithsej_lajme": 23188,
+  "gjithsej_artikuj": 33098,
   "nga": "2026-10-07",
-  "deri": "2026-12-14",
+  "deri": "2026-12-15",
   "media": [
     {
       "emri": "BalkanWeb",
-      "artikuj": 9041,
-      "e_para": 1616,
-      "gara": 3273,
-      "vonesa_mesatare_min": 165,
+      "artikuj": 9181,
+      "e_para": 1637,
+      "gara": 3331,
+      "vonesa_mesatare_min": 164,
       "perqindja_e_para": 49
     },
     {
       "emri": "Euronews Albania",
-      "artikuj": 7135,
-      "e_para": 1328,
-      "gara": 3403,
+      "artikuj": 7285,
+      "e_para": 1356,
+      "gara": 3472,
       "vonesa_mesatare_min": 168,
       "perqindja_e_para": 39
     },
     {
       "emri": "ABC News",
-      "artikuj": 5832,
-      "e_para": 670,
-      "gara": 2342,
+      "artikuj": 5918,
+      "e_para": 679,
+      "gara": 2376,
       "vonesa_mesatare_min": 191,
       "perqindja_e_para": 29
     },
     {
       "emri": "Vizion Plus",
-      "artikuj": 5358,
-      "e_para": 609,
-      "gara": 2725,
+      "artikuj": 5395,
+      "e_para": 617,
+      "gara": 2747,
       "vonesa_mesatare_min": 143,
       "perqindja_e_para": 22
     },
     {
       "emri": "RTSH",
-      "artikuj": 5182,
-      "e_para": 816,
-      "gara": 2360,
+      "artikuj": 5275,
+      "e_para": 829,
+      "gara": 2397,
       "vonesa_mesatare_min": 165,
       "perqindja_e_para": 35
     },
     {
       "emri": "Kosova.info",
-      "artikuj": 4055,
-      "e_para": 425,
-      "gara": 869,
+      "artikuj": 4138,
+      "e_para": 431,
+      "gara": 879,
       "vonesa_mesatare_min": 235,
       "perqindja_e_para": 49
     },
     {
       "emri": "Bota Sot",
-      "artikuj": 482,
-      "e_para": 18,
-      "gara": 132,
-      "vonesa_mesatare_min": 201,
+      "artikuj": 492,
+      "e_para": 19,
+      "gara": 136,
+      "vonesa_mesatare_min": 200,
       "perqindja_e_para": 14
     },
     {
       "emri": "Reporter.al",
-      "artikuj": 302,
-      "e_para": 64,
-      "gara": 179,
-      "vonesa_mesatare_min": 261,
+      "artikuj": 307,
+      "e_para": 65,
+      "gara": 182,
+      "vonesa_mesatare_min": 262,
       "perqindja_e_para": 36
     },
     {
@@ -191,16 +191,16 @@
     }
   ],
   "rubrikat": {
-    "Politikë": 6743,
-    "Kronikë": 4042,
-    "Sport": 3829,
-    "Botë": 3159,
-    "Ekonomi": 2498,
-    "Kulturë": 721,
-    "Shëndetësi": 692,
-    "Rozë": 557,
-    "Teknologji": 490,
-    "Horoskop": 86
+    "Politikë": 6835,
+    "Kronikë": 4116,
+    "Sport": 3898,
+    "Botë": 3218,
+    "Ekonomi": 2538,
+    "Kulturë": 732,
+    "Shëndetësi": 703,
+    "Rozë": 562,
+    "Teknologji": 499,
+    "Horoskop": 87
   },
   "ditet": {
     "2026-10-07": 5,
@@ -270,33 +270,34 @@
     "2026-12-11": 339,
     "2026-12-12": 265,
     "2026-12-13": 231,
-    "2026-12-14": 281
+    "2026-12-14": 281,
+    "2026-12-15": 371
   },
   "oret": {
-    "0": 89,
-    "1": 37,
-    "2": 25,
-    "3": 21,
+    "0": 90,
+    "1": 38,
+    "2": 26,
+    "3": 22,
     "4": 13,
     "5": 16,
-    "6": 97,
-    "7": 826,
-    "8": 1316,
-    "9": 1637,
-    "10": 1561,
-    "11": 1536,
-    "12": 1676,
-    "13": 1540,
-    "14": 1436,
-    "15": 1409,
-    "16": 1302,
-    "17": 1429,
-    "18": 1359,
-    "19": 1178,
-    "20": 1347,
-    "21": 1214,
-    "22": 1024,
-    "23": 369
+    "6": 99,
+    "7": 834,
+    "8": 1331,
+    "9": 1661,
+    "10": 1584,
+    "11": 1565,
+    "12": 1716,
+    "13": 1561,
+    "14": 1457,
+    "15": 1435,
+    "16": 1331,
+    "17": 1452,
+    "18": 1378,
+    "19": 1196,
+    "20": 1374,
+    "21": 1238,
+    "22": 1038,
+    "23": 373
   },
   "ngjarjet_kryesore": [
     {
@@ -308,16 +309,6 @@
       "url": "http://botasot.info/aktuale-lajme/2559284/serbia-nis-tri-dite-zie-pas-shperthimit-ne-fabriken-e-eksploziveve-11-te-vdekur-mbi-1-700-te-plagosur/",
       "mbulimi": 7,
       "rubrika": "Kronikë"
-    },
-    {
-      "id": "2026-12-08-al-01",
-      "titulli": "“Tërmet politik” në Gjermani, AfD merr pushtetin në Saxony-Anhalt për herë të parë pas 81 vitesh",
-      "data": "2026-12-08",
-      "burimi": "Euronews Albania",
-      "ora": "13:47",
-      "url": "https://euronews.al/termet-politik-ne-gjermani-afd-merr-pushtetin-ne-saxony-anhalt-per-here-te-pare-pas-81-vitesh/",
-      "mbulimi": 6,
-      "rubrika": "Politikë"
     },
     {
       "id": "2026-12-09-al-01",
@@ -396,6 +387,16 @@
       "burimi": "BalkanWeb",
       "ora": "08:14",
       "url": "https://www.balkanweb.com/vrasje-droge-dhe-pastrim-parash-operacioni-i-spak-zbardhen-20-ngjarje-kriminale-leshohen-44-masa-sigurie/",
+      "mbulimi": 6,
+      "rubrika": "Kronikë"
+    },
+    {
+      "id": "2026-12-15-al-03",
+      "titulli": "95 kg kokainë nga Ekuadori në Portin e Durrësit, arrestohet administratori i një subjekti. Ja si ishte fshehur droga në kontejnerin me banane",
+      "data": "2026-12-15",
+      "burimi": "RTSH",
+      "ora": "09:10",
+      "url": "https://rtsh.al/95-kg-kokaine-nga-ekuadori-ne-portin-e-durresit-arrestohet-administratori-i-nje-subjekti-ja-si-ishte-fshehur-droga-ne-kontejnerin-me-banane/",
       "mbulimi": 6,
       "rubrika": "Kronikë"
     }
