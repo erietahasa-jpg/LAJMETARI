@@ -1,56 +1,56 @@
 {
-  "perditesuar": "2026-12-16T17:21:47Z",
-  "gjithsej_lajme": 23188,
-  "gjithsej_artikuj": 33098,
+  "perditesuar": "2026-12-17T00:14:52Z",
+  "gjithsej_lajme": 23569,
+  "gjithsej_artikuj": 33613,
   "nga": "2026-10-07",
-  "deri": "2026-12-15",
+  "deri": "2026-12-16",
   "media": [
     {
       "emri": "BalkanWeb",
-      "artikuj": 9181,
-      "e_para": 1637,
-      "gara": 3331,
+      "artikuj": 9299,
+      "e_para": 1661,
+      "gara": 3369,
       "vonesa_mesatare_min": 164,
       "perqindja_e_para": 49
     },
     {
       "emri": "Euronews Albania",
-      "artikuj": 7285,
-      "e_para": 1356,
-      "gara": 3472,
+      "artikuj": 7412,
+      "e_para": 1372,
+      "gara": 3517,
       "vonesa_mesatare_min": 168,
       "perqindja_e_para": 39
     },
     {
       "emri": "ABC News",
-      "artikuj": 5918,
-      "e_para": 679,
-      "gara": 2376,
+      "artikuj": 6021,
+      "e_para": 689,
+      "gara": 2416,
       "vonesa_mesatare_min": 191,
       "perqindja_e_para": 29
     },
     {
       "emri": "Vizion Plus",
-      "artikuj": 5395,
-      "e_para": 617,
-      "gara": 2747,
-      "vonesa_mesatare_min": 143,
-      "perqindja_e_para": 22
+      "artikuj": 5478,
+      "e_para": 629,
+      "gara": 2789,
+      "vonesa_mesatare_min": 142,
+      "perqindja_e_para": 23
     },
     {
       "emri": "RTSH",
-      "artikuj": 5275,
-      "e_para": 829,
-      "gara": 2397,
+      "artikuj": 5348,
+      "e_para": 840,
+      "gara": 2433,
       "vonesa_mesatare_min": 165,
       "perqindja_e_para": 35
     },
     {
       "emri": "Kosova.info",
-      "artikuj": 4138,
-      "e_para": 431,
-      "gara": 879,
-      "vonesa_mesatare_min": 235,
+      "artikuj": 4200,
+      "e_para": 434,
+      "gara": 887,
+      "vonesa_mesatare_min": 233,
       "perqindja_e_para": 49
     },
     {
@@ -63,10 +63,10 @@
     },
     {
       "emri": "Reporter.al",
-      "artikuj": 307,
+      "artikuj": 311,
       "e_para": 65,
-      "gara": 182,
-      "vonesa_mesatare_min": 262,
+      "gara": 183,
+      "vonesa_mesatare_min": 260,
       "perqindja_e_para": 36
     },
     {
@@ -191,16 +191,16 @@
     }
   ],
   "rubrikat": {
-    "Politikë": 6835,
-    "Kronikë": 4116,
-    "Sport": 3898,
-    "Botë": 3218,
-    "Ekonomi": 2538,
-    "Kulturë": 732,
-    "Shëndetësi": 703,
-    "Rozë": 562,
-    "Teknologji": 499,
-    "Horoskop": 87
+    "Politikë": 6936,
+    "Kronikë": 4180,
+    "Sport": 3963,
+    "Botë": 3278,
+    "Ekonomi": 2588,
+    "Kulturë": 738,
+    "Shëndetësi": 715,
+    "Rozë": 571,
+    "Teknologji": 512,
+    "Horoskop": 88
   },
   "ditet": {
     "2026-10-07": 5,
@@ -271,33 +271,34 @@
     "2026-12-12": 265,
     "2026-12-13": 231,
     "2026-12-14": 281,
-    "2026-12-15": 371
+    "2026-12-15": 371,
+    "2026-12-16": 381
   },
   "oret": {
-    "0": 90,
-    "1": 38,
-    "2": 26,
+    "0": 91,
+    "1": 39,
+    "2": 27,
     "3": 22,
-    "4": 13,
-    "5": 16,
-    "6": 99,
-    "7": 834,
-    "8": 1331,
-    "9": 1661,
-    "10": 1584,
-    "11": 1565,
-    "12": 1716,
-    "13": 1561,
-    "14": 1457,
-    "15": 1435,
-    "16": 1331,
-    "17": 1452,
-    "18": 1378,
-    "19": 1196,
-    "20": 1374,
-    "21": 1238,
-    "22": 1038,
-    "23": 373
+    "4": 14,
+    "5": 17,
+    "6": 102,
+    "7": 848,
+    "8": 1352,
+    "9": 1690,
+    "10": 1615,
+    "11": 1597,
+    "12": 1744,
+    "13": 1582,
+    "14": 1489,
+    "15": 1455,
+    "16": 1355,
+    "17": 1476,
+    "18": 1399,
+    "19": 1209,
+    "20": 1400,
+    "21": 1258,
+    "22": 1052,
+    "23": 376
   },
   "ngjarjet_kryesore": [
     {
@@ -309,16 +310,6 @@
       "url": "http://botasot.info/aktuale-lajme/2559284/serbia-nis-tri-dite-zie-pas-shperthimit-ne-fabriken-e-eksploziveve-11-te-vdekur-mbi-1-700-te-plagosur/",
       "mbulimi": 7,
       "rubrika": "Kronikë"
-    },
-    {
-      "id": "2026-12-09-al-01",
-      "titulli": "Rreth 30 të shoqëruar pas protestës së 8 Dhjetorit, tre persona përfundojnë në pranga",
-      "data": "2026-12-09",
-      "burimi": "Euronews Albania",
-      "ora": "08:09",
-      "url": "https://euronews.al/rreth-30-te-shoqeruar-pas-protestes-se-8-dhjetorit-tre-persona-perfundojne-ne-pranga/",
-      "mbulimi": 6,
-      "rubrika": "Politikë"
     },
     {
       "id": "2026-12-10-al-01",
@@ -399,6 +390,16 @@
       "url": "https://rtsh.al/95-kg-kokaine-nga-ekuadori-ne-portin-e-durresit-arrestohet-administratori-i-nje-subjekti-ja-si-ishte-fshehur-droga-ne-kontejnerin-me-banane/",
       "mbulimi": 6,
       "rubrika": "Kronikë"
+    },
+    {
+      "id": "2026-12-15-al-02",
+      "titulli": "Mijëra të burgosur drejt lirisë, nis shkëmbimi më i madh mes Rusisë dhe Ukrainës që nga fillimi i luftës",
+      "data": "2026-12-15",
+      "burimi": "RTSH",
+      "ora": "08:27",
+      "url": "https://rtsh.al/mijera-te-burgosur-drejt-lirise-nis-shkembimi-me-i-madh-mes-rusise-dhe-ukraines-qe-nga-fillimi-i-luftes/",
+      "mbulimi": 6,
+      "rubrika": "Botë"
     }
   ]
 }
