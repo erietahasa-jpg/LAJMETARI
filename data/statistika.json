@@ -1,56 +1,56 @@
 {
-  "perditesuar": "2026-12-17T19:47:13Z",
-  "gjithsej_lajme": 23569,
-  "gjithsej_artikuj": 33613,
+  "perditesuar": "2026-12-18T00:42:46Z",
+  "gjithsej_lajme": 23900,
+  "gjithsej_artikuj": 34068,
   "nga": "2026-10-07",
-  "deri": "2026-12-16",
+  "deri": "2026-12-17",
   "media": [
     {
       "emri": "BalkanWeb",
-      "artikuj": 9299,
-      "e_para": 1661,
-      "gara": 3369,
-      "vonesa_mesatare_min": 164,
+      "artikuj": 9444,
+      "e_para": 1683,
+      "gara": 3414,
+      "vonesa_mesatare_min": 163,
       "perqindja_e_para": 49
     },
     {
       "emri": "Euronews Albania",
-      "artikuj": 7412,
-      "e_para": 1372,
-      "gara": 3517,
-      "vonesa_mesatare_min": 168,
+      "artikuj": 7539,
+      "e_para": 1392,
+      "gara": 3573,
+      "vonesa_mesatare_min": 167,
       "perqindja_e_para": 39
     },
     {
       "emri": "ABC News",
-      "artikuj": 6021,
-      "e_para": 689,
-      "gara": 2416,
+      "artikuj": 6060,
+      "e_para": 691,
+      "gara": 2432,
       "vonesa_mesatare_min": 191,
-      "perqindja_e_para": 29
+      "perqindja_e_para": 28
     },
     {
       "emri": "Vizion Plus",
-      "artikuj": 5478,
-      "e_para": 629,
-      "gara": 2789,
-      "vonesa_mesatare_min": 142,
+      "artikuj": 5572,
+      "e_para": 643,
+      "gara": 2825,
+      "vonesa_mesatare_min": 141,
       "perqindja_e_para": 23
     },
     {
       "emri": "RTSH",
-      "artikuj": 5348,
-      "e_para": 840,
-      "gara": 2433,
-      "vonesa_mesatare_min": 165,
-      "perqindja_e_para": 35
+      "artikuj": 5434,
+      "e_para": 846,
+      "gara": 2462,
+      "vonesa_mesatare_min": 164,
+      "perqindja_e_para": 34
     },
     {
       "emri": "Kosova.info",
-      "artikuj": 4200,
-      "e_para": 434,
-      "gara": 887,
-      "vonesa_mesatare_min": 233,
+      "artikuj": 4256,
+      "e_para": 440,
+      "gara": 898,
+      "vonesa_mesatare_min": 231,
       "perqindja_e_para": 49
     },
     {
@@ -63,11 +63,11 @@
     },
     {
       "emri": "Reporter.al",
-      "artikuj": 311,
+      "artikuj": 315,
       "e_para": 65,
-      "gara": 183,
+      "gara": 184,
       "vonesa_mesatare_min": 260,
-      "perqindja_e_para": 36
+      "perqindja_e_para": 35
     },
     {
       "emri": "Top Channel",
@@ -191,16 +191,16 @@
     }
   ],
   "rubrikat": {
-    "Politikë": 6936,
-    "Kronikë": 4180,
-    "Sport": 3963,
-    "Botë": 3278,
-    "Ekonomi": 2588,
-    "Kulturë": 738,
-    "Shëndetësi": 715,
-    "Rozë": 571,
-    "Teknologji": 512,
-    "Horoskop": 88
+    "Politikë": 7035,
+    "Kronikë": 4246,
+    "Sport": 4012,
+    "Botë": 3326,
+    "Ekonomi": 2616,
+    "Kulturë": 754,
+    "Shëndetësi": 722,
+    "Rozë": 580,
+    "Teknologji": 520,
+    "Horoskop": 89
   },
   "ditet": {
     "2026-10-07": 5,
@@ -272,33 +272,34 @@
     "2026-12-13": 231,
     "2026-12-14": 281,
     "2026-12-15": 371,
-    "2026-12-16": 381
+    "2026-12-16": 381,
+    "2026-12-17": 331
   },
   "oret": {
     "0": 91,
-    "1": 39,
-    "2": 27,
-    "3": 22,
-    "4": 14,
-    "5": 17,
-    "6": 102,
-    "7": 848,
-    "8": 1352,
-    "9": 1690,
-    "10": 1615,
-    "11": 1597,
-    "12": 1744,
-    "13": 1582,
-    "14": 1489,
-    "15": 1455,
-    "16": 1355,
-    "17": 1476,
-    "18": 1399,
-    "19": 1209,
-    "20": 1400,
-    "21": 1258,
-    "22": 1052,
-    "23": 376
+    "1": 40,
+    "2": 28,
+    "3": 23,
+    "4": 15,
+    "5": 18,
+    "6": 104,
+    "7": 860,
+    "8": 1367,
+    "9": 1713,
+    "10": 1632,
+    "11": 1625,
+    "12": 1778,
+    "13": 1598,
+    "14": 1505,
+    "15": 1466,
+    "16": 1367,
+    "17": 1495,
+    "18": 1421,
+    "19": 1237,
+    "20": 1423,
+    "21": 1277,
+    "22": 1069,
+    "23": 388
   },
   "ngjarjet_kryesore": [
     {
@@ -309,16 +310,6 @@
       "ora": "00:13",
       "url": "http://botasot.info/aktuale-lajme/2559284/serbia-nis-tri-dite-zie-pas-shperthimit-ne-fabriken-e-eksploziveve-11-te-vdekur-mbi-1-700-te-plagosur/",
       "mbulimi": 7,
-      "rubrika": "Kronikë"
-    },
-    {
-      "id": "2026-12-10-al-01",
-      "titulli": "Gjykata e Lartë shqyrton sot çështjen e ish-ministrit Saimir Tahiri, pritet vendimi në Dhomën e Këshillimit",
-      "data": "2026-12-10",
-      "burimi": "BalkanWeb",
-      "ora": "09:12",
-      "url": "https://www.balkanweb.com/gjykata-e-larte-shqyrton-sot-ceshtjen-e-ish-ministrit-saimir-tahiri-pritet-vendimi-ne-dhomen-e-keshillimit/",
-      "mbulimi": 6,
       "rubrika": "Kronikë"
     },
     {
@@ -400,6 +391,16 @@
       "url": "https://rtsh.al/mijera-te-burgosur-drejt-lirise-nis-shkembimi-me-i-madh-mes-rusise-dhe-ukraines-qe-nga-fillimi-i-luftes/",
       "mbulimi": 6,
       "rubrika": "Botë"
+    },
+    {
+      "id": "2026-12-15-al-01",
+      "titulli": "Shqipëria mbyll dy kapituj të tjerë të negociatave me BE-në, Rama në Bruksel në Konferencën e 11-të Ndërqeveritare: 2027-a do të fillojë me këmbë të mbarë",
+      "data": "2026-12-15",
+      "burimi": "BalkanWeb",
+      "ora": "07:35",
+      "url": "https://www.balkanweb.com/shqiperia-mbyll-dy-kapituj-te-tjere-te-negociatave-me-be-ne-rama-ne-bruksel-ne-konferencen-e-11-te-nderqeveritare-2027-a-do-te-filloje-me-kembe-te-mbare/",
+      "mbulimi": 6,
+      "rubrika": "Politikë"
     }
   ]
 }
