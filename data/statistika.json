@@ -1,55 +1,55 @@
 {
-  "perditesuar": "2026-12-19T19:09:06Z",
-  "gjithsej_lajme": 24197,
-  "gjithsej_artikuj": 34517,
+  "perditesuar": "2026-12-19T23:54:44Z",
+  "gjithsej_lajme": 24434,
+  "gjithsej_artikuj": 34854,
   "nga": "2026-10-07",
-  "deri": "2026-12-18",
+  "deri": "2026-12-19",
   "media": [
     {
       "emri": "BalkanWeb",
-      "artikuj": 9571,
-      "e_para": 1708,
-      "gara": 3468,
+      "artikuj": 9668,
+      "e_para": 1724,
+      "gara": 3503,
       "vonesa_mesatare_min": 163,
       "perqindja_e_para": 49
     },
     {
       "emri": "Euronews Albania",
-      "artikuj": 7639,
-      "e_para": 1414,
-      "gara": 3633,
-      "vonesa_mesatare_min": 167,
+      "artikuj": 7717,
+      "e_para": 1431,
+      "gara": 3673,
+      "vonesa_mesatare_min": 166,
       "perqindja_e_para": 39
     },
     {
       "emri": "ABC News",
-      "artikuj": 6135,
-      "e_para": 706,
-      "gara": 2476,
+      "artikuj": 6195,
+      "e_para": 719,
+      "gara": 2506,
       "vonesa_mesatare_min": 191,
       "perqindja_e_para": 29
     },
     {
       "emri": "Vizion Plus",
-      "artikuj": 5652,
-      "e_para": 653,
-      "gara": 2869,
+      "artikuj": 5712,
+      "e_para": 659,
+      "gara": 2903,
       "vonesa_mesatare_min": 141,
       "perqindja_e_para": 23
     },
     {
       "emri": "RTSH",
-      "artikuj": 5510,
-      "e_para": 856,
-      "gara": 2490,
-      "vonesa_mesatare_min": 165,
+      "artikuj": 5572,
+      "e_para": 861,
+      "gara": 2504,
+      "vonesa_mesatare_min": 164,
       "perqindja_e_para": 34
     },
     {
       "emri": "Kosova.info",
-      "artikuj": 4298,
-      "e_para": 445,
-      "gara": 904,
+      "artikuj": 4324,
+      "e_para": 449,
+      "gara": 912,
       "vonesa_mesatare_min": 232,
       "perqindja_e_para": 49
     },
@@ -63,7 +63,7 @@
     },
     {
       "emri": "Reporter.al",
-      "artikuj": 321,
+      "artikuj": 322,
       "e_para": 66,
       "gara": 188,
       "vonesa_mesatare_min": 257,
@@ -191,16 +191,16 @@
     }
   ],
   "rubrikat": {
-    "Politikë": 7120,
-    "Kronikë": 4303,
-    "Sport": 4050,
-    "Botë": 3366,
-    "Ekonomi": 2657,
-    "Kulturë": 772,
-    "Shëndetësi": 726,
-    "Rozë": 586,
-    "Teknologji": 527,
-    "Horoskop": 90
+    "Politikë": 7173,
+    "Kronikë": 4341,
+    "Sport": 4096,
+    "Botë": 3407,
+    "Ekonomi": 2677,
+    "Kulturë": 794,
+    "Shëndetësi": 731,
+    "Rozë": 590,
+    "Teknologji": 534,
+    "Horoskop": 91
   },
   "ditet": {
     "2026-10-07": 5,
@@ -274,33 +274,34 @@
     "2026-12-15": 371,
     "2026-12-16": 381,
     "2026-12-17": 331,
-    "2026-12-18": 297
+    "2026-12-18": 297,
+    "2026-12-19": 237
   },
   "oret": {
-    "0": 96,
+    "0": 99,
     "1": 40,
     "2": 28,
     "3": 23,
     "4": 15,
     "5": 18,
-    "6": 105,
-    "7": 875,
-    "8": 1384,
-    "9": 1731,
-    "10": 1658,
-    "11": 1642,
-    "12": 1799,
-    "13": 1616,
-    "14": 1522,
-    "15": 1483,
-    "16": 1391,
-    "17": 1517,
-    "18": 1439,
-    "19": 1252,
-    "20": 1442,
-    "21": 1292,
-    "22": 1078,
-    "23": 391
+    "6": 107,
+    "7": 885,
+    "8": 1403,
+    "9": 1757,
+    "10": 1678,
+    "11": 1656,
+    "12": 1819,
+    "13": 1629,
+    "14": 1534,
+    "15": 1493,
+    "16": 1409,
+    "17": 1530,
+    "18": 1446,
+    "19": 1260,
+    "20": 1460,
+    "21": 1298,
+    "22": 1090,
+    "23": 397
   },
   "ngjarjet_kryesore": [
     {
@@ -311,36 +312,6 @@
       "ora": "00:13",
       "url": "http://botasot.info/aktuale-lajme/2559284/serbia-nis-tri-dite-zie-pas-shperthimit-ne-fabriken-e-eksploziveve-11-te-vdekur-mbi-1-700-te-plagosur/",
       "mbulimi": 7,
-      "rubrika": "Kronikë"
-    },
-    {
-      "id": "2026-12-12-al-03",
-      "titulli": "“Mos pranoni thirrjen …”, AKSK apel qytetarëve: Kujdes nga mashtruesit telefonikë, prezantohen si punonjës bankash",
-      "data": "2026-12-12",
-      "burimi": "Vizion Plus",
-      "ora": "19:13",
-      "url": "https://www.vizionplus.tv/mos-pranoni-thirrjen-aksk-apel-qytetareve-kujdes-nga-mashtruesit-telefonike-prezantohen-si-punonjes-bankash/",
-      "mbulimi": 6,
-      "rubrika": "Ekonomi"
-    },
-    {
-      "id": "2026-12-12-al-02",
-      "titulli": "Shpërthimi në Bariç, BE solidarizohet me Serbinë, Von der Leyen dhe Marta Kos ofrojnë ndihmë",
-      "data": "2026-12-12",
-      "burimi": "RTSH",
-      "ora": "11:39",
-      "url": "https://rtsh.al/shperthimi-ne-baric-be-solidarizohet-me-serbine-von-der-leyen-dhe-marta-kos-ofrojne-ndihme/",
-      "mbulimi": 6,
-      "rubrika": "Politikë"
-    },
-    {
-      "id": "2026-12-12-al-01",
-      "titulli": "VIDEO/ Shpërthime të fuqishme në një fabrikë municionesh në Serbi, plagosen qindra persona, evakuohet mijëra persona në Beograd",
-      "data": "2026-12-12",
-      "burimi": "BalkanWeb",
-      "ora": "07:24",
-      "url": "https://www.balkanweb.com/video-shperthime-te-fuqishme-ne-nje-fabrike-municionesh-ne-serbi-plagosen-qindra-persona-evakuohet-mijera-persona-ne-beograd/",
-      "mbulimi": 6,
       "rubrika": "Kronikë"
     },
     {
@@ -402,6 +373,36 @@
       "url": "https://euronews.al/gjkko-shpall-te-pafajshem-ish-kryetarin-e-bashkise-se-divjakes-fredi-kokoneshi/",
       "mbulimi": 6,
       "rubrika": "Kronikë"
+    },
+    {
+      "id": "2026-12-17-al-01",
+      "titulli": "Përplasje në Kuvendin e Kosovës, Ramush Haradinaj qëllon me shuplakë deputetin e LVV (VIDEO)",
+      "data": "2026-12-17",
+      "burimi": "Euronews Albania",
+      "ora": "11:00",
+      "url": "https://euronews.al/sherr-ne-kuvendin-e-kosoves-ramush-haradinaj-qellon-me-shuplake-deputetin-e-lvv-video/",
+      "mbulimi": 6,
+      "rubrika": "Politikë"
+    },
+    {
+      "id": "2026-12-18-al-01",
+      "titulli": "Me 9 vota pro dhe 2 kundër, “Ligjet” miratojnë ndryshimet në Kodin Zgjedhor të propozuara nga socialistët",
+      "data": "2026-12-18",
+      "burimi": "BalkanWeb",
+      "ora": "13:50",
+      "url": "https://www.balkanweb.com/me-9-vota-pro-dhe-2-kunder-ligjet-miratojne-ndryshimet-ne-kodin-zgjedhor-te-propozuara-nga-socialistet/",
+      "mbulimi": 6,
+      "rubrika": "Politikë"
+    },
+    {
+      "id": "2026-12-19-al-01",
+      "titulli": "Sulmohen nga dronët 2 anije tregtare në Detin e Zi, Rumania ngre në ajër 6 avionë luftarakë",
+      "data": "2026-12-19",
+      "burimi": "Euronews Albania",
+      "ora": "09:57",
+      "url": "https://euronews.al/sulmohen-nga-dronet-2-anije-tregtare-ne-detin-e-zi-rumania-ngre-ne-ajer-6-avione-luftarake/",
+      "mbulimi": 6,
+      "rubrika": "Botë"
     }
   ]
 }
