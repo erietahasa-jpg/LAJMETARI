@@ -1,56 +1,56 @@
 {
-  "perditesuar": "2026-12-18T22:06:31Z",
-  "gjithsej_lajme": 23900,
-  "gjithsej_artikuj": 34068,
+  "perditesuar": "2026-12-19T05:22:51Z",
+  "gjithsej_lajme": 24197,
+  "gjithsej_artikuj": 34517,
   "nga": "2026-10-07",
-  "deri": "2026-12-17",
+  "deri": "2026-12-18",
   "media": [
     {
       "emri": "BalkanWeb",
-      "artikuj": 9444,
-      "e_para": 1683,
-      "gara": 3414,
+      "artikuj": 9571,
+      "e_para": 1708,
+      "gara": 3468,
       "vonesa_mesatare_min": 163,
       "perqindja_e_para": 49
     },
     {
       "emri": "Euronews Albania",
-      "artikuj": 7539,
-      "e_para": 1392,
-      "gara": 3573,
+      "artikuj": 7639,
+      "e_para": 1414,
+      "gara": 3633,
       "vonesa_mesatare_min": 167,
       "perqindja_e_para": 39
     },
     {
       "emri": "ABC News",
-      "artikuj": 6060,
-      "e_para": 691,
-      "gara": 2432,
+      "artikuj": 6135,
+      "e_para": 706,
+      "gara": 2476,
       "vonesa_mesatare_min": 191,
-      "perqindja_e_para": 28
+      "perqindja_e_para": 29
     },
     {
       "emri": "Vizion Plus",
-      "artikuj": 5572,
-      "e_para": 643,
-      "gara": 2825,
+      "artikuj": 5652,
+      "e_para": 653,
+      "gara": 2869,
       "vonesa_mesatare_min": 141,
       "perqindja_e_para": 23
     },
     {
       "emri": "RTSH",
-      "artikuj": 5434,
-      "e_para": 846,
-      "gara": 2462,
-      "vonesa_mesatare_min": 164,
+      "artikuj": 5510,
+      "e_para": 856,
+      "gara": 2490,
+      "vonesa_mesatare_min": 165,
       "perqindja_e_para": 34
     },
     {
       "emri": "Kosova.info",
-      "artikuj": 4256,
-      "e_para": 440,
-      "gara": 898,
-      "vonesa_mesatare_min": 231,
+      "artikuj": 4298,
+      "e_para": 445,
+      "gara": 904,
+      "vonesa_mesatare_min": 232,
       "perqindja_e_para": 49
     },
     {
@@ -63,10 +63,10 @@
     },
     {
       "emri": "Reporter.al",
-      "artikuj": 315,
-      "e_para": 65,
-      "gara": 184,
-      "vonesa_mesatare_min": 260,
+      "artikuj": 321,
+      "e_para": 66,
+      "gara": 188,
+      "vonesa_mesatare_min": 257,
       "perqindja_e_para": 35
     },
     {
@@ -191,16 +191,16 @@
     }
   ],
   "rubrikat": {
-    "Politikë": 7035,
-    "Kronikë": 4246,
-    "Sport": 4012,
-    "Botë": 3326,
-    "Ekonomi": 2616,
-    "Kulturë": 754,
-    "Shëndetësi": 722,
-    "Rozë": 580,
-    "Teknologji": 520,
-    "Horoskop": 89
+    "Politikë": 7120,
+    "Kronikë": 4303,
+    "Sport": 4050,
+    "Botë": 3366,
+    "Ekonomi": 2657,
+    "Kulturë": 772,
+    "Shëndetësi": 726,
+    "Rozë": 586,
+    "Teknologji": 527,
+    "Horoskop": 90
   },
   "ditet": {
     "2026-10-07": 5,
@@ -273,33 +273,34 @@
     "2026-12-14": 281,
     "2026-12-15": 371,
     "2026-12-16": 381,
-    "2026-12-17": 331
+    "2026-12-17": 331,
+    "2026-12-18": 297
   },
   "oret": {
-    "0": 91,
+    "0": 96,
     "1": 40,
     "2": 28,
     "3": 23,
     "4": 15,
     "5": 18,
-    "6": 104,
-    "7": 860,
-    "8": 1367,
-    "9": 1713,
-    "10": 1632,
-    "11": 1625,
-    "12": 1778,
-    "13": 1598,
-    "14": 1505,
-    "15": 1466,
-    "16": 1367,
-    "17": 1495,
-    "18": 1421,
-    "19": 1237,
-    "20": 1423,
-    "21": 1277,
-    "22": 1069,
-    "23": 388
+    "6": 105,
+    "7": 875,
+    "8": 1384,
+    "9": 1731,
+    "10": 1658,
+    "11": 1642,
+    "12": 1799,
+    "13": 1616,
+    "14": 1522,
+    "15": 1483,
+    "16": 1391,
+    "17": 1517,
+    "18": 1439,
+    "19": 1252,
+    "20": 1442,
+    "21": 1292,
+    "22": 1078,
+    "23": 391
   },
   "ngjarjet_kryesore": [
     {
@@ -311,16 +312,6 @@
       "url": "http://botasot.info/aktuale-lajme/2559284/serbia-nis-tri-dite-zie-pas-shperthimit-ne-fabriken-e-eksploziveve-11-te-vdekur-mbi-1-700-te-plagosur/",
       "mbulimi": 7,
       "rubrika": "Kronikë"
-    },
-    {
-      "id": "2026-12-11-ks-01",
-      "titulli": "Përfundon epoka Netanyahu: Gadi Eisenkot kryeministër i ri i Izraelit",
-      "data": "2026-12-11",
-      "burimi": "Bota Sot",
-      "ora": "00:03",
-      "url": "http://botasot.info/bota/2558791/perfundon-epoka-netanyahu-gadi-eisenkot-kryeminister-i-ri-i-izraelit/",
-      "mbulimi": 6,
-      "rubrika": "Botë"
     },
     {
       "id": "2026-12-12-al-03",
@@ -401,6 +392,16 @@
       "url": "https://www.balkanweb.com/shqiperia-mbyll-dy-kapituj-te-tjere-te-negociatave-me-be-ne-rama-ne-bruksel-ne-konferencen-e-11-te-nderqeveritare-2027-a-do-te-filloje-me-kembe-te-mbare/",
       "mbulimi": 6,
       "rubrika": "Politikë"
+    },
+    {
+      "id": "2026-12-16-al-01",
+      "titulli": "GJKKO shpall të pafajshëm ish-kryetarin e bashkisë së Divjakës Fredi Kokoneshi",
+      "data": "2026-12-16",
+      "burimi": "Euronews Albania",
+      "ora": "09:58",
+      "url": "https://euronews.al/gjkko-shpall-te-pafajshem-ish-kryetarin-e-bashkise-se-divjakes-fredi-kokoneshi/",
+      "mbulimi": 6,
+      "rubrika": "Kronikë"
     }
   ]
 }
