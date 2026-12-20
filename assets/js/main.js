@@ -196,13 +196,15 @@ async function nis() {
     ruaj("tema", eRe);
   });
 
-  const [lajmet, meta, horoskopi, lojera, sot] = await Promise.all([
+  const [lajmet, meta, horoskopi, lojeraFikse, sot, kuiziAI] = await Promise.all([
     merrJson("data/lajme.json"),
     merrJson("data/meta.json"),
     merrJson("data/horoskopi.json"),
     merrJson("data/lojera.json"),
     merrJson("data/sot.json"),
+    merrJson("data/kuizi_ai.json"),        // Kuizi i lajmeve (AI); mund të mungojë
   ]);
+  const lojera = lojeraFikse ? { ...lojeraFikse, kuiziAI } : null;
 
   if (!lajmet) {
     el.pamja.replaceChildren(elem("p", {

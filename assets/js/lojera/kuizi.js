@@ -5,28 +5,31 @@
  * shpjegim kur ka). Në fund shfaqet rezultati, që ruhet për atë ditë.
  */
 
-import { elem, rastesi, zgjidh, perziej, lexo, ruaj } from "../utils.js";
+import { elem, rastesi, zgjidh, perziej, lexo, ruaj, linkISigurt } from "../utils.js";
 
 /**
  * Pyetjet e ditës, me opsionet e përziera. Meqë përzierja varet nga data,
  * edhe rendi i opsioneve është i njëjtë për të gjithë lexuesit.
+ * "celesi" ndan kuizet nga njëri-tjetri ("kuizi" = AL·KS, "kuizi-lajmeve" = AI).
  */
-export function pyetjetEDites(data, konfig) {
-  const rng = rastesi(`${data}|kuizi`);
+export function pyetjetEDites(data, konfig, celesi = "kuizi") {
+  const rng = rastesi(`${data}|${celesi}`);
   return zgjidh(konfig.lista, konfig.ne_dite, rng).map((p) => {
     const opsionet = perziej(p.opsionet.map((teksti, i) => ({ teksti, sakte: i === p.sakte })), rng);
     return { ...p, opsionet };
   });
 }
 
-export function montoKuizin(kontejneri, { data, konfig }) {
-  const pyetjet = pyetjetEDites(data, konfig);
-  const celesi = `kuizi:${data}`;
+export function montoKuizin(kontejneri, { data, konfig, emri = "kuizi", shenim }) {
+  const pyetjet = pyetjetEDites(data, konfig, emri);
+  const celesi = `${emri}:${data}`;
   // pergjigjet[i] = indeksi i opsionit që zgjodhi lexuesi për pyetjen i
   const pergjigjet = lexo(celesi, []);
 
   const progresi = elem("div", { klasa: "kuizi__progresi", atribute: { "aria-hidden": "true" } });
   const zona = elem("div", { klasa: "kuizi__zona", atribute: { "aria-live": "polite" } });
+  // Shënimi i AI-së (vetëm te kuizi i lajmeve)
+  if (shenim) kontejneri.append(elem("p", { klasa: "kuizi__shenim-ai", teksti: shenim }));
   kontejneri.append(progresi, zona);
 
   // Pikat e progresit: një për çdo pyetje
@@ -82,6 +85,17 @@ export function montoKuizin(kontejneri, { data, konfig }) {
     tjetra.addEventListener("click", vizato);
     zona.append(elem("p", { klasa: `kuizi__reagimi ${iSakte ? "sakte" : "gabim"}`, teksti: iSakte ? "Saktë!" : "Jo, e sakta është e theksuara." }));
     if (p.shpjegim) zona.append(elem("p", { klasa: "kuizi__shpjegimi", teksti: p.shpjegim }));
+    // Pyetjet e AI-së kanë linkun e lajmit (marrë nga të dhënat tona, jo nga AI)
+    const url = p.lajmi && linkISigurt(p.lajmi.url);
+    if (url) {
+      zona.append(elem("p", {
+        klasa: "kuizi__burimi",
+        femijet: [elem("a", {
+          teksti: `Lexo lajmin te ${p.lajmi.burimi || "burimi"} ↗`,
+          atribute: { href: url, target: "_blank", rel: "noopener noreferrer" },
+        })],
+      }));
+    }
     zona.append(tjetra);
     tjetra.focus();
   }
@@ -102,6 +116,6 @@ export function montoKuizin(kontejneri, { data, konfig }) {
   return () => {};
 }
 
-export function eshteZgjidhurKuizi(data, konfig) {
-  return lexo(`kuizi:${data}`, []).length >= konfig.ne_dite;
+export function eshteZgjidhurKuizi(data, konfig, emri = "kuizi") {
+  return lexo(`${emri}:${data}`, []).length >= konfig.ne_dite;
 }

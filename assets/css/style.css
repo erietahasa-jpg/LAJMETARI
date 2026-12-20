@@ -401,6 +401,13 @@ body.e-brendshme .shiriti { display: none; }
 .loje-karta--fjalekerkim { --nga: #1f4aa8; --deri: #0b1f4d; }
 .loje-karta--gjeegjeza   { --nga: #6a44c2; --deri: #2b1660; }
 .loje-karta--kuizi       { --nga: #b8901c; --deri: #6b4e05; }
+.loje-karta--kuizi-lajmeve { --nga: #0f7a6c; --deri: #06332d; }
+/* Etiketa "✦ AI": përmbajtja e krijuar nga AI shënohet gjithmonë qartë */
+.loje-karta__etiketa {
+  align-self: flex-start; padding: 2px 9px; border-radius: 999px; margin-bottom: 2px;
+  font-size: .72rem; font-weight: 800; letter-spacing: .06em;
+  background: #fff; color: var(--deri);
+}
 /* Ikona e madhe, gjysmë e dukshme, në qoshe: e bën kartën si kopertinë */
 .loje-karta__ikona {
   position: absolute; right: -6px; bottom: -34px; z-index: -1;
@@ -531,6 +538,12 @@ body.e-brendshme .shiriti { display: none; }
 .kuizi__reagimi.sakte { color: var(--jeshile); }
 .kuizi__reagimi.gabim { color: var(--kuqe); }
 .kuizi__shpjegimi { margin: 0 auto 14px; max-width: 50ch; color: var(--boja-2); }
+.kuizi__burimi { margin: -6px 0 14px; font-size: .88rem; }
+.kuizi__burimi a { color: var(--blu); font-weight: 600; }
+.kuizi__shenim-ai {
+  margin: 0 auto 16px; max-width: 60ch; padding: 8px 14px; border-radius: 12px; text-align: center;
+  font-size: .85rem; color: var(--boja-2); background: var(--letra-3);
+}
 .kuizi__rezultati { margin: 6px 0 0; font: 900 4.5rem/1 var(--shkronja-tituj); color: var(--ari); }
 .kuizi__vleresimi { margin: 6px 0 0; font: 700 1.2rem var(--shkronja-tituj); }
 
