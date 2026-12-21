@@ -1,56 +1,56 @@
 {
-  "perditesuar": "2026-12-20T19:22:58Z",
-  "gjithsej_lajme": 24434,
-  "gjithsej_artikuj": 34854,
+  "perditesuar": "2026-12-21T00:27:43Z",
+  "gjithsej_lajme": 24661,
+  "gjithsej_artikuj": 35184,
   "nga": "2026-10-07",
-  "deri": "2026-12-19",
+  "deri": "2026-12-20",
   "media": [
     {
       "emri": "BalkanWeb",
-      "artikuj": 9668,
-      "e_para": 1724,
-      "gara": 3503,
+      "artikuj": 9741,
+      "e_para": 1744,
+      "gara": 3539,
       "vonesa_mesatare_min": 163,
       "perqindja_e_para": 49
     },
     {
       "emri": "Euronews Albania",
-      "artikuj": 7717,
-      "e_para": 1431,
-      "gara": 3673,
+      "artikuj": 7772,
+      "e_para": 1437,
+      "gara": 3705,
       "vonesa_mesatare_min": 166,
       "perqindja_e_para": 39
     },
     {
       "emri": "ABC News",
-      "artikuj": 6195,
-      "e_para": 719,
-      "gara": 2506,
+      "artikuj": 6240,
+      "e_para": 727,
+      "gara": 2529,
       "vonesa_mesatare_min": 191,
       "perqindja_e_para": 29
     },
     {
       "emri": "Vizion Plus",
-      "artikuj": 5712,
-      "e_para": 659,
-      "gara": 2903,
-      "vonesa_mesatare_min": 141,
+      "artikuj": 5777,
+      "e_para": 668,
+      "gara": 2939,
+      "vonesa_mesatare_min": 140,
       "perqindja_e_para": 23
     },
     {
       "emri": "RTSH",
-      "artikuj": 5572,
-      "e_para": 861,
-      "gara": 2504,
-      "vonesa_mesatare_min": 164,
+      "artikuj": 5641,
+      "e_para": 867,
+      "gara": 2525,
+      "vonesa_mesatare_min": 165,
       "perqindja_e_para": 34
     },
     {
       "emri": "Kosova.info",
-      "artikuj": 4324,
-      "e_para": 449,
-      "gara": 912,
-      "vonesa_mesatare_min": 232,
+      "artikuj": 4375,
+      "e_para": 453,
+      "gara": 920,
+      "vonesa_mesatare_min": 231,
       "perqindja_e_para": 49
     },
     {
@@ -63,9 +63,9 @@
     },
     {
       "emri": "Reporter.al",
-      "artikuj": 322,
-      "e_para": 66,
-      "gara": 188,
+      "artikuj": 324,
+      "e_para": 67,
+      "gara": 189,
       "vonesa_mesatare_min": 257,
       "perqindja_e_para": 35
     },
@@ -191,16 +191,16 @@
     }
   ],
   "rubrikat": {
-    "Politikë": 7173,
-    "Kronikë": 4341,
-    "Sport": 4096,
-    "Botë": 3407,
-    "Ekonomi": 2677,
-    "Kulturë": 794,
-    "Shëndetësi": 731,
-    "Rozë": 590,
-    "Teknologji": 534,
-    "Horoskop": 91
+    "Politikë": 7213,
+    "Kronikë": 4392,
+    "Sport": 4141,
+    "Botë": 3441,
+    "Ekonomi": 2700,
+    "Kulturë": 806,
+    "Shëndetësi": 740,
+    "Rozë": 598,
+    "Teknologji": 538,
+    "Horoskop": 92
   },
   "ditet": {
     "2026-10-07": 5,
@@ -275,45 +275,36 @@
     "2026-12-16": 381,
     "2026-12-17": 331,
     "2026-12-18": 297,
-    "2026-12-19": 237
+    "2026-12-19": 237,
+    "2026-12-20": 227
   },
   "oret": {
-    "0": 99,
+    "0": 102,
     "1": 40,
     "2": 28,
-    "3": 23,
-    "4": 15,
+    "3": 24,
+    "4": 16,
     "5": 18,
-    "6": 107,
-    "7": 885,
-    "8": 1403,
-    "9": 1757,
-    "10": 1678,
-    "11": 1656,
-    "12": 1819,
-    "13": 1629,
-    "14": 1534,
-    "15": 1493,
-    "16": 1409,
-    "17": 1530,
-    "18": 1446,
-    "19": 1260,
-    "20": 1460,
-    "21": 1298,
-    "22": 1090,
-    "23": 397
+    "6": 108,
+    "7": 894,
+    "8": 1415,
+    "9": 1776,
+    "10": 1689,
+    "11": 1665,
+    "12": 1836,
+    "13": 1637,
+    "14": 1551,
+    "15": 1513,
+    "16": 1422,
+    "17": 1546,
+    "18": 1452,
+    "19": 1275,
+    "20": 1475,
+    "21": 1321,
+    "22": 1097,
+    "23": 401
   },
   "ngjarjet_kryesore": [
-    {
-      "id": "2026-12-13-ks-01",
-      "titulli": "Serbia nis tri ditë zie pas shpërthimit në fabrikën e eksplozivëve: 11 të vdekur, mbi 1.700 të plagosur",
-      "data": "2026-12-13",
-      "burimi": "Bota Sot",
-      "ora": "00:13",
-      "url": "http://botasot.info/aktuale-lajme/2559284/serbia-nis-tri-dite-zie-pas-shperthimit-ne-fabriken-e-eksploziveve-11-te-vdekur-mbi-1-700-te-plagosur/",
-      "mbulimi": 7,
-      "rubrika": "Kronikë"
-    },
     {
       "id": "2026-12-14-ks-01",
       "titulli": "Shiroka Pula në vizitë dyditore në Shqipëri, në agjendë takime me krerët e shtetit",
@@ -403,6 +394,16 @@
       "url": "https://euronews.al/sulmohen-nga-dronet-2-anije-tregtare-ne-detin-e-zi-rumania-ngre-ne-ajer-6-avione-luftarake/",
       "mbulimi": 6,
       "rubrika": "Botë"
+    },
+    {
+      "id": "2026-12-14-al-08",
+      "titulli": "AMP arreston studentin e Akademisë së Sigurisë për dhunë, ndalohet edhe polici pas aksidentit tragjik në Tiranë",
+      "data": "2026-12-14",
+      "burimi": "BalkanWeb",
+      "ora": "12:04",
+      "url": "https://www.balkanweb.com/amp-arreston-studentin-e-akademise-se-sigurise-per-dhune-ndalohet-edhe-polici-pas-aksidentit-tragjik-ne-tirane/",
+      "mbulimi": 5,
+      "rubrika": "Kronikë"
     }
   ]
 }
