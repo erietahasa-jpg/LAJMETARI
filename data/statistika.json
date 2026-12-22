@@ -1,56 +1,56 @@
 {
-  "perditesuar": "2026-12-21T21:08:18Z",
-  "gjithsej_lajme": 24661,
-  "gjithsej_artikuj": 35184,
+  "perditesuar": "2026-12-22T02:43:12Z",
+  "gjithsej_lajme": 25038,
+  "gjithsej_artikuj": 35700,
   "nga": "2026-10-07",
-  "deri": "2026-12-20",
+  "deri": "2026-12-21",
   "media": [
     {
       "emri": "BalkanWeb",
-      "artikuj": 9741,
-      "e_para": 1744,
-      "gara": 3539,
+      "artikuj": 9879,
+      "e_para": 1764,
+      "gara": 3581,
       "vonesa_mesatare_min": 163,
       "perqindja_e_para": 49
     },
     {
       "emri": "Euronews Albania",
-      "artikuj": 7772,
-      "e_para": 1437,
-      "gara": 3705,
-      "vonesa_mesatare_min": 166,
+      "artikuj": 7910,
+      "e_para": 1459,
+      "gara": 3761,
+      "vonesa_mesatare_min": 167,
       "perqindja_e_para": 39
     },
     {
       "emri": "ABC News",
-      "artikuj": 6240,
-      "e_para": 727,
-      "gara": 2529,
+      "artikuj": 6340,
+      "e_para": 738,
+      "gara": 2565,
       "vonesa_mesatare_min": 191,
       "perqindja_e_para": 29
     },
     {
       "emri": "Vizion Plus",
-      "artikuj": 5777,
-      "e_para": 668,
-      "gara": 2939,
+      "artikuj": 5859,
+      "e_para": 680,
+      "gara": 2983,
       "vonesa_mesatare_min": 140,
       "perqindja_e_para": 23
     },
     {
       "emri": "RTSH",
-      "artikuj": 5641,
-      "e_para": 867,
-      "gara": 2525,
-      "vonesa_mesatare_min": 165,
+      "artikuj": 5722,
+      "e_para": 883,
+      "gara": 2560,
+      "vonesa_mesatare_min": 164,
       "perqindja_e_para": 34
     },
     {
       "emri": "Kosova.info",
-      "artikuj": 4375,
-      "e_para": 453,
-      "gara": 920,
-      "vonesa_mesatare_min": 231,
+      "artikuj": 4429,
+      "e_para": 460,
+      "gara": 932,
+      "vonesa_mesatare_min": 232,
       "perqindja_e_para": 49
     },
     {
@@ -63,11 +63,11 @@
     },
     {
       "emri": "Reporter.al",
-      "artikuj": 324,
-      "e_para": 67,
-      "gara": 189,
+      "artikuj": 330,
+      "e_para": 69,
+      "gara": 193,
       "vonesa_mesatare_min": 257,
-      "perqindja_e_para": 35
+      "perqindja_e_para": 36
     },
     {
       "emri": "Top Channel",
@@ -191,16 +191,16 @@
     }
   ],
   "rubrikat": {
-    "Politikë": 7213,
-    "Kronikë": 4392,
-    "Sport": 4141,
-    "Botë": 3441,
-    "Ekonomi": 2700,
-    "Kulturë": 806,
-    "Shëndetësi": 740,
-    "Rozë": 598,
-    "Teknologji": 538,
-    "Horoskop": 92
+    "Politikë": 7314,
+    "Kronikë": 4458,
+    "Sport": 4200,
+    "Botë": 3490,
+    "Ekonomi": 2738,
+    "Kulturë": 825,
+    "Shëndetësi": 753,
+    "Rozë": 614,
+    "Teknologji": 553,
+    "Horoskop": 93
   },
   "ditet": {
     "2026-10-07": 5,
@@ -276,53 +276,44 @@
     "2026-12-17": 331,
     "2026-12-18": 297,
     "2026-12-19": 237,
-    "2026-12-20": 227
+    "2026-12-20": 227,
+    "2026-12-21": 377
   },
   "oret": {
-    "0": 102,
-    "1": 40,
+    "0": 104,
+    "1": 41,
     "2": 28,
     "3": 24,
     "4": 16,
     "5": 18,
     "6": 108,
-    "7": 894,
-    "8": 1415,
-    "9": 1776,
-    "10": 1689,
-    "11": 1665,
-    "12": 1836,
-    "13": 1637,
-    "14": 1551,
-    "15": 1513,
-    "16": 1422,
-    "17": 1546,
-    "18": 1452,
-    "19": 1275,
-    "20": 1475,
-    "21": 1321,
-    "22": 1097,
-    "23": 401
+    "7": 911,
+    "8": 1440,
+    "9": 1812,
+    "10": 1713,
+    "11": 1698,
+    "12": 1872,
+    "13": 1660,
+    "14": 1576,
+    "15": 1531,
+    "16": 1443,
+    "17": 1565,
+    "18": 1475,
+    "19": 1290,
+    "20": 1498,
+    "21": 1339,
+    "22": 1113,
+    "23": 403
   },
   "ngjarjet_kryesore": [
     {
-      "id": "2026-12-14-ks-01",
-      "titulli": "Shiroka Pula në vizitë dyditore në Shqipëri, në agjendë takime me krerët e shtetit",
-      "data": "2026-12-14",
-      "burimi": "Kosova.info",
-      "ora": "08:52",
-      "url": "https://kosova.info/shiroka-pula-ne-vizite-dyditore-ne-shqiperi-ne-agjende-takime-me-kreret-e-shtetit/",
-      "mbulimi": 6,
-      "rubrika": "Politikë"
-    },
-    {
-      "id": "2026-12-14-al-01",
-      "titulli": "Vrasje, drogë dhe pastrim parash/ Operacioni i SPAK, zbardhen 20 ngjarje kriminale, lëshohen 44 masa sigurie",
-      "data": "2026-12-14",
-      "burimi": "BalkanWeb",
-      "ora": "08:14",
-      "url": "https://www.balkanweb.com/vrasje-droge-dhe-pastrim-parash-operacioni-i-spak-zbardhen-20-ngjarje-kriminale-leshohen-44-masa-sigurie/",
-      "mbulimi": 6,
+      "id": "2026-12-21-al-01",
+      "titulli": "Arrestohet ish-kryeministri serb Miloš Vučević, zbardhet akuza",
+      "data": "2026-12-21",
+      "burimi": "Euronews Albania",
+      "ora": "09:05",
+      "url": "https://euronews.al/arrestohet-ish-kryeministri-serb-milos-vucevic-zbardhet-akuza/",
+      "mbulimi": 7,
       "rubrika": "Kronikë"
     },
     {
@@ -396,14 +387,24 @@
       "rubrika": "Botë"
     },
     {
-      "id": "2026-12-14-al-08",
-      "titulli": "AMP arreston studentin e Akademisë së Sigurisë për dhunë, ndalohet edhe polici pas aksidentit tragjik në Tiranë",
-      "data": "2026-12-14",
-      "burimi": "BalkanWeb",
-      "ora": "12:04",
-      "url": "https://www.balkanweb.com/amp-arreston-studentin-e-akademise-se-sigurise-per-dhune-ndalohet-edhe-polici-pas-aksidentit-tragjik-ne-tirane/",
-      "mbulimi": 5,
+      "id": "2026-12-21-al-03",
+      "titulli": "Vrasje brenda Gjykatës Themelore në Malishevë, detajet e para (FOTO)",
+      "data": "2026-12-21",
+      "burimi": "Euronews Albania",
+      "ora": "10:38",
+      "url": "https://euronews.al/vrasje-brenda-gjykates-themelore-ne-gjakove/",
+      "mbulimi": 6,
       "rubrika": "Kronikë"
+    },
+    {
+      "id": "2026-12-21-al-02",
+      "titulli": "Çfarë pritet të ndodhë me Veliajn? PS propozon ndryshimin e skemës, si mund të zgjidhet drejtuesi i ri i Bashkisë së Tiranës",
+      "data": "2026-12-21",
+      "burimi": "Vizion Plus",
+      "ora": "10:33",
+      "url": "https://www.vizionplus.tv/cfare-pritet-te-ndodhe-me-veliajn-ps-propozon-ndryshimin-e-skemes-si-mund-te-zgjidhet-drejtuesi-i-ri-i-bashkise-se-tiranes/",
+      "mbulimi": 6,
+      "rubrika": "Politikë"
     }
   ]
 }
