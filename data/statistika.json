@@ -1,56 +1,56 @@
 {
-  "perditesuar": "2026-12-22T19:25:08Z",
-  "gjithsej_lajme": 25038,
-  "gjithsej_artikuj": 35700,
+  "perditesuar": "2026-12-23T01:27:23Z",
+  "gjithsej_lajme": 25335,
+  "gjithsej_artikuj": 36111,
   "nga": "2026-10-07",
-  "deri": "2026-12-21",
+  "deri": "2026-12-22",
   "media": [
     {
       "emri": "BalkanWeb",
-      "artikuj": 9879,
-      "e_para": 1764,
-      "gara": 3581,
+      "artikuj": 9961,
+      "e_para": 1778,
+      "gara": 3611,
       "vonesa_mesatare_min": 163,
       "perqindja_e_para": 49
     },
     {
       "emri": "Euronews Albania",
-      "artikuj": 7910,
-      "e_para": 1459,
-      "gara": 3761,
+      "artikuj": 8015,
+      "e_para": 1478,
+      "gara": 3805,
       "vonesa_mesatare_min": 167,
       "perqindja_e_para": 39
     },
     {
       "emri": "ABC News",
-      "artikuj": 6340,
-      "e_para": 738,
-      "gara": 2565,
+      "artikuj": 6403,
+      "e_para": 743,
+      "gara": 2588,
       "vonesa_mesatare_min": 191,
       "perqindja_e_para": 29
     },
     {
       "emri": "Vizion Plus",
-      "artikuj": 5859,
-      "e_para": 680,
-      "gara": 2983,
+      "artikuj": 5960,
+      "e_para": 694,
+      "gara": 3027,
       "vonesa_mesatare_min": 140,
       "perqindja_e_para": 23
     },
     {
       "emri": "RTSH",
-      "artikuj": 5722,
-      "e_para": 883,
-      "gara": 2560,
+      "artikuj": 5801,
+      "e_para": 898,
+      "gara": 2594,
       "vonesa_mesatare_min": 164,
-      "perqindja_e_para": 34
+      "perqindja_e_para": 35
     },
     {
       "emri": "Kosova.info",
-      "artikuj": 4429,
-      "e_para": 460,
-      "gara": 932,
-      "vonesa_mesatare_min": 232,
+      "artikuj": 4450,
+      "e_para": 462,
+      "gara": 939,
+      "vonesa_mesatare_min": 231,
       "perqindja_e_para": 49
     },
     {
@@ -63,10 +63,10 @@
     },
     {
       "emri": "Reporter.al",
-      "artikuj": 330,
-      "e_para": 69,
-      "gara": 193,
-      "vonesa_mesatare_min": 257,
+      "artikuj": 338,
+      "e_para": 71,
+      "gara": 196,
+      "vonesa_mesatare_min": 256,
       "perqindja_e_para": 36
     },
     {
@@ -191,16 +191,16 @@
     }
   ],
   "rubrikat": {
-    "Politikë": 7314,
-    "Kronikë": 4458,
-    "Sport": 4200,
-    "Botë": 3490,
-    "Ekonomi": 2738,
-    "Kulturë": 825,
-    "Shëndetësi": 753,
-    "Rozë": 614,
-    "Teknologji": 553,
-    "Horoskop": 93
+    "Politikë": 7388,
+    "Kronikë": 4511,
+    "Sport": 4247,
+    "Botë": 3553,
+    "Ekonomi": 2768,
+    "Kulturë": 834,
+    "Shëndetësi": 761,
+    "Rozë": 621,
+    "Teknologji": 558,
+    "Horoskop": 94
   },
   "ditet": {
     "2026-10-07": 5,
@@ -277,33 +277,34 @@
     "2026-12-18": 297,
     "2026-12-19": 237,
     "2026-12-20": 227,
-    "2026-12-21": 377
+    "2026-12-21": 377,
+    "2026-12-22": 297
   },
   "oret": {
     "0": 104,
     "1": 41,
     "2": 28,
-    "3": 24,
+    "3": 25,
     "4": 16,
     "5": 18,
-    "6": 108,
-    "7": 911,
-    "8": 1440,
-    "9": 1812,
-    "10": 1713,
-    "11": 1698,
-    "12": 1872,
-    "13": 1660,
-    "14": 1576,
-    "15": 1531,
-    "16": 1443,
-    "17": 1565,
-    "18": 1475,
-    "19": 1290,
-    "20": 1498,
-    "21": 1339,
-    "22": 1113,
-    "23": 403
+    "6": 109,
+    "7": 927,
+    "8": 1458,
+    "9": 1840,
+    "10": 1734,
+    "11": 1731,
+    "12": 1884,
+    "13": 1668,
+    "14": 1590,
+    "15": 1540,
+    "16": 1460,
+    "17": 1581,
+    "18": 1502,
+    "19": 1303,
+    "20": 1518,
+    "21": 1365,
+    "22": 1127,
+    "23": 406
   },
   "ngjarjet_kryesore": [
     {
@@ -315,36 +316,6 @@
       "url": "https://euronews.al/arrestohet-ish-kryeministri-serb-milos-vucevic-zbardhet-akuza/",
       "mbulimi": 7,
       "rubrika": "Kronikë"
-    },
-    {
-      "id": "2026-12-15-al-03",
-      "titulli": "95 kg kokainë nga Ekuadori në Portin e Durrësit, arrestohet administratori i një subjekti. Ja si ishte fshehur droga në kontejnerin me banane",
-      "data": "2026-12-15",
-      "burimi": "RTSH",
-      "ora": "09:10",
-      "url": "https://rtsh.al/95-kg-kokaine-nga-ekuadori-ne-portin-e-durresit-arrestohet-administratori-i-nje-subjekti-ja-si-ishte-fshehur-droga-ne-kontejnerin-me-banane/",
-      "mbulimi": 6,
-      "rubrika": "Kronikë"
-    },
-    {
-      "id": "2026-12-15-al-02",
-      "titulli": "Mijëra të burgosur drejt lirisë, nis shkëmbimi më i madh mes Rusisë dhe Ukrainës që nga fillimi i luftës",
-      "data": "2026-12-15",
-      "burimi": "RTSH",
-      "ora": "08:27",
-      "url": "https://rtsh.al/mijera-te-burgosur-drejt-lirise-nis-shkembimi-me-i-madh-mes-rusise-dhe-ukraines-qe-nga-fillimi-i-luftes/",
-      "mbulimi": 6,
-      "rubrika": "Botë"
-    },
-    {
-      "id": "2026-12-15-al-01",
-      "titulli": "Shqipëria mbyll dy kapituj të tjerë të negociatave me BE-në, Rama në Bruksel në Konferencën e 11-të Ndërqeveritare: 2027-a do të fillojë me këmbë të mbarë",
-      "data": "2026-12-15",
-      "burimi": "BalkanWeb",
-      "ora": "07:35",
-      "url": "https://www.balkanweb.com/shqiperia-mbyll-dy-kapituj-te-tjere-te-negociatave-me-be-ne-rama-ne-bruksel-ne-konferencen-e-11-te-nderqeveritare-2027-a-do-te-filloje-me-kembe-te-mbare/",
-      "mbulimi": 6,
-      "rubrika": "Politikë"
     },
     {
       "id": "2026-12-16-al-01",
@@ -405,6 +376,36 @@
       "url": "https://www.vizionplus.tv/cfare-pritet-te-ndodhe-me-veliajn-ps-propozon-ndryshimin-e-skemes-si-mund-te-zgjidhet-drejtuesi-i-ri-i-bashkise-se-tiranes/",
       "mbulimi": 6,
       "rubrika": "Politikë"
+    },
+    {
+      "id": "2026-12-16-al-04",
+      "titulli": "BE-ja dhe India nënshkruajnë një marrëveshje të rëndësishme tregtare, krijohet treg prej 2 miliardë banorësh",
+      "data": "2026-12-16",
+      "burimi": "BalkanWeb",
+      "ora": "16:12",
+      "url": "https://www.balkanweb.com/be-ja-dhe-india-nenshkruajne-nje-marreveshje-te-rendesishme-tregtare-krijohet-treg-prej-2-miliarde-banoresh/",
+      "mbulimi": 5,
+      "rubrika": "Ekonomi"
+    },
+    {
+      "id": "2026-12-16-al-03",
+      "titulli": "VIDEO/ Deputeti i PD-së, Luan Baçi paraqitet në SPAK",
+      "data": "2026-12-16",
+      "burimi": "BalkanWeb",
+      "ora": "09:57",
+      "url": "https://www.balkanweb.com/video-deputeti-i-pd-se-luan-baci-paraqitet-ne-spak/",
+      "mbulimi": 5,
+      "rubrika": "Kronikë"
+    },
+    {
+      "id": "2026-12-16-al-02",
+      "titulli": "Trump i kërkon Zelenskyt të shpallë zgjedhje: Nëse dëshiron të japë dorëheqjen, le ta bëjë",
+      "data": "2026-12-16",
+      "burimi": "BalkanWeb",
+      "ora": "07:31",
+      "url": "https://www.balkanweb.com/trump-i-kerkon-zelenskyt-te-shpalle-zgjedhje-nese-deshiron-te-jape-doreheqjen-le-ta-beje/",
+      "mbulimi": 5,
+      "rubrika": "Botë"
     }
   ]
 }
