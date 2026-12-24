@@ -1,55 +1,55 @@
 {
-  "perditesuar": "2026-12-23T19:05:19Z",
-  "gjithsej_lajme": 25335,
-  "gjithsej_artikuj": 36111,
+  "perditesuar": "2026-12-24T01:32:05Z",
+  "gjithsej_lajme": 25716,
+  "gjithsej_artikuj": 36634,
   "nga": "2026-10-07",
-  "deri": "2026-12-22",
+  "deri": "2026-12-23",
   "media": [
     {
       "emri": "BalkanWeb",
-      "artikuj": 9961,
-      "e_para": 1778,
-      "gara": 3611,
+      "artikuj": 10104,
+      "e_para": 1795,
+      "gara": 3662,
       "vonesa_mesatare_min": 163,
       "perqindja_e_para": 49
     },
     {
       "emri": "Euronews Albania",
-      "artikuj": 8015,
-      "e_para": 1478,
-      "gara": 3805,
+      "artikuj": 8169,
+      "e_para": 1500,
+      "gara": 3857,
       "vonesa_mesatare_min": 167,
       "perqindja_e_para": 39
     },
     {
       "emri": "ABC News",
-      "artikuj": 6403,
-      "e_para": 743,
-      "gara": 2588,
+      "artikuj": 6489,
+      "e_para": 755,
+      "gara": 2621,
       "vonesa_mesatare_min": 191,
       "perqindja_e_para": 29
     },
     {
       "emri": "Vizion Plus",
-      "artikuj": 5960,
-      "e_para": 694,
-      "gara": 3027,
+      "artikuj": 6033,
+      "e_para": 707,
+      "gara": 3065,
       "vonesa_mesatare_min": 140,
       "perqindja_e_para": 23
     },
     {
       "emri": "RTSH",
-      "artikuj": 5801,
-      "e_para": 898,
-      "gara": 2594,
+      "artikuj": 5871,
+      "e_para": 909,
+      "gara": 2626,
       "vonesa_mesatare_min": 164,
       "perqindja_e_para": 35
     },
     {
       "emri": "Kosova.info",
-      "artikuj": 4450,
-      "e_para": 462,
-      "gara": 939,
+      "artikuj": 4524,
+      "e_para": 471,
+      "gara": 956,
       "vonesa_mesatare_min": 231,
       "perqindja_e_para": 49
     },
@@ -63,10 +63,10 @@
     },
     {
       "emri": "Reporter.al",
-      "artikuj": 338,
-      "e_para": 71,
-      "gara": 196,
-      "vonesa_mesatare_min": 256,
+      "artikuj": 344,
+      "e_para": 72,
+      "gara": 200,
+      "vonesa_mesatare_min": 254,
       "perqindja_e_para": 36
     },
     {
@@ -191,16 +191,16 @@
     }
   ],
   "rubrikat": {
-    "Politikë": 7388,
-    "Kronikë": 4511,
-    "Sport": 4247,
-    "Botë": 3553,
-    "Ekonomi": 2768,
-    "Kulturë": 834,
-    "Shëndetësi": 761,
-    "Rozë": 621,
-    "Teknologji": 558,
-    "Horoskop": 94
+    "Politikë": 7487,
+    "Kronikë": 4582,
+    "Sport": 4319,
+    "Botë": 3610,
+    "Ekonomi": 2805,
+    "Kulturë": 847,
+    "Shëndetësi": 773,
+    "Rozë": 631,
+    "Teknologji": 567,
+    "Horoskop": 95
   },
   "ditet": {
     "2026-10-07": 5,
@@ -278,33 +278,34 @@
     "2026-12-19": 237,
     "2026-12-20": 227,
     "2026-12-21": 377,
-    "2026-12-22": 297
+    "2026-12-22": 297,
+    "2026-12-23": 381
   },
   "oret": {
     "0": 104,
-    "1": 41,
-    "2": 28,
+    "1": 42,
+    "2": 29,
     "3": 25,
-    "4": 16,
-    "5": 18,
-    "6": 109,
-    "7": 927,
-    "8": 1458,
-    "9": 1840,
-    "10": 1734,
-    "11": 1731,
-    "12": 1884,
-    "13": 1668,
-    "14": 1590,
-    "15": 1540,
-    "16": 1460,
-    "17": 1581,
-    "18": 1502,
-    "19": 1303,
-    "20": 1518,
-    "21": 1365,
-    "22": 1127,
-    "23": 406
+    "4": 17,
+    "5": 19,
+    "6": 110,
+    "7": 947,
+    "8": 1484,
+    "9": 1866,
+    "10": 1760,
+    "11": 1757,
+    "12": 1911,
+    "13": 1695,
+    "14": 1613,
+    "15": 1567,
+    "16": 1484,
+    "17": 1604,
+    "18": 1520,
+    "19": 1325,
+    "20": 1534,
+    "21": 1392,
+    "22": 1139,
+    "23": 412
   },
   "ngjarjet_kryesore": [
     {
@@ -315,16 +316,6 @@
       "ora": "09:05",
       "url": "https://euronews.al/arrestohet-ish-kryeministri-serb-milos-vucevic-zbardhet-akuza/",
       "mbulimi": 7,
-      "rubrika": "Kronikë"
-    },
-    {
-      "id": "2026-12-16-al-01",
-      "titulli": "GJKKO shpall të pafajshëm ish-kryetarin e bashkisë së Divjakës Fredi Kokoneshi",
-      "data": "2026-12-16",
-      "burimi": "Euronews Albania",
-      "ora": "09:58",
-      "url": "https://euronews.al/gjkko-shpall-te-pafajshem-ish-kryetarin-e-bashkise-se-divjakes-fredi-kokoneshi/",
-      "mbulimi": 6,
       "rubrika": "Kronikë"
     },
     {
@@ -378,34 +369,44 @@
       "rubrika": "Politikë"
     },
     {
-      "id": "2026-12-16-al-04",
-      "titulli": "BE-ja dhe India nënshkruajnë një marrëveshje të rëndësishme tregtare, krijohet treg prej 2 miliardë banorësh",
-      "data": "2026-12-16",
-      "burimi": "BalkanWeb",
-      "ora": "16:12",
-      "url": "https://www.balkanweb.com/be-ja-dhe-india-nenshkruajne-nje-marreveshje-te-rendesishme-tregtare-krijohet-treg-prej-2-miliarde-banoresh/",
-      "mbulimi": 5,
-      "rubrika": "Ekonomi"
+      "id": "2026-12-23-al-01",
+      "titulli": "Trump përjashton një sulm të menjëhershëm ndaj Iranit pas takimit me kryeministrin izraelit",
+      "data": "2026-12-23",
+      "burimi": "Euronews Albania",
+      "ora": "07:21",
+      "url": "https://euronews.al/trump-perjashton-nje-sulm-te-menjehershem-ndaj-iranit-pas-takimit-me-kryeministrin-izraelit/",
+      "mbulimi": 6,
+      "rubrika": "Botë"
     },
     {
-      "id": "2026-12-16-al-03",
-      "titulli": "VIDEO/ Deputeti i PD-së, Luan Baçi paraqitet në SPAK",
-      "data": "2026-12-16",
+      "id": "2026-12-17-al-04",
+      "titulli": "GJKKO e akuzon për pastrim parash, ekstradohet nga Italia 54-vjeçari (EMRI)",
+      "data": "2026-12-17",
       "burimi": "BalkanWeb",
-      "ora": "09:57",
-      "url": "https://www.balkanweb.com/video-deputeti-i-pd-se-luan-baci-paraqitet-ne-spak/",
+      "ora": "13:46",
+      "url": "https://www.balkanweb.com/i-shpallur-ne-kerkim-nga-gjkko-ekstradohet-nga-italia-54-vjecari-i-akuzuar-per-pastrim-parash-te-grupit-kriminal-qe-trafikonte-droge-emri/",
       "mbulimi": 5,
       "rubrika": "Kronikë"
     },
     {
-      "id": "2026-12-16-al-02",
-      "titulli": "Trump i kërkon Zelenskyt të shpallë zgjedhje: Nëse dëshiron të japë dorëheqjen, le ta bëjë",
-      "data": "2026-12-16",
+      "id": "2026-12-17-al-03",
+      "titulli": "BE-ja gjobit TikTok me 1.9 mld euro, akuzohet për nxitjen e varësisë tek të rinjtë: Funksionon si një makinë lojërash fati",
+      "data": "2026-12-17",
       "burimi": "BalkanWeb",
-      "ora": "07:31",
-      "url": "https://www.balkanweb.com/trump-i-kerkon-zelenskyt-te-shpalle-zgjedhje-nese-deshiron-te-jape-doreheqjen-le-ta-beje/",
+      "ora": "12:45",
+      "url": "https://www.balkanweb.com/be-ja-gjobit-tiktok-me-1-9-mld-euro-akuzohet-per-nxitjen-e-varesise-tek-te-rinjte-funksionon-si-nje-makine-lojerash-fati/",
       "mbulimi": 5,
-      "rubrika": "Botë"
+      "rubrika": "Teknologji"
+    },
+    {
+      "id": "2026-12-17-al-02",
+      "titulli": "Konfirmohet! Shqipëria mbyll Kapitullin 21 të negociatave me BE-në",
+      "data": "2026-12-17",
+      "burimi": "Vizion Plus",
+      "ora": "11:25",
+      "url": "https://www.vizionplus.tv/konfirmohet-shqiperia-mbyll-kapitullin-21-te-negociatave-me-be-ne/",
+      "mbulimi": 5,
+      "rubrika": "Politikë"
     }
   ]
 }
