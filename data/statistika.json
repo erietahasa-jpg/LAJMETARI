@@ -1,56 +1,56 @@
 {
-  "perditesuar": "2026-12-24T18:52:04Z",
-  "gjithsej_lajme": 25716,
-  "gjithsej_artikuj": 36634,
+  "perditesuar": "2026-12-25T01:24:34Z",
+  "gjithsej_lajme": 26057,
+  "gjithsej_artikuj": 37118,
   "nga": "2026-10-07",
-  "deri": "2026-12-23",
+  "deri": "2026-12-24",
   "media": [
     {
       "emri": "BalkanWeb",
-      "artikuj": 10104,
-      "e_para": 1795,
-      "gara": 3662,
-      "vonesa_mesatare_min": 163,
+      "artikuj": 10237,
+      "e_para": 1821,
+      "gara": 3723,
+      "vonesa_mesatare_min": 162,
       "perqindja_e_para": 49
     },
     {
       "emri": "Euronews Albania",
-      "artikuj": 8169,
-      "e_para": 1500,
-      "gara": 3857,
+      "artikuj": 8233,
+      "e_para": 1510,
+      "gara": 3890,
       "vonesa_mesatare_min": 167,
       "perqindja_e_para": 39
     },
     {
       "emri": "ABC News",
-      "artikuj": 6489,
-      "e_para": 755,
-      "gara": 2621,
-      "vonesa_mesatare_min": 191,
+      "artikuj": 6597,
+      "e_para": 775,
+      "gara": 2663,
+      "vonesa_mesatare_min": 190,
       "perqindja_e_para": 29
     },
     {
       "emri": "Vizion Plus",
-      "artikuj": 6033,
-      "e_para": 707,
-      "gara": 3065,
-      "vonesa_mesatare_min": 140,
+      "artikuj": 6114,
+      "e_para": 718,
+      "gara": 3104,
+      "vonesa_mesatare_min": 139,
       "perqindja_e_para": 23
     },
     {
       "emri": "RTSH",
-      "artikuj": 5871,
-      "e_para": 909,
-      "gara": 2626,
+      "artikuj": 5933,
+      "e_para": 919,
+      "gara": 2663,
       "vonesa_mesatare_min": 164,
       "perqindja_e_para": 35
     },
     {
       "emri": "Kosova.info",
-      "artikuj": 4524,
-      "e_para": 471,
-      "gara": 956,
-      "vonesa_mesatare_min": 231,
+      "artikuj": 4606,
+      "e_para": 477,
+      "gara": 967,
+      "vonesa_mesatare_min": 230,
       "perqindja_e_para": 49
     },
     {
@@ -63,11 +63,11 @@
     },
     {
       "emri": "Reporter.al",
-      "artikuj": 344,
+      "artikuj": 352,
       "e_para": 72,
-      "gara": 200,
-      "vonesa_mesatare_min": 254,
-      "perqindja_e_para": 36
+      "gara": 203,
+      "vonesa_mesatare_min": 251,
+      "perqindja_e_para": 35
     },
     {
       "emri": "Top Channel",
@@ -191,16 +191,16 @@
     }
   ],
   "rubrikat": {
-    "Politikë": 7487,
-    "Kronikë": 4582,
-    "Sport": 4319,
-    "Botë": 3610,
-    "Ekonomi": 2805,
-    "Kulturë": 847,
-    "Shëndetësi": 773,
-    "Rozë": 631,
-    "Teknologji": 567,
-    "Horoskop": 95
+    "Politikë": 7582,
+    "Kronikë": 4654,
+    "Sport": 4383,
+    "Botë": 3652,
+    "Ekonomi": 2844,
+    "Kulturë": 861,
+    "Shëndetësi": 780,
+    "Rozë": 635,
+    "Teknologji": 570,
+    "Horoskop": 96
   },
   "ditet": {
     "2026-10-07": 5,
@@ -279,33 +279,34 @@
     "2026-12-20": 227,
     "2026-12-21": 377,
     "2026-12-22": 297,
-    "2026-12-23": 381
+    "2026-12-23": 381,
+    "2026-12-24": 341
   },
   "oret": {
     "0": 104,
     "1": 42,
-    "2": 29,
-    "3": 25,
+    "2": 30,
+    "3": 26,
     "4": 17,
     "5": 19,
-    "6": 110,
-    "7": 947,
-    "8": 1484,
-    "9": 1866,
-    "10": 1760,
-    "11": 1757,
-    "12": 1911,
-    "13": 1695,
-    "14": 1613,
-    "15": 1567,
-    "16": 1484,
-    "17": 1604,
-    "18": 1520,
-    "19": 1325,
-    "20": 1534,
-    "21": 1392,
-    "22": 1139,
-    "23": 412
+    "6": 111,
+    "7": 956,
+    "8": 1492,
+    "9": 1894,
+    "10": 1781,
+    "11": 1785,
+    "12": 1939,
+    "13": 1726,
+    "14": 1638,
+    "15": 1584,
+    "16": 1511,
+    "17": 1618,
+    "18": 1547,
+    "19": 1335,
+    "20": 1556,
+    "21": 1416,
+    "22": 1155,
+    "23": 415
   },
   "ngjarjet_kryesore": [
     {
@@ -317,16 +318,6 @@
       "url": "https://euronews.al/arrestohet-ish-kryeministri-serb-milos-vucevic-zbardhet-akuza/",
       "mbulimi": 7,
       "rubrika": "Kronikë"
-    },
-    {
-      "id": "2026-12-17-al-01",
-      "titulli": "Përplasje në Kuvendin e Kosovës, Ramush Haradinaj qëllon me shuplakë deputetin e LVV (VIDEO)",
-      "data": "2026-12-17",
-      "burimi": "Euronews Albania",
-      "ora": "11:00",
-      "url": "https://euronews.al/sherr-ne-kuvendin-e-kosoves-ramush-haradinaj-qellon-me-shuplake-deputetin-e-lvv-video/",
-      "mbulimi": 6,
-      "rubrika": "Politikë"
     },
     {
       "id": "2026-12-18-al-01",
@@ -379,34 +370,44 @@
       "rubrika": "Botë"
     },
     {
-      "id": "2026-12-17-al-04",
-      "titulli": "GJKKO e akuzon për pastrim parash, ekstradohet nga Italia 54-vjeçari (EMRI)",
-      "data": "2026-12-17",
+      "id": "2026-12-18-al-05",
+      "titulli": "Socialistët gjejnë rrugën ligjore për të zëvendësuar Erion Veliajn/ “Ligjet” miratojnë nismën: Kur kryetari i Bashkisë pezullohet nga Qeveria, vendin e tij e zë kreu i këshillit bashkiak",
+      "data": "2026-12-18",
       "burimi": "BalkanWeb",
-      "ora": "13:46",
-      "url": "https://www.balkanweb.com/i-shpallur-ne-kerkim-nga-gjkko-ekstradohet-nga-italia-54-vjecari-i-akuzuar-per-pastrim-parash-te-grupit-kriminal-qe-trafikonte-droge-emri/",
-      "mbulimi": 5,
-      "rubrika": "Kronikë"
-    },
-    {
-      "id": "2026-12-17-al-03",
-      "titulli": "BE-ja gjobit TikTok me 1.9 mld euro, akuzohet për nxitjen e varësisë tek të rinjtë: Funksionon si një makinë lojërash fati",
-      "data": "2026-12-17",
-      "burimi": "BalkanWeb",
-      "ora": "12:45",
-      "url": "https://www.balkanweb.com/be-ja-gjobit-tiktok-me-1-9-mld-euro-akuzohet-per-nxitjen-e-varesise-tek-te-rinjte-funksionon-si-nje-makine-lojerash-fati/",
-      "mbulimi": 5,
-      "rubrika": "Teknologji"
-    },
-    {
-      "id": "2026-12-17-al-02",
-      "titulli": "Konfirmohet! Shqipëria mbyll Kapitullin 21 të negociatave me BE-në",
-      "data": "2026-12-17",
-      "burimi": "Vizion Plus",
-      "ora": "11:25",
-      "url": "https://www.vizionplus.tv/konfirmohet-shqiperia-mbyll-kapitullin-21-te-negociatave-me-be-ne/",
+      "ora": "16:18",
+      "url": "https://www.balkanweb.com/socialistet-gjejne-rrugen-ligjore-per-te-zevendesuar-erion-veliajn-propozimi-tek-ligjet-kur-kryetari-i-bashkise-pezullohet-nga-qeveria-vendin-e-tij-e-ze-kreu-i-keshillit-bashkiak/",
       "mbulimi": 5,
       "rubrika": "Politikë"
+    },
+    {
+      "id": "2026-12-18-al-04",
+      "titulli": "Begaj mbledh sot Këshillin e Sigurimit Kombëtar, takim në Presidencë në orën 12:00",
+      "data": "2026-12-18",
+      "burimi": "BalkanWeb",
+      "ora": "08:44",
+      "url": "https://www.balkanweb.com/begaj-mbledh-sot-keshillin-e-sigurimit-kombetar-takim-ne-presidence-ne-oren-1200/",
+      "mbulimi": 5,
+      "rubrika": "Politikë"
+    },
+    {
+      "id": "2026-12-18-al-03",
+      "titulli": "Negociatat, mbyllet kapitulli “surprizë”/ Sot mbahet konferenca ndërqeveritare në Bruksel",
+      "data": "2026-12-18",
+      "burimi": "ABC News",
+      "ora": "08:04",
+      "url": "https://abcnews.al/shqiperia-avancon-ne-negociatat-me-be-ne-miratohet-sot-ne-bruksel-nje-tjeter-kapitull/",
+      "mbulimi": 5,
+      "rubrika": "Politikë"
+    },
+    {
+      "id": "2026-12-18-al-02",
+      "titulli": "Sulmohet sërish Ura e Krimesë, ndërpritet qarkullimi hekurudhor",
+      "data": "2026-12-18",
+      "burimi": "ABC News",
+      "ora": "07:38",
+      "url": "https://abcnews.al/sulmohet-serish-ura-e-krimese-nderpritet-qarkullimi-hekurudhor/",
+      "mbulimi": 5,
+      "rubrika": "Botë"
     }
   ]
 }
