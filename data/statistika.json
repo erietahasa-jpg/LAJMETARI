@@ -1,56 +1,56 @@
 {
-  "perditesuar": "2026-12-25T18:46:38Z",
-  "gjithsej_lajme": 26057,
-  "gjithsej_artikuj": 37118,
+  "perditesuar": "2026-12-26T01:16:07Z",
+  "gjithsej_lajme": 26332,
+  "gjithsej_artikuj": 37530,
   "nga": "2026-10-07",
-  "deri": "2026-12-24",
+  "deri": "2026-12-25",
   "media": [
     {
       "emri": "BalkanWeb",
-      "artikuj": 10237,
-      "e_para": 1821,
-      "gara": 3723,
+      "artikuj": 10371,
+      "e_para": 1843,
+      "gara": 3774,
       "vonesa_mesatare_min": 162,
       "perqindja_e_para": 49
     },
     {
       "emri": "Euronews Albania",
-      "artikuj": 8233,
-      "e_para": 1510,
-      "gara": 3890,
+      "artikuj": 8328,
+      "e_para": 1530,
+      "gara": 3936,
       "vonesa_mesatare_min": 167,
       "perqindja_e_para": 39
     },
     {
       "emri": "ABC News",
-      "artikuj": 6597,
-      "e_para": 775,
-      "gara": 2663,
-      "vonesa_mesatare_min": 190,
+      "artikuj": 6677,
+      "e_para": 786,
+      "gara": 2702,
+      "vonesa_mesatare_min": 191,
       "perqindja_e_para": 29
     },
     {
       "emri": "Vizion Plus",
-      "artikuj": 6114,
-      "e_para": 718,
-      "gara": 3104,
+      "artikuj": 6178,
+      "e_para": 729,
+      "gara": 3148,
       "vonesa_mesatare_min": 139,
       "perqindja_e_para": 23
     },
     {
       "emri": "RTSH",
-      "artikuj": 5933,
-      "e_para": 919,
-      "gara": 2663,
+      "artikuj": 5980,
+      "e_para": 925,
+      "gara": 2681,
       "vonesa_mesatare_min": 164,
       "perqindja_e_para": 35
     },
     {
       "emri": "Kosova.info",
-      "artikuj": 4606,
-      "e_para": 477,
-      "gara": 967,
-      "vonesa_mesatare_min": 230,
+      "artikuj": 4643,
+      "e_para": 480,
+      "gara": 979,
+      "vonesa_mesatare_min": 231,
       "perqindja_e_para": 49
     },
     {
@@ -63,7 +63,7 @@
     },
     {
       "emri": "Reporter.al",
-      "artikuj": 352,
+      "artikuj": 353,
       "e_para": 72,
       "gara": 203,
       "vonesa_mesatare_min": 251,
@@ -191,16 +191,16 @@
     }
   ],
   "rubrikat": {
-    "Politikë": 7582,
-    "Kronikë": 4654,
-    "Sport": 4383,
-    "Botë": 3652,
-    "Ekonomi": 2844,
-    "Kulturë": 861,
-    "Shëndetësi": 780,
-    "Rozë": 635,
-    "Teknologji": 570,
-    "Horoskop": 96
+    "Politikë": 7626,
+    "Kronikë": 4709,
+    "Sport": 4430,
+    "Botë": 3711,
+    "Ekonomi": 2874,
+    "Kulturë": 874,
+    "Shëndetësi": 793,
+    "Rozë": 642,
+    "Teknologji": 576,
+    "Horoskop": 97
   },
   "ditet": {
     "2026-10-07": 5,
@@ -280,33 +280,34 @@
     "2026-12-21": 377,
     "2026-12-22": 297,
     "2026-12-23": 381,
-    "2026-12-24": 341
+    "2026-12-24": 341,
+    "2026-12-25": 275
   },
   "oret": {
-    "0": 104,
+    "0": 105,
     "1": 42,
-    "2": 30,
+    "2": 31,
     "3": 26,
-    "4": 17,
+    "4": 18,
     "5": 19,
-    "6": 111,
-    "7": 956,
-    "8": 1492,
-    "9": 1894,
-    "10": 1781,
-    "11": 1785,
-    "12": 1939,
-    "13": 1726,
-    "14": 1638,
-    "15": 1584,
-    "16": 1511,
-    "17": 1618,
-    "18": 1547,
-    "19": 1335,
-    "20": 1556,
-    "21": 1416,
-    "22": 1155,
-    "23": 415
+    "6": 112,
+    "7": 971,
+    "8": 1507,
+    "9": 1913,
+    "10": 1805,
+    "11": 1810,
+    "12": 1960,
+    "13": 1740,
+    "14": 1654,
+    "15": 1606,
+    "16": 1526,
+    "17": 1635,
+    "18": 1566,
+    "19": 1352,
+    "20": 1562,
+    "21": 1429,
+    "22": 1166,
+    "23": 417
   },
   "ngjarjet_kryesore": [
     {
@@ -318,16 +319,6 @@
       "url": "https://euronews.al/arrestohet-ish-kryeministri-serb-milos-vucevic-zbardhet-akuza/",
       "mbulimi": 7,
       "rubrika": "Kronikë"
-    },
-    {
-      "id": "2026-12-18-al-01",
-      "titulli": "Me 9 vota pro dhe 2 kundër, “Ligjet” miratojnë ndryshimet në Kodin Zgjedhor të propozuara nga socialistët",
-      "data": "2026-12-18",
-      "burimi": "BalkanWeb",
-      "ora": "13:50",
-      "url": "https://www.balkanweb.com/me-9-vota-pro-dhe-2-kunder-ligjet-miratojne-ndryshimet-ne-kodin-zgjedhor-te-propozuara-nga-socialistet/",
-      "mbulimi": 6,
-      "rubrika": "Politikë"
     },
     {
       "id": "2026-12-19-al-01",
@@ -370,44 +361,54 @@
       "rubrika": "Botë"
     },
     {
-      "id": "2026-12-18-al-05",
-      "titulli": "Socialistët gjejnë rrugën ligjore për të zëvendësuar Erion Veliajn/ “Ligjet” miratojnë nismën: Kur kryetari i Bashkisë pezullohet nga Qeveria, vendin e tij e zë kreu i këshillit bashkiak",
-      "data": "2026-12-18",
-      "burimi": "BalkanWeb",
-      "ora": "16:18",
-      "url": "https://www.balkanweb.com/socialistet-gjejne-rrugen-ligjore-per-te-zevendesuar-erion-veliajn-propozimi-tek-ligjet-kur-kryetari-i-bashkise-pezullohet-nga-qeveria-vendin-e-tij-e-ze-kreu-i-keshillit-bashkiak/",
-      "mbulimi": 5,
+      "id": "2026-12-25-al-02",
+      "titulli": "Berisha uron besimtarët e krishterë për Krishtlindjen, publikon foto krah bashkëshortes",
+      "data": "2026-12-25",
+      "burimi": "Euronews Albania",
+      "ora": "08:07",
+      "url": "https://euronews.al/berisha-uron-besimtaret-e-krishtere-per-krishtlindjen-publikon-foto-krah-bashkeshortes/",
+      "mbulimi": 6,
       "rubrika": "Politikë"
     },
     {
-      "id": "2026-12-18-al-04",
-      "titulli": "Begaj mbledh sot Këshillin e Sigurimit Kombëtar, takim në Presidencë në orën 12:00",
-      "data": "2026-12-18",
-      "burimi": "BalkanWeb",
-      "ora": "08:44",
-      "url": "https://www.balkanweb.com/begaj-mbledh-sot-keshillin-e-sigurimit-kombetar-takim-ne-presidence-ne-oren-1200/",
-      "mbulimi": 5,
-      "rubrika": "Politikë"
+      "id": "2026-12-25-al-01",
+      "titulli": "Papa Leone XIV në meshën e Krishtlindjes: Paqe dhe dashuri, t’i shërbejmë njerëzimit aty ku është i plagosur dhe i poshtëruar",
+      "data": "2026-12-25",
+      "burimi": "Euronews Albania",
+      "ora": "07:11",
+      "url": "https://euronews.al/papa-leone-xiv-ne-meshen-e-krishtlindjes-paqe-dhe-dashuri-ti-sherbejme-njerezimit-aty-ku-eshte-i-plagosur-dhe-i-poshteruar/",
+      "mbulimi": 6,
+      "rubrika": "Botë"
     },
     {
-      "id": "2026-12-18-al-03",
-      "titulli": "Negociatat, mbyllet kapitulli “surprizë”/ Sot mbahet konferenca ndërqeveritare në Bruksel",
-      "data": "2026-12-18",
-      "burimi": "ABC News",
-      "ora": "08:04",
-      "url": "https://abcnews.al/shqiperia-avancon-ne-negociatat-me-be-ne-miratohet-sot-ne-bruksel-nje-tjeter-kapitull/",
-      "mbulimi": 5,
-      "rubrika": "Politikë"
-    },
-    {
-      "id": "2026-12-18-al-02",
-      "titulli": "Sulmohet sërish Ura e Krimesë, ndërpritet qarkullimi hekurudhor",
-      "data": "2026-12-18",
-      "burimi": "ABC News",
-      "ora": "07:38",
-      "url": "https://abcnews.al/sulmohet-serish-ura-e-krimese-nderpritet-qarkullimi-hekurudhor/",
+      "id": "2026-12-19-al-02",
+      "titulli": "The New York Times: Inteligjenca amerikane dyshon se GRU qëndron pas shpërthimit në Serbi",
+      "data": "2026-12-19",
+      "burimi": "RTSH",
+      "ora": "19:23",
+      "url": "https://rtsh.al/the-new-york-times-inteligjenca-amerikane-dyshon-se-gru-qendron-pas-shperthimit-ne-serbi/",
       "mbulimi": 5,
       "rubrika": "Botë"
+    },
+    {
+      "id": "2026-12-20-al-03",
+      "titulli": "Parandalohet ngjarja kriminale në Sarandë, 69-vjeçari kërcënoi e armë gruan dhe më pas efektivin, arrestohet nga policia",
+      "data": "2026-12-20",
+      "burimi": "Vizion Plus",
+      "ora": "11:32",
+      "url": "https://www.vizionplus.tv/parandalohet-ngjarja-kriminale-ne-sarande-69-vjecari-kercenoi-e-arme-gruan-dhe-me-pas-efektivin-arrestohet-nga-policia/",
+      "mbulimi": 5,
+      "rubrika": "Kronikë"
+    },
+    {
+      "id": "2026-12-20-al-02",
+      "titulli": "Operacioni “Sasia”/ Sekuestrohen mbi 1.2 kg kokainë në Tiranë, arrestohen dy persona (VIDEO)",
+      "data": "2026-12-20",
+      "burimi": "BalkanWeb",
+      "ora": "10:05",
+      "url": "https://www.balkanweb.com/operacioni-sasia-sekuestrohen-mbi-1-2-kg-kokaine-ne-tirane-arrestohen-dy-persona/",
+      "mbulimi": 5,
+      "rubrika": "Kronikë"
     }
   ]
 }
