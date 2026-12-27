@@ -1,56 +1,56 @@
 {
-  "perditesuar": "2026-12-26T21:57:46Z",
-  "gjithsej_lajme": 26332,
-  "gjithsej_artikuj": 37530,
+  "perditesuar": "2026-12-27T05:54:40Z",
+  "gjithsej_lajme": 26603,
+  "gjithsej_artikuj": 37899,
   "nga": "2026-10-07",
-  "deri": "2026-12-25",
+  "deri": "2026-12-26",
   "media": [
     {
       "emri": "BalkanWeb",
-      "artikuj": 10371,
-      "e_para": 1843,
-      "gara": 3774,
+      "artikuj": 10493,
+      "e_para": 1867,
+      "gara": 3818,
       "vonesa_mesatare_min": 162,
       "perqindja_e_para": 49
     },
     {
       "emri": "Euronews Albania",
-      "artikuj": 8328,
-      "e_para": 1530,
-      "gara": 3936,
+      "artikuj": 8393,
+      "e_para": 1538,
+      "gara": 3969,
       "vonesa_mesatare_min": 167,
       "perqindja_e_para": 39
     },
     {
       "emri": "ABC News",
-      "artikuj": 6677,
-      "e_para": 786,
-      "gara": 2702,
+      "artikuj": 6739,
+      "e_para": 797,
+      "gara": 2724,
       "vonesa_mesatare_min": 191,
       "perqindja_e_para": 29
     },
     {
       "emri": "Vizion Plus",
-      "artikuj": 6178,
-      "e_para": 729,
-      "gara": 3148,
-      "vonesa_mesatare_min": 139,
+      "artikuj": 6244,
+      "e_para": 738,
+      "gara": 3179,
+      "vonesa_mesatare_min": 140,
       "perqindja_e_para": 23
     },
     {
       "emri": "RTSH",
-      "artikuj": 5980,
-      "e_para": 925,
-      "gara": 2681,
+      "artikuj": 6020,
+      "e_para": 929,
+      "gara": 2701,
       "vonesa_mesatare_min": 164,
-      "perqindja_e_para": 35
+      "perqindja_e_para": 34
     },
     {
       "emri": "Kosova.info",
-      "artikuj": 4643,
-      "e_para": 480,
-      "gara": 979,
-      "vonesa_mesatare_min": 231,
+      "artikuj": 4694,
+      "e_para": 483,
+      "gara": 986,
+      "vonesa_mesatare_min": 232,
       "perqindja_e_para": 49
     },
     {
@@ -63,7 +63,7 @@
     },
     {
       "emri": "Reporter.al",
-      "artikuj": 353,
+      "artikuj": 354,
       "e_para": 72,
       "gara": 203,
       "vonesa_mesatare_min": 251,
@@ -191,16 +191,16 @@
     }
   ],
   "rubrikat": {
-    "Politikë": 7626,
-    "Kronikë": 4709,
-    "Sport": 4430,
-    "Botë": 3711,
-    "Ekonomi": 2874,
-    "Kulturë": 874,
-    "Shëndetësi": 793,
-    "Rozë": 642,
-    "Teknologji": 576,
-    "Horoskop": 97
+    "Politikë": 7675,
+    "Kronikë": 4761,
+    "Sport": 4487,
+    "Botë": 3761,
+    "Ekonomi": 2899,
+    "Kulturë": 888,
+    "Shëndetësi": 806,
+    "Rozë": 646,
+    "Teknologji": 582,
+    "Horoskop": 98
   },
   "ditet": {
     "2026-10-07": 5,
@@ -281,33 +281,34 @@
     "2026-12-22": 297,
     "2026-12-23": 381,
     "2026-12-24": 341,
-    "2026-12-25": 275
+    "2026-12-25": 275,
+    "2026-12-26": 271
   },
   "oret": {
     "0": 105,
-    "1": 42,
+    "1": 43,
     "2": 31,
-    "3": 26,
-    "4": 18,
-    "5": 19,
-    "6": 112,
-    "7": 971,
-    "8": 1507,
-    "9": 1913,
-    "10": 1805,
-    "11": 1810,
-    "12": 1960,
-    "13": 1740,
-    "14": 1654,
-    "15": 1606,
-    "16": 1526,
-    "17": 1635,
-    "18": 1566,
-    "19": 1352,
-    "20": 1562,
-    "21": 1429,
-    "22": 1166,
-    "23": 417
+    "3": 27,
+    "4": 19,
+    "5": 20,
+    "6": 114,
+    "7": 981,
+    "8": 1523,
+    "9": 1926,
+    "10": 1820,
+    "11": 1826,
+    "12": 1981,
+    "13": 1754,
+    "14": 1669,
+    "15": 1627,
+    "16": 1541,
+    "17": 1652,
+    "18": 1579,
+    "19": 1366,
+    "20": 1590,
+    "21": 1451,
+    "22": 1179,
+    "23": 419
   },
   "ngjarjet_kryesore": [
     {
@@ -319,16 +320,6 @@
       "url": "https://euronews.al/arrestohet-ish-kryeministri-serb-milos-vucevic-zbardhet-akuza/",
       "mbulimi": 7,
       "rubrika": "Kronikë"
-    },
-    {
-      "id": "2026-12-19-al-01",
-      "titulli": "Sulmohen nga dronët 2 anije tregtare në Detin e Zi, Rumania ngre në ajër 6 avionë luftarakë",
-      "data": "2026-12-19",
-      "burimi": "Euronews Albania",
-      "ora": "09:57",
-      "url": "https://euronews.al/sulmohen-nga-dronet-2-anije-tregtare-ne-detin-e-zi-rumania-ngre-ne-ajer-6-avione-luftarake/",
-      "mbulimi": 6,
-      "rubrika": "Botë"
     },
     {
       "id": "2026-12-21-al-03",
@@ -381,14 +372,14 @@
       "rubrika": "Botë"
     },
     {
-      "id": "2026-12-19-al-02",
-      "titulli": "The New York Times: Inteligjenca amerikane dyshon se GRU qëndron pas shpërthimit në Serbi",
-      "data": "2026-12-19",
-      "burimi": "RTSH",
-      "ora": "19:23",
-      "url": "https://rtsh.al/the-new-york-times-inteligjenca-amerikane-dyshon-se-gru-qendron-pas-shperthimit-ne-serbi/",
-      "mbulimi": 5,
-      "rubrika": "Botë"
+      "id": "2026-12-26-ks-01",
+      "titulli": "Shqipëria e para në botë për rritjen e turizmit",
+      "data": "2026-12-26",
+      "burimi": "Kosova.info",
+      "ora": "09:13",
+      "url": "https://kosova.info/shqiperia-e-para-ne-bote-per-rritjen-e-turizmit/",
+      "mbulimi": 6,
+      "rubrika": "Ekonomi"
     },
     {
       "id": "2026-12-20-al-03",
@@ -409,6 +400,16 @@
       "url": "https://www.balkanweb.com/operacioni-sasia-sekuestrohen-mbi-1-2-kg-kokaine-ne-tirane-arrestohen-dy-persona/",
       "mbulimi": 5,
       "rubrika": "Kronikë"
+    },
+    {
+      "id": "2026-12-20-al-01",
+      "titulli": "Serbia kërkon hetim ndërkombëtar për shpërthimin tragjik, dyshime për përfshirjen e Rusisë",
+      "data": "2026-12-20",
+      "burimi": "BalkanWeb",
+      "ora": "07:27",
+      "url": "https://www.balkanweb.com/serbia-kerkon-hetim-nderkombetar-per-shperthimin-tragjik-dyshime-per-perfshirjen-e-rusise/",
+      "mbulimi": 5,
+      "rubrika": "Botë"
     }
   ]
 }
