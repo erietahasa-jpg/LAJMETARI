@@ -1,72 +1,72 @@
 {
-  "perditesuar": "2026-12-29T17:21:42Z",
-  "gjithsej_lajme": 27146,
-  "gjithsej_artikuj": 38707,
+  "perditesuar": "2026-12-29T23:44:48Z",
+  "gjithsej_lajme": 27548,
+  "gjithsej_artikuj": 39265,
   "nga": "2026-10-07",
-  "deri": "2026-12-28",
+  "deri": "2026-12-29",
   "media": [
     {
       "emri": "BalkanWeb",
-      "artikuj": 10657,
-      "e_para": 1904,
-      "gara": 3893,
+      "artikuj": 10811,
+      "e_para": 1937,
+      "gara": 3953,
       "vonesa_mesatare_min": 162,
       "perqindja_e_para": 49
     },
     {
       "emri": "Euronews Albania",
-      "artikuj": 8607,
-      "e_para": 1579,
-      "gara": 4062,
+      "artikuj": 8749,
+      "e_para": 1602,
+      "gara": 4123,
       "vonesa_mesatare_min": 166,
       "perqindja_e_para": 39
     },
     {
       "emri": "ABC News",
-      "artikuj": 6860,
-      "e_para": 813,
-      "gara": 2782,
-      "vonesa_mesatare_min": 190,
+      "artikuj": 6951,
+      "e_para": 823,
+      "gara": 2821,
+      "vonesa_mesatare_min": 189,
       "perqindja_e_para": 29
     },
     {
       "emri": "Vizion Plus",
-      "artikuj": 6403,
-      "e_para": 763,
-      "gara": 3270,
+      "artikuj": 6488,
+      "e_para": 772,
+      "gara": 3314,
       "vonesa_mesatare_min": 139,
       "perqindja_e_para": 23
     },
     {
       "emri": "RTSH",
-      "artikuj": 6138,
-      "e_para": 949,
-      "gara": 2765,
+      "artikuj": 6200,
+      "e_para": 964,
+      "gara": 2796,
       "vonesa_mesatare_min": 164,
       "perqindja_e_para": 34
     },
     {
       "emri": "Kosova.info",
-      "artikuj": 4782,
-      "e_para": 493,
-      "gara": 1008,
+      "artikuj": 4823,
+      "e_para": 496,
+      "gara": 1015,
       "vonesa_mesatare_min": 232,
       "perqindja_e_para": 49
     },
     {
       "emri": "Bota Sot",
-      "artikuj": 532,
-      "e_para": 23,
-      "gara": 150,
-      "vonesa_mesatare_min": 205,
+      "artikuj": 561,
+      "e_para": 24,
+      "gara": 156,
+      "vonesa_mesatare_min": 217,
       "perqindja_e_para": 15
     },
     {
       "emri": "Reporter.al",
-      "artikuj": 358,
-      "e_para": 73,
-      "gara": 205,
-      "vonesa_mesatare_min": 250,
+      "artikuj": 364,
+      "e_para": 75,
+      "gara": 209,
+      "vonesa_mesatare_min": 248,
       "perqindja_e_para": 36
     },
     {
@@ -191,16 +191,16 @@
     }
   ],
   "rubrikat": {
-    "Politikë": 7797,
-    "Kronikë": 4852,
-    "Sport": 4569,
-    "Botë": 3881,
-    "Ekonomi": 2949,
-    "Kulturë": 919,
-    "Shëndetësi": 831,
-    "Rozë": 658,
-    "Teknologji": 590,
-    "Horoskop": 100
+    "Politikë": 7902,
+    "Kronikë": 4918,
+    "Sport": 4646,
+    "Botë": 3948,
+    "Ekonomi": 2994,
+    "Kulturë": 928,
+    "Shëndetësi": 839,
+    "Rozë": 667,
+    "Teknologji": 605,
+    "Horoskop": 101
   },
   "ditet": {
     "2026-10-07": 5,
@@ -284,33 +284,34 @@
     "2026-12-25": 275,
     "2026-12-26": 271,
     "2026-12-27": 228,
-    "2026-12-28": 315
+    "2026-12-28": 315,
+    "2026-12-29": 402
   },
   "oret": {
-    "0": 107,
-    "1": 43,
-    "2": 31,
-    "3": 27,
-    "4": 19,
-    "5": 20,
-    "6": 115,
-    "7": 997,
-    "8": 1547,
-    "9": 1945,
-    "10": 1857,
-    "11": 1864,
-    "12": 2028,
-    "13": 1789,
-    "14": 1697,
-    "15": 1665,
-    "16": 1574,
-    "17": 1688,
-    "18": 1616,
-    "19": 1399,
-    "20": 1626,
-    "21": 1496,
-    "22": 1205,
-    "23": 431
+    "0": 109,
+    "1": 44,
+    "2": 32,
+    "3": 28,
+    "4": 20,
+    "5": 21,
+    "6": 118,
+    "7": 1020,
+    "8": 1565,
+    "9": 1967,
+    "10": 1889,
+    "11": 1893,
+    "12": 2067,
+    "13": 1812,
+    "14": 1721,
+    "15": 1688,
+    "16": 1597,
+    "17": 1714,
+    "18": 1636,
+    "19": 1426,
+    "20": 1641,
+    "21": 1517,
+    "22": 1224,
+    "23": 439
   },
   "ngjarjet_kryesore": [
     {
@@ -364,44 +365,24 @@
       "rubrika": "Ekonomi"
     },
     {
-      "id": "2026-12-22-al-04",
-      "titulli": "Gjykata e San Isidros dënon me 10 vjet burg neurokirurgun Leopoldo Luque për vdekjen e Maradonës",
-      "data": "2026-12-22",
+      "id": "2026-12-29-al-02",
+      "titulli": "“Askush këtu nuk dorëzohet!”/ Presidenti kubanez sfidon SHBA-në pas sulmit, mijëra mbështetës marshojnë në Havana",
+      "data": "2026-12-29",
       "burimi": "RTSH",
-      "ora": "17:49",
-      "url": "https://rtsh.al/gjykata-e-san-isidros-denon-me-10-vjet-burg-neurokirurgun-leopoldo-luque-per-vdekjen-e-maradones/",
-      "mbulimi": 5,
-      "rubrika": "Sport"
+      "ora": "07:29",
+      "url": "https://rtsh.al/askush-ketu-nuk-dorezohet-presidenti-kubanez-sfidon-shba-ne-pas-sulmit-mijera-mbeshtetes-marshojne-ne-havana/",
+      "mbulimi": 6,
+      "rubrika": "Botë"
     },
     {
-      "id": "2026-12-22-al-03",
-      "titulli": "Arrestohet kryetari i Bashkisë së Beogradit, Aleksandar Sapiç",
-      "data": "2026-12-22",
-      "burimi": "Euronews Albania",
-      "ora": "11:52",
-      "url": "https://euronews.al/arrestohet-kryetari-i-bashkise-se-beogradit-aleksandar-sapic/",
-      "mbulimi": 5,
-      "rubrika": "Kronikë"
-    },
-    {
-      "id": "2026-12-22-al-02",
-      "titulli": "Tregtonte mish në kushte të papërshtatshme dhe pa faturë, sekuestrohen 212 kilogramë, gjobitet me 300 mijë lekë subjekti në Shkodër",
-      "data": "2026-12-22",
+      "id": "2026-12-29-al-01",
+      "titulli": "Marrëveshje mes Ukrainës dhe Rusisë për shkëmbimin e 1,400 robërve të luftës/ 700 ushtarakë pritet të kthehen në shtëpi për Vitin e Ri",
+      "data": "2026-12-29",
       "burimi": "BalkanWeb",
-      "ora": "10:06",
-      "url": "https://www.balkanweb.com/tregtonte-mish-ne-kushte-te-papershtatshme-dhe-pa-fature-sekuestrohen-212-kilograme-gjobitet-me-300-mije-leke-subjekti-ne-shkoder/",
-      "mbulimi": 5,
-      "rubrika": "Ekonomi"
-    },
-    {
-      "id": "2026-12-22-al-01",
-      "titulli": "Farage përfshin Shqipërinë në “listën e kuqe” për vizat, reagon Rama: Mjaft me sulmet ndaj vendit tim, mos i përdorni shqiptarët si fajtorë",
-      "data": "2026-12-22",
-      "burimi": "RTSH",
-      "ora": "07:17",
-      "url": "https://rtsh.al/farage-perfshin-shqiperine-ne-listen-e-kuqe-per-vizat-reagon-rama-mjaft-me-sulmet-ndaj-vendit-tim-mos-i-perdorni-shqiptaret-si-fajtore/",
-      "mbulimi": 5,
-      "rubrika": "Politikë"
+      "ora": "07:28",
+      "url": "https://www.balkanweb.com/marreveshje-mes-ukraines-dhe-rusise-per-shkembimin-e-1400-roberve-te-luftes-700-ushtarake-pritet-te-kthehen-ne-shtepi-per-vitin-e-ri/",
+      "mbulimi": 6,
+      "rubrika": "Botë"
     },
     {
       "id": "2026-12-23-al-09",
@@ -412,6 +393,26 @@
       "url": "https://www.balkanweb.com/lajmi-i-fundit-grabitje-me-arme-ne-zonen-e-21-dhjetorit-ne-tirane/",
       "mbulimi": 5,
       "rubrika": "Kronikë"
+    },
+    {
+      "id": "2026-12-23-al-08",
+      "titulli": "Rama: Protestat e dhunshme dëmtuan turizmin, jo qeverinë",
+      "data": "2026-12-23",
+      "burimi": "Vizion Plus",
+      "ora": "16:55",
+      "url": "https://www.vizionplus.tv/rama-protestat-e-dhunshme-demtuan-turizmin-jo-qeverine/",
+      "mbulimi": 5,
+      "rubrika": "Politikë"
+    },
+    {
+      "id": "2026-12-23-al-07",
+      "titulli": "Qeveria miraton bonuset e fundvitit, Rama jep lajmin e mirë: Ja sa do të përfitojnë familjet në nevojë dhe personat me aftësi të kufizuara",
+      "data": "2026-12-23",
+      "burimi": "BalkanWeb",
+      "ora": "15:07",
+      "url": "https://www.balkanweb.com/qeveria-miraton-bonuset-e-fundvitit-rama-jep-lajmin-e-mire-ja-sa-do-te-perfitojne-familjet-ne-nevoje-dhe-personat-me-aftesi-te-kufizuara/",
+      "mbulimi": 5,
+      "rubrika": "Ekonomi"
     }
   ]
 }
