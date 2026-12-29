@@ -1,73 +1,73 @@
 {
-  "perditesuar": "2026-12-28T22:36:17Z",
-  "gjithsej_lajme": 26831,
-  "gjithsej_artikuj": 38247,
+  "perditesuar": "2026-12-29T07:18:05Z",
+  "gjithsej_lajme": 27146,
+  "gjithsej_artikuj": 38707,
   "nga": "2026-10-07",
-  "deri": "2026-12-27",
+  "deri": "2026-12-28",
   "media": [
     {
       "emri": "BalkanWeb",
-      "artikuj": 10562,
-      "e_para": 1890,
-      "gara": 3854,
+      "artikuj": 10657,
+      "e_para": 1904,
+      "gara": 3893,
       "vonesa_mesatare_min": 162,
       "perqindja_e_para": 49
     },
     {
       "emri": "Euronews Albania",
-      "artikuj": 8473,
-      "e_para": 1548,
-      "gara": 4006,
+      "artikuj": 8607,
+      "e_para": 1579,
+      "gara": 4062,
       "vonesa_mesatare_min": 166,
       "perqindja_e_para": 39
     },
     {
       "emri": "ABC News",
-      "artikuj": 6780,
-      "e_para": 806,
-      "gara": 2748,
-      "vonesa_mesatare_min": 191,
+      "artikuj": 6860,
+      "e_para": 813,
+      "gara": 2782,
+      "vonesa_mesatare_min": 190,
       "perqindja_e_para": 29
     },
     {
       "emri": "Vizion Plus",
-      "artikuj": 6314,
-      "e_para": 747,
-      "gara": 3219,
+      "artikuj": 6403,
+      "e_para": 763,
+      "gara": 3270,
       "vonesa_mesatare_min": 139,
       "perqindja_e_para": 23
     },
     {
       "emri": "RTSH",
-      "artikuj": 6063,
-      "e_para": 935,
-      "gara": 2728,
+      "artikuj": 6138,
+      "e_para": 949,
+      "gara": 2765,
       "vonesa_mesatare_min": 164,
       "perqindja_e_para": 34
     },
     {
       "emri": "Kosova.info",
-      "artikuj": 4750,
-      "e_para": 491,
-      "gara": 1000,
+      "artikuj": 4782,
+      "e_para": 493,
+      "gara": 1008,
       "vonesa_mesatare_min": 232,
       "perqindja_e_para": 49
     },
     {
       "emri": "Bota Sot",
-      "artikuj": 511,
-      "e_para": 21,
-      "gara": 145,
-      "vonesa_mesatare_min": 204,
-      "perqindja_e_para": 14
+      "artikuj": 532,
+      "e_para": 23,
+      "gara": 150,
+      "vonesa_mesatare_min": 205,
+      "perqindja_e_para": 15
     },
     {
       "emri": "Reporter.al",
-      "artikuj": 355,
-      "e_para": 72,
-      "gara": 203,
-      "vonesa_mesatare_min": 251,
-      "perqindja_e_para": 35
+      "artikuj": 358,
+      "e_para": 73,
+      "gara": 205,
+      "vonesa_mesatare_min": 250,
+      "perqindja_e_para": 36
     },
     {
       "emri": "Top Channel",
@@ -191,16 +191,16 @@
     }
   ],
   "rubrikat": {
-    "Politikë": 7729,
-    "Kronikë": 4803,
-    "Sport": 4519,
-    "Botë": 3801,
-    "Ekonomi": 2923,
-    "Kulturë": 904,
-    "Shëndetësi": 818,
-    "Rozë": 648,
-    "Teknologji": 587,
-    "Horoskop": 99
+    "Politikë": 7797,
+    "Kronikë": 4852,
+    "Sport": 4569,
+    "Botë": 3881,
+    "Ekonomi": 2949,
+    "Kulturë": 919,
+    "Shëndetësi": 831,
+    "Rozë": 658,
+    "Teknologji": 590,
+    "Horoskop": 100
   },
   "ditet": {
     "2026-10-07": 5,
@@ -283,45 +283,36 @@
     "2026-12-24": 341,
     "2026-12-25": 275,
     "2026-12-26": 271,
-    "2026-12-27": 228
+    "2026-12-27": 228,
+    "2026-12-28": 315
   },
   "oret": {
-    "0": 105,
+    "0": 107,
     "1": 43,
     "2": 31,
     "3": 27,
     "4": 19,
     "5": 20,
     "6": 115,
-    "7": 991,
-    "8": 1533,
-    "9": 1935,
-    "10": 1835,
-    "11": 1839,
-    "12": 2001,
-    "13": 1772,
-    "14": 1681,
-    "15": 1643,
-    "16": 1558,
-    "17": 1664,
-    "18": 1591,
-    "19": 1382,
-    "20": 1608,
-    "21": 1466,
-    "22": 1189,
-    "23": 423
+    "7": 997,
+    "8": 1547,
+    "9": 1945,
+    "10": 1857,
+    "11": 1864,
+    "12": 2028,
+    "13": 1789,
+    "14": 1697,
+    "15": 1665,
+    "16": 1574,
+    "17": 1688,
+    "18": 1616,
+    "19": 1399,
+    "20": 1626,
+    "21": 1496,
+    "22": 1205,
+    "23": 431
   },
   "ngjarjet_kryesore": [
-    {
-      "id": "2026-12-21-al-01",
-      "titulli": "Arrestohet ish-kryeministri serb Miloš Vučević, zbardhet akuza",
-      "data": "2026-12-21",
-      "burimi": "Euronews Albania",
-      "ora": "09:05",
-      "url": "https://euronews.al/arrestohet-ish-kryeministri-serb-milos-vucevic-zbardhet-akuza/",
-      "mbulimi": 7,
-      "rubrika": "Kronikë"
-    },
     {
       "id": "2026-12-27-al-01",
       "titulli": "Presidencialet/ Mbyllet votimi në Serbi, nis numërimi i votave",
@@ -330,26 +321,6 @@
       "ora": "20:11",
       "url": "https://www.balkanweb.com/presidencialet-mbyllet-votimi-ne-serbi-nis-numerimi-i-votave/",
       "mbulimi": 7,
-      "rubrika": "Politikë"
-    },
-    {
-      "id": "2026-12-21-al-03",
-      "titulli": "Vrasje brenda Gjykatës Themelore në Malishevë, detajet e para (FOTO)",
-      "data": "2026-12-21",
-      "burimi": "Euronews Albania",
-      "ora": "10:38",
-      "url": "https://euronews.al/vrasje-brenda-gjykates-themelore-ne-gjakove/",
-      "mbulimi": 6,
-      "rubrika": "Kronikë"
-    },
-    {
-      "id": "2026-12-21-al-02",
-      "titulli": "Çfarë pritet të ndodhë me Veliajn? PS propozon ndryshimin e skemës, si mund të zgjidhet drejtuesi i ri i Bashkisë së Tiranës",
-      "data": "2026-12-21",
-      "burimi": "Vizion Plus",
-      "ora": "10:33",
-      "url": "https://www.vizionplus.tv/cfare-pritet-te-ndodhe-me-veliajn-ps-propozon-ndryshimin-e-skemes-si-mund-te-zgjidhet-drejtuesi-i-ri-i-bashkise-se-tiranes/",
-      "mbulimi": 6,
       "rubrika": "Politikë"
     },
     {
@@ -393,22 +364,52 @@
       "rubrika": "Ekonomi"
     },
     {
-      "id": "2026-12-21-al-06",
-      "titulli": "Rama: Viti 2026, i çuditshëm për Shqipërinë, me përparime drejt BE-së, por edhe protesta që u kthyen në dhunë",
-      "data": "2026-12-21",
+      "id": "2026-12-22-al-04",
+      "titulli": "Gjykata e San Isidros dënon me 10 vjet burg neurokirurgun Leopoldo Luque për vdekjen e Maradonës",
+      "data": "2026-12-22",
       "burimi": "RTSH",
-      "ora": "16:00",
-      "url": "https://rtsh.al/rama-viti-2026-i-cuditshem-per-shqiperine-me-perparime-drejt-be-se-por-edhe-protesta-qe-u-kthyen-ne-dhune/",
+      "ora": "17:49",
+      "url": "https://rtsh.al/gjykata-e-san-isidros-denon-me-10-vjet-burg-neurokirurgun-leopoldo-luque-per-vdekjen-e-maradones/",
+      "mbulimi": 5,
+      "rubrika": "Sport"
+    },
+    {
+      "id": "2026-12-22-al-03",
+      "titulli": "Arrestohet kryetari i Bashkisë së Beogradit, Aleksandar Sapiç",
+      "data": "2026-12-22",
+      "burimi": "Euronews Albania",
+      "ora": "11:52",
+      "url": "https://euronews.al/arrestohet-kryetari-i-bashkise-se-beogradit-aleksandar-sapic/",
+      "mbulimi": 5,
+      "rubrika": "Kronikë"
+    },
+    {
+      "id": "2026-12-22-al-02",
+      "titulli": "Tregtonte mish në kushte të papërshtatshme dhe pa faturë, sekuestrohen 212 kilogramë, gjobitet me 300 mijë lekë subjekti në Shkodër",
+      "data": "2026-12-22",
+      "burimi": "BalkanWeb",
+      "ora": "10:06",
+      "url": "https://www.balkanweb.com/tregtonte-mish-ne-kushte-te-papershtatshme-dhe-pa-fature-sekuestrohen-212-kilograme-gjobitet-me-300-mije-leke-subjekti-ne-shkoder/",
+      "mbulimi": 5,
+      "rubrika": "Ekonomi"
+    },
+    {
+      "id": "2026-12-22-al-01",
+      "titulli": "Farage përfshin Shqipërinë në “listën e kuqe” për vizat, reagon Rama: Mjaft me sulmet ndaj vendit tim, mos i përdorni shqiptarët si fajtorë",
+      "data": "2026-12-22",
+      "burimi": "RTSH",
+      "ora": "07:17",
+      "url": "https://rtsh.al/farage-perfshin-shqiperine-ne-listen-e-kuqe-per-vizat-reagon-rama-mjaft-me-sulmet-ndaj-vendit-tim-mos-i-perdorni-shqiptaret-si-fajtore/",
       "mbulimi": 5,
       "rubrika": "Politikë"
     },
     {
-      "id": "2026-12-21-al-05",
-      "titulli": "Plagosi me thikë tre të mitur në sheshin “Skënderbej”, ndalohet 15-vjeçari në Tiranë",
-      "data": "2026-12-21",
+      "id": "2026-12-23-al-09",
+      "titulli": "Grabitje me armë në një argjendari te “21 Dhjetori” në Tiranë, lëndohet punonjësja, arrestohen dy autorët e dyshuar",
+      "data": "2026-12-23",
       "burimi": "BalkanWeb",
-      "ora": "11:13",
-      "url": "https://www.balkanweb.com/plagosi-me-thike-tre-te-mitur-ne-sheshin-skenderbej-ndalohet-15-vjecari-ne-tirane/",
+      "ora": "19:48",
+      "url": "https://www.balkanweb.com/lajmi-i-fundit-grabitje-me-arme-ne-zonen-e-21-dhjetorit-ne-tirane/",
       "mbulimi": 5,
       "rubrika": "Kronikë"
     }
