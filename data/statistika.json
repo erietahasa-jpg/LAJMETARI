@@ -1,72 +1,72 @@
 {
-  "perditesuar": "2026-12-30T17:05:58Z",
-  "gjithsej_lajme": 27548,
-  "gjithsej_artikuj": 39265,
+  "perditesuar": "2026-12-30T23:42:03Z",
+  "gjithsej_lajme": 27878,
+  "gjithsej_artikuj": 39720,
   "nga": "2026-10-07",
-  "deri": "2026-12-29",
+  "deri": "2026-12-30",
   "media": [
     {
       "emri": "BalkanWeb",
-      "artikuj": 10811,
-      "e_para": 1937,
-      "gara": 3953,
-      "vonesa_mesatare_min": 162,
+      "artikuj": 10901,
+      "e_para": 1954,
+      "gara": 3989,
+      "vonesa_mesatare_min": 161,
       "perqindja_e_para": 49
     },
     {
       "emri": "Euronews Albania",
-      "artikuj": 8749,
-      "e_para": 1602,
-      "gara": 4123,
+      "artikuj": 8880,
+      "e_para": 1621,
+      "gara": 4173,
       "vonesa_mesatare_min": 166,
       "perqindja_e_para": 39
     },
     {
       "emri": "ABC News",
-      "artikuj": 6951,
-      "e_para": 823,
-      "gara": 2821,
-      "vonesa_mesatare_min": 189,
+      "artikuj": 6994,
+      "e_para": 829,
+      "gara": 2840,
+      "vonesa_mesatare_min": 190,
       "perqindja_e_para": 29
     },
     {
       "emri": "Vizion Plus",
-      "artikuj": 6488,
-      "e_para": 772,
-      "gara": 3314,
-      "vonesa_mesatare_min": 139,
+      "artikuj": 6564,
+      "e_para": 784,
+      "gara": 3354,
+      "vonesa_mesatare_min": 138,
       "perqindja_e_para": 23
     },
     {
       "emri": "RTSH",
-      "artikuj": 6200,
-      "e_para": 964,
-      "gara": 2796,
+      "artikuj": 6273,
+      "e_para": 975,
+      "gara": 2827,
       "vonesa_mesatare_min": 164,
       "perqindja_e_para": 34
     },
     {
       "emri": "Kosova.info",
-      "artikuj": 4823,
-      "e_para": 496,
-      "gara": 1015,
-      "vonesa_mesatare_min": 232,
+      "artikuj": 4881,
+      "e_para": 505,
+      "gara": 1029,
+      "vonesa_mesatare_min": 233,
       "perqindja_e_para": 49
     },
     {
       "emri": "Bota Sot",
-      "artikuj": 561,
-      "e_para": 24,
-      "gara": 156,
-      "vonesa_mesatare_min": 217,
-      "perqindja_e_para": 15
+      "artikuj": 591,
+      "e_para": 28,
+      "gara": 167,
+      "vonesa_mesatare_min": 214,
+      "perqindja_e_para": 17
     },
     {
       "emri": "Reporter.al",
-      "artikuj": 364,
-      "e_para": 75,
-      "gara": 209,
-      "vonesa_mesatare_min": 248,
+      "artikuj": 369,
+      "e_para": 76,
+      "gara": 212,
+      "vonesa_mesatare_min": 247,
       "perqindja_e_para": 36
     },
     {
@@ -191,16 +191,16 @@
     }
   ],
   "rubrikat": {
-    "Politikë": 7902,
-    "Kronikë": 4918,
-    "Sport": 4646,
-    "Botë": 3948,
-    "Ekonomi": 2994,
-    "Kulturë": 928,
-    "Shëndetësi": 839,
-    "Rozë": 667,
-    "Teknologji": 605,
-    "Horoskop": 101
+    "Politikë": 7983,
+    "Kronikë": 4976,
+    "Sport": 4696,
+    "Botë": 3995,
+    "Ekonomi": 3036,
+    "Kulturë": 942,
+    "Shëndetësi": 850,
+    "Rozë": 680,
+    "Teknologji": 618,
+    "Horoskop": 102
   },
   "ditet": {
     "2026-10-07": 5,
@@ -285,33 +285,34 @@
     "2026-12-26": 271,
     "2026-12-27": 228,
     "2026-12-28": 315,
-    "2026-12-29": 402
+    "2026-12-29": 402,
+    "2026-12-30": 330
   },
   "oret": {
-    "0": 109,
-    "1": 44,
-    "2": 32,
+    "0": 110,
+    "1": 45,
+    "2": 33,
     "3": 28,
-    "4": 20,
-    "5": 21,
-    "6": 118,
-    "7": 1020,
-    "8": 1565,
-    "9": 1967,
-    "10": 1889,
-    "11": 1893,
-    "12": 2067,
-    "13": 1812,
-    "14": 1721,
-    "15": 1688,
-    "16": 1597,
-    "17": 1714,
-    "18": 1636,
-    "19": 1426,
-    "20": 1641,
-    "21": 1517,
-    "22": 1224,
-    "23": 439
+    "4": 21,
+    "5": 22,
+    "6": 119,
+    "7": 1046,
+    "8": 1581,
+    "9": 1989,
+    "10": 1910,
+    "11": 1922,
+    "12": 2088,
+    "13": 1832,
+    "14": 1738,
+    "15": 1711,
+    "16": 1615,
+    "17": 1748,
+    "18": 1649,
+    "19": 1442,
+    "20": 1649,
+    "21": 1528,
+    "22": 1237,
+    "23": 455
   },
   "ngjarjet_kryesore": [
     {
@@ -323,16 +324,6 @@
       "url": "https://www.balkanweb.com/presidencialet-mbyllet-votimi-ne-serbi-nis-numerimi-i-votave/",
       "mbulimi": 7,
       "rubrika": "Politikë"
-    },
-    {
-      "id": "2026-12-23-al-01",
-      "titulli": "Trump përjashton një sulm të menjëhershëm ndaj Iranit pas takimit me kryeministrin izraelit",
-      "data": "2026-12-23",
-      "burimi": "Euronews Albania",
-      "ora": "07:21",
-      "url": "https://euronews.al/trump-perjashton-nje-sulm-te-menjehershem-ndaj-iranit-pas-takimit-me-kryeministrin-izraelit/",
-      "mbulimi": 6,
-      "rubrika": "Botë"
     },
     {
       "id": "2026-12-25-al-02",
@@ -385,34 +376,44 @@
       "rubrika": "Botë"
     },
     {
-      "id": "2026-12-23-al-09",
-      "titulli": "Grabitje me armë në një argjendari te “21 Dhjetori” në Tiranë, lëndohet punonjësja, arrestohen dy autorët e dyshuar",
-      "data": "2026-12-23",
-      "burimi": "BalkanWeb",
-      "ora": "19:48",
-      "url": "https://www.balkanweb.com/lajmi-i-fundit-grabitje-me-arme-ne-zonen-e-21-dhjetorit-ne-tirane/",
-      "mbulimi": 5,
-      "rubrika": "Kronikë"
-    },
-    {
-      "id": "2026-12-23-al-08",
-      "titulli": "Rama: Protestat e dhunshme dëmtuan turizmin, jo qeverinë",
-      "data": "2026-12-23",
-      "burimi": "Vizion Plus",
-      "ora": "16:55",
-      "url": "https://www.vizionplus.tv/rama-protestat-e-dhunshme-demtuan-turizmin-jo-qeverine/",
+      "id": "2026-12-24-al-05",
+      "titulli": "“Kurrë më parë nuk kemi qenë kaq afër integrimit”/ Rama: Drejtësia po heton njerëzit që kanë pasur e kanë pushtet",
+      "data": "2026-12-24",
+      "burimi": "ABC News",
+      "ora": "18:16",
+      "url": "https://abcnews.al/kurre-me-pare-nuk-kemi-qene-kaq-afer-integrimit-rama-drejtesia-po-heton-njerezit-qe-kane-pasur-e-kane-pushtet/",
       "mbulimi": 5,
       "rubrika": "Politikë"
     },
     {
-      "id": "2026-12-23-al-07",
-      "titulli": "Qeveria miraton bonuset e fundvitit, Rama jep lajmin e mirë: Ja sa do të përfitojnë familjet në nevojë dhe personat me aftësi të kufizuara",
-      "data": "2026-12-23",
-      "burimi": "BalkanWeb",
-      "ora": "15:07",
-      "url": "https://www.balkanweb.com/qeveria-miraton-bonuset-e-fundvitit-rama-jep-lajmin-e-mire-ja-sa-do-te-perfitojne-familjet-ne-nevoje-dhe-personat-me-aftesi-te-kufizuara/",
+      "id": "2026-12-24-al-04",
+      "titulli": "GJKKO rrëzon kërkesën e Metës dhe Kryemadhit për të thirrur si dëshmitarë Edi Ramën, Arvizu dhe Donald Lu",
+      "data": "2026-12-24",
+      "burimi": "Euronews Albania",
+      "ora": "16:40",
+      "url": "https://euronews.al/gjkko-rrezon-kerkesen-e-metes-dhe-kryemadhit-per-te-thirrur-si-deshmitare-edi-ramen-arvizu-dhe-donald-lu/",
       "mbulimi": 5,
-      "rubrika": "Ekonomi"
+      "rubrika": "Kronikë"
+    },
+    {
+      "id": "2026-12-24-al-03",
+      "titulli": "Ngjarje e rëndë në kantierin e ndërtimit në Palasë, shembet masivi i dheut dhe zë poshtë 2 punëtorë. Njëri humb jetën",
+      "data": "2026-12-24",
+      "burimi": "BalkanWeb",
+      "ora": "10:11",
+      "url": "https://www.balkanweb.com/ngjarje-e-rende-ne-kantierin-e-ndertimit-ne-palase-shembet-masivi-i-dheut-dhe-ze-poshte-2-punetore-njeri-humb-jeten/",
+      "mbulimi": 5,
+      "rubrika": "Kronikë"
+    },
+    {
+      "id": "2026-12-24-al-02",
+      "titulli": "Afrikë e Jugut, rrufeja vret gjashtë persona dhe plagos 11 të tjerë gjatë një ndeshjeje futbolli",
+      "data": "2026-12-24",
+      "burimi": "ABC News",
+      "ora": "09:30",
+      "url": "https://abcnews.al/afrike-e-jugut-rrufeja-vret-gjashte-persona-dhe-plagos-11-te-tjere-gjate-nje-ndeshjeje-futbolli/",
+      "mbulimi": 5,
+      "rubrika": "Sport"
     }
   ]
 }
