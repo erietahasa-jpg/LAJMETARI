@@ -1,9 +1,9 @@
 {
-  "perditesuar": "2027-01-01T17:32:05Z",
-  "gjithsej_lajme": 28069,
-  "gjithsej_artikuj": 39978,
+  "perditesuar": "2027-01-01T23:47:39Z",
+  "gjithsej_lajme": 28233,
+  "gjithsej_artikuj": 40208,
   "nga": "2026-10-07",
-  "deri": "2026-12-31",
+  "deri": "2027-01-01",
   "media": [
     {
       "emri": "BalkanWeb",
@@ -15,55 +15,55 @@
     },
     {
       "emri": "Euronews Albania",
-      "artikuj": 8944,
-      "e_para": 1635,
-      "gara": 4202,
+      "artikuj": 8998,
+      "e_para": 1645,
+      "gara": 4227,
       "vonesa_mesatare_min": 166,
       "perqindja_e_para": 39
     },
     {
       "emri": "ABC News",
-      "artikuj": 7041,
-      "e_para": 833,
-      "gara": 2854,
+      "artikuj": 7086,
+      "e_para": 837,
+      "gara": 2870,
       "vonesa_mesatare_min": 190,
       "perqindja_e_para": 29
     },
     {
       "emri": "Vizion Plus",
-      "artikuj": 6622,
-      "e_para": 792,
-      "gara": 3379,
+      "artikuj": 6674,
+      "e_para": 798,
+      "gara": 3400,
       "vonesa_mesatare_min": 139,
       "perqindja_e_para": 23
     },
     {
       "emri": "RTSH",
-      "artikuj": 6330,
-      "e_para": 988,
-      "gara": 2854,
-      "vonesa_mesatare_min": 164,
+      "artikuj": 6381,
+      "e_para": 998,
+      "gara": 2881,
+      "vonesa_mesatare_min": 165,
       "perqindja_e_para": 35
     },
     {
       "emri": "Kosova.info",
-      "artikuj": 4919,
-      "e_para": 508,
-      "gara": 1036,
+      "artikuj": 4937,
+      "e_para": 512,
+      "gara": 1042,
       "vonesa_mesatare_min": 233,
       "perqindja_e_para": 49
     },
     {
       "emri": "Bota Sot",
-      "artikuj": 616,
-      "e_para": 28,
-      "gara": 174,
-      "vonesa_mesatare_min": 217,
-      "perqindja_e_para": 16
+      "artikuj": 647,
+      "e_para": 31,
+      "gara": 182,
+      "vonesa_mesatare_min": 220,
+      "perqindja_e_para": 17
     },
     {
       "emri": "Reporter.al",
-      "artikuj": 370,
+      "artikuj": 371,
       "e_para": 76,
       "gara": 212,
       "vonesa_mesatare_min": 247,
@@ -191,16 +191,16 @@
     }
   ],
   "rubrikat": {
-    "Politikë": 8009,
-    "Kronikë": 5025,
-    "Sport": 4715,
-    "Botë": 4015,
-    "Ekonomi": 3067,
-    "Kulturë": 954,
-    "Shëndetësi": 859,
-    "Rozë": 699,
-    "Teknologji": 623,
-    "Horoskop": 103
+    "Politikë": 8042,
+    "Kronikë": 5056,
+    "Sport": 4732,
+    "Botë": 4039,
+    "Ekonomi": 3079,
+    "Kulturë": 970,
+    "Shëndetësi": 868,
+    "Rozë": 714,
+    "Teknologji": 629,
+    "Horoskop": 104
   },
   "ditet": {
     "2026-10-07": 5,
@@ -287,33 +287,34 @@
     "2026-12-28": 315,
     "2026-12-29": 402,
     "2026-12-30": 330,
-    "2026-12-31": 191
+    "2026-12-31": 191,
+    "2027-01-01": 164
   },
   "oret": {
-    "0": 112,
+    "0": 119,
     "1": 46,
     "2": 33,
     "3": 28,
     "4": 21,
     "5": 22,
     "6": 119,
-    "7": 1054,
-    "8": 1590,
-    "9": 2001,
-    "10": 1928,
-    "11": 1939,
-    "12": 2104,
-    "13": 1845,
-    "14": 1749,
-    "15": 1715,
-    "16": 1626,
-    "17": 1765,
-    "18": 1657,
-    "19": 1451,
-    "20": 1654,
-    "21": 1538,
-    "22": 1249,
-    "23": 463
+    "7": 1064,
+    "8": 1600,
+    "9": 2014,
+    "10": 1938,
+    "11": 1950,
+    "12": 2114,
+    "13": 1859,
+    "14": 1755,
+    "15": 1726,
+    "16": 1635,
+    "17": 1777,
+    "18": 1667,
+    "19": 1457,
+    "20": 1659,
+    "21": 1545,
+    "22": 1258,
+    "23": 467
   },
   "ngjarjet_kryesore": [
     {
@@ -325,26 +326,6 @@
       "url": "https://www.balkanweb.com/presidencialet-mbyllet-votimi-ne-serbi-nis-numerimi-i-votave/",
       "mbulimi": 7,
       "rubrika": "Politikë"
-    },
-    {
-      "id": "2026-12-25-al-02",
-      "titulli": "Berisha uron besimtarët e krishterë për Krishtlindjen, publikon foto krah bashkëshortes",
-      "data": "2026-12-25",
-      "burimi": "Euronews Albania",
-      "ora": "08:07",
-      "url": "https://euronews.al/berisha-uron-besimtaret-e-krishtere-per-krishtlindjen-publikon-foto-krah-bashkeshortes/",
-      "mbulimi": 6,
-      "rubrika": "Politikë"
-    },
-    {
-      "id": "2026-12-25-al-01",
-      "titulli": "Papa Leone XIV në meshën e Krishtlindjes: Paqe dhe dashuri, t’i shërbejmë njerëzimit aty ku është i plagosur dhe i poshtëruar",
-      "data": "2026-12-25",
-      "burimi": "Euronews Albania",
-      "ora": "07:11",
-      "url": "https://euronews.al/papa-leone-xiv-ne-meshen-e-krishtlindjes-paqe-dhe-dashuri-ti-sherbejme-njerezimit-aty-ku-eshte-i-plagosur-dhe-i-poshteruar/",
-      "mbulimi": 6,
-      "rubrika": "Botë"
     },
     {
       "id": "2026-12-26-ks-01",
@@ -387,34 +368,54 @@
       "rubrika": "Politikë"
     },
     {
-      "id": "2026-12-25-al-07",
-      "titulli": "Treni përplas një automjet në Prishtinë, 7 persona të plagosur (VIDEO)",
-      "data": "2026-12-25",
-      "burimi": "Euronews Albania",
-      "ora": "18:16",
-      "url": "https://euronews.al/treni-perplas-nje-automjet-ne-prishtine-7-persona-te-plagosur-video/",
-      "mbulimi": 5,
-      "rubrika": "Kronikë"
-    },
-    {
-      "id": "2026-12-25-al-06",
-      "titulli": "Të shtënat me armë zjarri në Francë, një i vrarë dhe një i plagosur",
-      "data": "2026-12-25",
-      "burimi": "Vizion Plus",
-      "ora": "16:51",
-      "url": "https://www.vizionplus.tv/te-shtenat-me-arme-zjarri-ne-france-nje-i-vrare-dhe-nje-i-plagosur/",
-      "mbulimi": 5,
-      "rubrika": "Kronikë"
-    },
-    {
-      "id": "2026-12-25-al-05",
-      "titulli": "Shqipëria në krah të Finlandës pas shkeljes së hapësirës ajrore nga një raketë e dyshuar ruse: Sovraniteti i aleatëve duhet mbrojtur",
-      "data": "2026-12-25",
+      "id": "2026-12-26-al-03",
+      "titulli": "Kapet me mbi 1 kg kanabis në makinë, arrestohet 33-vjeçari në Tiranë",
+      "data": "2026-12-26",
       "burimi": "BalkanWeb",
-      "ora": "13:21",
-      "url": "https://www.balkanweb.com/shqiperia-ne-krah-te-finlandes-pas-shkeljes-se-hapesires-ajrore-nga-nje-rakete-e-dyshuar-ruse-sovraniteti-i-aleateve-duhet-mbrojtur/",
+      "ora": "10:37",
+      "url": "https://www.balkanweb.com/kapet-me-mbi-1-kg-kanabis-ne-makine-arrestohet-33-vjecari-ne-tirane/",
       "mbulimi": 5,
-      "rubrika": "Botë"
+      "rubrika": "Kronikë"
+    },
+    {
+      "id": "2026-12-26-al-02",
+      "titulli": "Tragjedi në Brazil! Zjarri në azilin e pleqve u merr jetën 14 të moshuarve, shpallen 7 ditë zie",
+      "data": "2026-12-26",
+      "burimi": "Euronews Albania",
+      "ora": "08:16",
+      "url": "https://euronews.al/tragjedi-ne-brazil-zjarri-ne-azilin-e-pleqve-u-merr-jeten-14-te-moshuarve-shpallen-7-dite-zie/",
+      "mbulimi": 5,
+      "rubrika": "Kronikë"
+    },
+    {
+      "id": "2026-12-26-al-01",
+      "titulli": "Përfshihet nga flakët banesa në Gjirokastër, gjendet i pajetë 70-vjeçari",
+      "data": "2026-12-26",
+      "burimi": "Vizion Plus",
+      "ora": "08:12",
+      "url": "https://www.vizionplus.tv/perfshihet-nga-flaket-banesa-ne-gjirokaster-gjendet-i-pajete-70-vjecari/",
+      "mbulimi": 5,
+      "rubrika": "Kronikë"
+    },
+    {
+      "id": "2026-12-27-al-05",
+      "titulli": "Zjarr në një apartament në Fier, shkrumbohet banesa",
+      "data": "2026-12-27",
+      "burimi": "ABC News",
+      "ora": "19:42",
+      "url": "https://abcnews.al/zjarr-ne-nje-apartament-ne-fier-shkrumbohet-banesa/",
+      "mbulimi": 5,
+      "rubrika": "Kronikë"
+    },
+    {
+      "id": "2026-12-27-al-04",
+      "titulli": "I morën me dhunë 9600 euro dhe dy telefona 25-vjeçarit në Lezhë, arrestohen tre persona",
+      "data": "2026-12-27",
+      "burimi": "BalkanWeb",
+      "ora": "13:46",
+      "url": "https://www.balkanweb.com/i-moren-me-dhune-9600-euro-dhe-dy-telefona-25-vjecarit-ne-lezhe-arrestohen-tre-persona/",
+      "mbulimi": 5,
+      "rubrika": "Kronikë"
     }
   ]
 }
