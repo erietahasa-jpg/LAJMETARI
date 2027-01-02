@@ -1,7 +1,25 @@
 {
   "data": "2027-01-02",
-  "perditesuar": "2027-01-01T23:47:39Z",
+  "perditesuar": "2027-01-02T06:36:59Z",
   "lajmet": [
+    {
+      "id": "2027-01-02-horoskop-01",
+      "titulli": "Horoskopi i së shtunës, 2 janar 2027: E shtuna e parë e vitit sjell fjalë të ngrohta, plane të qarta dhe një vendim që kërkon durim",
+      "permbledhja": "E shtuna e parë e vitit të ri të fton të ecësh pa nxitim.",
+      "vendi": "Kosovë",
+      "rubrika": "Horoskop",
+      "data": "2027-01-02",
+      "burimi": "Bota Sot",
+      "url": "http://botasot.info/horoskopi-lifestyle/2564489/horoskopi-i-se-shtunes-2-janar-2027-e-shtuna-e-pare-e-vitit-sjell-fjale-te-ngrohta-plane-te-qarta-dhe-nje-vendim-qe-kerkon-durim/",
+      "lloji": "real",
+      "krijuar": "2027-01-02T06:36:59Z",
+      "shtuarNga": "Skripti RSS (pa AI)",
+      "ora": "07:29",
+      "publikuar": "2027-01-02T07:29:44+01:00",
+      "mbulimi": 1,
+      "burimet_e_tjera": [],
+      "live": true
+    },
     {
       "id": "2027-01-02-al-01",
       "titulli": "Tani nuk po arrijnë të trembin dot as qytetarët!",
@@ -12,7 +30,7 @@
       "burimi": "ABC News",
       "url": "https://abcnews.al/tani-nuk-po-arrijne-te-trembin-dot-as-qytetaret/",
       "lloji": "real",
-      "krijuar": "2027-01-01T23:47:39Z",
+      "krijuar": "2027-01-02T06:36:59Z",
       "shtuarNga": "Skripti RSS (pa AI)",
       "ora": "00:09",
       "publikuar": "2027-01-02T00:09:13+01:00",
